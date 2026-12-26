@@ -1,0 +1,12 @@
+Soru bankası ve kaynaklar
+
+Ülke adları ve başkent soruları, mledoze/countries verilerinden Türkçeye uyarlanmıştır.
+https://github.com/mledoze/countries
+Veri tabanı lisansı: Open Database License 1.0 (ODbL).
+https://opendatacommons.org/licenses/odbl/1-0/
+
+Element simgeleri ve atom numaraları
+https://github.com/andrejewski/periodic-table
+ISC lisansı. Türkçe adlar ve sorular uygulama için düzenlenmiştir.
+
+Soru bankası https://github.com/KH-Yazilim/pasaparola-questions adresinden indirilebilir.

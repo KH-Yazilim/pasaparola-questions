@@ -1,0 +1,7433 @@
+{
+  "schema": 1,
+  "version": 3,
+  "questions": [
+    {
+      "id": "q001",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Ankara",
+      "question": "Türkiye'nin başkenti."
+    },
+    {
+      "id": "q002",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Atom",
+      "question": "Bir elementin kimyasal özelliklerini taşıyan en küçük birim."
+    },
+    {
+      "id": "q003",
+      "letter": "A",
+      "category": "tarih",
+      "answer": "Anıtkabir",
+      "question": "Atatürk'ün Ankara'daki anıt mezarı."
+    },
+    {
+      "id": "q004",
+      "letter": "A",
+      "category": "spor",
+      "answer": "Atletizm",
+      "question": "Koşu, atlama ve atma gibi dalları kapsayan spor."
+    },
+    {
+      "id": "q005",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bursa",
+      "question": "Uludağ'ın bulunduğu ilimiz."
+    },
+    {
+      "id": "q006",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Bakteri",
+      "question": "Tek hücreli, çekirdeksiz mikroorganizma grubu."
+    },
+    {
+      "id": "q007",
+      "letter": "B",
+      "category": "tarih",
+      "answer": "Büyük Taarruz",
+      "question": "Türk ordusunun 26 Ağustos 1922'de başlattığı büyük saldırı."
+    },
+    {
+      "id": "q008",
+      "letter": "B",
+      "category": "genel",
+      "answer": "Beyaz perde",
+      "question": "Sinema filmlerinin yansıtıldığı yüzeye verilen ad."
+    },
+    {
+      "id": "q009",
+      "letter": "C",
+      "category": "cografya",
+      "answer": "Cebelitarık",
+      "question": "Akdeniz'i Atlas Okyanusu'na bağlayan boğaz."
+    },
+    {
+      "id": "q010",
+      "letter": "C",
+      "category": "bilim",
+      "answer": "Cıva",
+      "question": "Oda sıcaklığında sıvı hâlde bulunan metal element."
+    },
+    {
+      "id": "q011",
+      "letter": "C",
+      "category": "genel",
+      "answer": "Cemre",
+      "question": "Halk takviminde bahar öncesi havaya, suya ve toprağa düştüğüne inanılan sıcaklık."
+    },
+    {
+      "id": "q012",
+      "letter": "C",
+      "category": "spor",
+      "answer": "Cirit",
+      "question": "Atletizmde mızrak benzeri bir aracın fırlatıldığı dal."
+    },
+    {
+      "id": "q013",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Dicle",
+      "question": "Fırat ile birlikte Mezopotamya'ya adını veren iki büyük nehirden biri."
+    },
+    {
+      "id": "q014",
+      "letter": "D",
+      "category": "bilim",
+      "answer": "DNA",
+      "question": "Kalıtsal bilgiyi taşıyan çift sarmallı molekülün kısaltması."
+    },
+    {
+      "id": "q015",
+      "letter": "D",
+      "category": "tarih",
+      "answer": "Dolmabahçe Sarayı",
+      "question": "İstanbul'da Atatürk'ün 1938'de hayatını kaybettiği saray."
+    },
+    {
+      "id": "q016",
+      "letter": "D",
+      "category": "spor",
+      "answer": "Dalış",
+      "question": "Su altına inerek yapılan etkinlik veya spor."
+    },
+    {
+      "id": "q017",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "Erciyes",
+      "question": "Kayseri yakınındaki sönmüş volkanik dağ."
+    },
+    {
+      "id": "q018",
+      "letter": "E",
+      "category": "bilim",
+      "answer": "Elektron",
+      "question": "Atomda negatif elektrik yükü taşıyan parçacık."
+    },
+    {
+      "id": "q019",
+      "letter": "E",
+      "category": "tarih",
+      "answer": "Edirne",
+      "question": "Osmanlı'nın İstanbul'dan önceki başkenti."
+    },
+    {
+      "id": "q020",
+      "letter": "E",
+      "category": "genel",
+      "answer": "Ebru",
+      "question": "Su üzerindeki boyaların kâğıda aktarılmasıyla yapılan sanat."
+    },
+    {
+      "id": "q021",
+      "letter": "F",
+      "category": "cografya",
+      "answer": "Fırat",
+      "question": "Türkiye'den doğup Suriye ve Irak boyunca akan nehir."
+    },
+    {
+      "id": "q022",
+      "letter": "F",
+      "category": "bilim",
+      "answer": "Fotosentez",
+      "question": "Bitkilerin ışık enerjisiyle organik besin ürettiği süreç."
+    },
+    {
+      "id": "q023",
+      "letter": "F",
+      "category": "tarih",
+      "answer": "Fatih Sultan Mehmet",
+      "question": "İstanbul'u 1453'te fetheden Osmanlı padişahı."
+    },
+    {
+      "id": "q024",
+      "letter": "F",
+      "category": "spor",
+      "answer": "Futbol",
+      "question": "On birer kişilik iki takımın gol atmaya çalıştığı spor."
+    },
+    {
+      "id": "q025",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Gediz",
+      "question": "İzmir yakınlarında Ege Denizi'ne dökülen büyük nehir."
+    },
+    {
+      "id": "q026",
+      "letter": "G",
+      "category": "bilim",
+      "answer": "Gen",
+      "question": "Kalıtsal bilgi taşıyan DNA bölgesi."
+    },
+    {
+      "id": "q027",
+      "letter": "G",
+      "category": "tarih",
+      "answer": "Göbeklitepe",
+      "question": "Şanlıurfa yakınlarında yer alan tarih öncesi arkeolojik alan."
+    },
+    {
+      "id": "q028",
+      "letter": "G",
+      "category": "genel",
+      "answer": "Gitar",
+      "question": "Tellerine vurularak veya telleri çekilerek çalınan telli çalgı."
+    },
+    {
+      "id": "q029",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Hakkâri",
+      "question": "Türkiye'nin güneydoğusunda, Irak ve İran'a sınırı olan il."
+    },
+    {
+      "id": "q030",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Hidrojen",
+      "question": "Atom numarası bir olan element."
+    },
+    {
+      "id": "q031",
+      "letter": "H",
+      "category": "tarih",
+      "answer": "Hititler",
+      "question": "Başkentleri Hattuşa olan Anadolu uygarlığı."
+    },
+    {
+      "id": "q032",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Heykel",
+      "question": "Taş, metal veya başka malzemelerle yapılan üç boyutlu sanat eseri."
+    },
+    {
+      "id": "q033",
+      "letter": "İ",
+      "category": "cografya",
+      "answer": "İzmir",
+      "question": "Saat Kulesi ile tanınan Ege kıyısındaki ilimiz."
+    },
+    {
+      "id": "q034",
+      "letter": "İ",
+      "category": "bilim",
+      "answer": "İyon",
+      "question": "Elektron alıp vererek elektrik yükü kazanmış atom veya molekül."
+    },
+    {
+      "id": "q035",
+      "letter": "İ",
+      "category": "tarih",
+      "answer": "İstiklal Marşı",
+      "question": "Mehmet Âkif Ersoy'un yazdığı millî marşımız."
+    },
+    {
+      "id": "q036",
+      "letter": "İ",
+      "category": "genel",
+      "answer": "İğne",
+      "question": "Dikiş dikmek için kullanılan ince, sivri araç."
+    },
+    {
+      "id": "q037",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kızılırmak",
+      "question": "Tamamı Türkiye sınırları içinde kalan en uzun nehir."
+    },
+    {
+      "id": "q038",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Karbon",
+      "question": "Atom numarası altı olan element."
+    },
+    {
+      "id": "q039",
+      "letter": "K",
+      "category": "tarih",
+      "answer": "Kurtuluş Savaşı",
+      "question": "Türk milletinin işgallere karşı yürüttüğü bağımsızlık mücadelesi."
+    },
+    {
+      "id": "q040",
+      "letter": "K",
+      "category": "spor",
+      "answer": "Kayak",
+      "question": "Kar üzerinde uzun ve dar araçlarla yapılan spor."
+    },
+    {
+      "id": "q041",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Lübnan",
+      "question": "Başkenti Beyrut olan ülke."
+    },
+    {
+      "id": "q042",
+      "letter": "L",
+      "category": "bilim",
+      "answer": "Lazer",
+      "question": "Uyarılmış ışınım yoluyla yoğun ışık üreten düzenek."
+    },
+    {
+      "id": "q043",
+      "letter": "L",
+      "category": "tarih",
+      "answer": "Likyalılar",
+      "question": "Antik Çağ'da Anadolu'nun güneybatısında yaşayan uygarlık."
+    },
+    {
+      "id": "q044",
+      "letter": "L",
+      "category": "genel",
+      "answer": "Lavanta",
+      "question": "Mor çiçekleri ve hoş kokusuyla bilinen bitki."
+    },
+    {
+      "id": "q045",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Marmara Denizi",
+      "question": "Karadeniz ile Ege Denizi arasında yer alan iç deniz."
+    },
+    {
+      "id": "q046",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Mitokondri",
+      "question": "Hücrede enerji üretiminde önemli rol oynayan organel."
+    },
+    {
+      "id": "q047",
+      "letter": "M",
+      "category": "tarih",
+      "answer": "Malazgirt Savaşı",
+      "question": "1071'de Büyük Selçuklular ile Bizans arasında yapılan savaş."
+    },
+    {
+      "id": "q048",
+      "letter": "M",
+      "category": "spor",
+      "answer": "Masa tenisi",
+      "question": "Küçük bir masa üzerinde raketlerle oynanan spor."
+    },
+    {
+      "id": "q049",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Norveç",
+      "question": "Başkentinin Oslo olduğu İskandinav ülkesi."
+    },
+    {
+      "id": "q050",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Nötron",
+      "question": "Atom çekirdeğinde bulunan yüksüz parçacık."
+    },
+    {
+      "id": "q051",
+      "letter": "N",
+      "category": "tarih",
+      "answer": "Nutuk",
+      "question": "Atatürk'ün 1927'de okuduğu tarihî konuşma ve eser."
+    },
+    {
+      "id": "q052",
+      "letter": "N",
+      "category": "genel",
+      "answer": "Ney",
+      "question": "Kamıştan yapılan üflemeli çalgı."
+    },
+    {
+      "id": "q053",
+      "letter": "O",
+      "category": "cografya",
+      "answer": "Oslo",
+      "question": "Norveç'in başkenti."
+    },
+    {
+      "id": "q054",
+      "letter": "O",
+      "category": "bilim",
+      "answer": "Oksijen",
+      "question": "Atom numarası sekiz olan element."
+    },
+    {
+      "id": "q055",
+      "letter": "O",
+      "category": "tarih",
+      "answer": "Osmanlı Devleti",
+      "question": "1299'da kurulduğu kabul edilen ve 1922'de sona eren devlet."
+    },
+    {
+      "id": "q056",
+      "letter": "O",
+      "category": "spor",
+      "answer": "Okçuluk",
+      "question": "Yay ve ok kullanılarak hedef vurulan spor."
+    },
+    {
+      "id": "q057",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Pamukkale",
+      "question": "Denizli'deki beyaz travertenleriyle ünlü yer."
+    },
+    {
+      "id": "q058",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Protein",
+      "question": "Canlılarda yapı ve işlev bakımından önemli olan amino asit zincirlerinden oluşan molekül."
+    },
+    {
+      "id": "q059",
+      "letter": "P",
+      "category": "tarih",
+      "answer": "Piri Reis",
+      "question": "1513 tarihli dünya haritasıyla tanınan Osmanlı denizcisi."
+    },
+    {
+      "id": "q060",
+      "letter": "P",
+      "category": "spor",
+      "answer": "Paten",
+      "question": "Ayakkabıya takılan tekerlekler veya buz bıçağıyla kaymaya yarayan araç."
+    },
+    {
+      "id": "q061",
+      "letter": "R",
+      "category": "cografya",
+      "answer": "Rize",
+      "question": "Çay üretimiyle tanınan Karadeniz ilimiz."
+    },
+    {
+      "id": "q062",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Radyasyon",
+      "question": "Enerjinin dalga veya parçacıklar hâlinde yayılması."
+    },
+    {
+      "id": "q063",
+      "letter": "R",
+      "category": "tarih",
+      "answer": "Roma İmparatorluğu",
+      "question": "Merkezi Roma olan ve Akdeniz çevresinde geniş topraklara hükmeden antik devlet."
+    },
+    {
+      "id": "q064",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Roman",
+      "question": "Uzun, kurmaca anlatı türü."
+    },
+    {
+      "id": "q065",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Sakarya",
+      "question": "Karadeniz'e dökülen ve adını bir ilden alan nehir."
+    },
+    {
+      "id": "q066",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Sürtünme",
+      "question": "Temas eden yüzeyler arasındaki göreli harekete karşı koyan etki."
+    },
+    {
+      "id": "q067",
+      "letter": "S",
+      "category": "tarih",
+      "answer": "Sakarya Meydan Muharebesi",
+      "question": "1921'de Türk ordusunun kazandığı önemli savunma savaşı."
+    },
+    {
+      "id": "q068",
+      "letter": "S",
+      "category": "spor",
+      "answer": "Su topu",
+      "question": "Havuzda iki takım arasında topla oynanan spor."
+    },
+    {
+      "id": "q069",
+      "letter": "Ş",
+      "category": "cografya",
+      "answer": "Şanlıurfa",
+      "question": "Balıklıgöl'ün bulunduğu ilimiz."
+    },
+    {
+      "id": "q070",
+      "letter": "Ş",
+      "category": "bilim",
+      "answer": "Şeker",
+      "question": "Sofra şekeri olarak bilinen sakkarozun yaygın adı."
+    },
+    {
+      "id": "q071",
+      "letter": "Ş",
+      "category": "tarih",
+      "answer": "Şeyh Bedreddin",
+      "question": "15. yüzyıldaki bir isyanla anılan Osmanlı âlimi."
+    },
+    {
+      "id": "q072",
+      "letter": "Ş",
+      "category": "genel",
+      "answer": "Şiir",
+      "question": "Dizelerle oluşturulan edebî anlatım türü."
+    },
+    {
+      "id": "q073",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tuz Gölü",
+      "question": "İç Anadolu'da bulunan büyük tuzlu göl."
+    },
+    {
+      "id": "q074",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Teleskop",
+      "question": "Uzak gök cisimlerini gözlemlemeye yarayan araç."
+    },
+    {
+      "id": "q075",
+      "letter": "T",
+      "category": "tarih",
+      "answer": "Truva",
+      "question": "Çanakkale yakınlarında bulunan antik kent."
+    },
+    {
+      "id": "q076",
+      "letter": "T",
+      "category": "spor",
+      "answer": "Tenis",
+      "question": "Raketle bir topun file üzerinden karşıya gönderildiği spor."
+    },
+    {
+      "id": "q077",
+      "letter": "U",
+      "category": "cografya",
+      "answer": "Uludağ",
+      "question": "Bursa yakınlarında yer alan yüksek dağ."
+    },
+    {
+      "id": "q078",
+      "letter": "U",
+      "category": "bilim",
+      "answer": "Uydu",
+      "question": "Bir gezegenin çevresinde dolanan doğal veya yapay cisim."
+    },
+    {
+      "id": "q079",
+      "letter": "U",
+      "category": "genel",
+      "answer": "Ud",
+      "question": "Kısa saplı, mızrapla çalınan telli çalgı."
+    },
+    {
+      "id": "q080",
+      "letter": "U",
+      "category": "tarih",
+      "answer": "Uygurlar",
+      "question": "Orta Asya'da 744 yılında devlet kuran Türk topluluğu."
+    },
+    {
+      "id": "q081",
+      "letter": "V",
+      "category": "cografya",
+      "answer": "Van Gölü",
+      "question": "Türkiye'nin en büyük gölü."
+    },
+    {
+      "id": "q082",
+      "letter": "V",
+      "category": "bilim",
+      "answer": "Volkan",
+      "question": "Magma ve gazların yeryüzüne çıkabildiği yer kabuğu oluşumu."
+    },
+    {
+      "id": "q083",
+      "letter": "V",
+      "category": "tarih",
+      "answer": "Viyana Kuşatması",
+      "question": "Osmanlı ordusunun 1683'te Avusturya başkentine yönelik kuşatma girişimi."
+    },
+    {
+      "id": "q084",
+      "letter": "V",
+      "category": "spor",
+      "answer": "Voleybol",
+      "question": "Altışar kişilik takımların file üzerinden top geçirdiği spor."
+    },
+    {
+      "id": "q085",
+      "letter": "Y",
+      "category": "cografya",
+      "answer": "Yalova",
+      "question": "Marmara Bölgesi'nde kaplıcalarıyla bilinen ilimiz."
+    },
+    {
+      "id": "q086",
+      "letter": "Y",
+      "category": "bilim",
+      "answer": "Yörünge",
+      "question": "Bir gök cisminin veya uydunun izlediği yol."
+    },
+    {
+      "id": "q087",
+      "letter": "Y",
+      "category": "tarih",
+      "answer": "Yassıçemen Savaşı",
+      "question": "1230'da Anadolu Selçukluları ile Harzemşahlar arasında yapılan savaş."
+    },
+    {
+      "id": "q088",
+      "letter": "Y",
+      "category": "spor",
+      "answer": "Yüzme",
+      "question": "Suda kulaç ve ayak hareketleriyle ilerleme sporu."
+    },
+    {
+      "id": "q089",
+      "letter": "Z",
+      "category": "cografya",
+      "answer": "Zonguldak",
+      "question": "Taş kömürü madenciliğiyle tanınan Karadeniz ilimiz."
+    },
+    {
+      "id": "q090",
+      "letter": "Z",
+      "category": "bilim",
+      "answer": "Zooloji",
+      "question": "Hayvanları inceleyen bilim dalı."
+    },
+    {
+      "id": "q091",
+      "letter": "Z",
+      "category": "tarih",
+      "answer": "Ziggurat",
+      "question": "Mezopotamya uygarlıklarında görülen basamaklı tapınak yapısı."
+    },
+    {
+      "id": "q092",
+      "letter": "Z",
+      "category": "genel",
+      "answer": "Zeybek",
+      "question": "Ege yöresiyle özdeşleşen bir halk oyunu."
+    },
+    {
+      "id": "country-AD",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Andorra",
+      "question": "Başkenti Andorra la Vella olan ülke."
+    },
+    {
+      "id": "capital-AD",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Andorra la Vella",
+      "question": "Andorra ülkesinin başkenti."
+    },
+    {
+      "id": "country-AE",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Birleşik Arap Emirlikleri",
+      "question": "Başkenti Abu Dabi olan ülke."
+    },
+    {
+      "id": "capital-AE",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Abu Dabi",
+      "question": "Birleşik Arap Emirlikleri ülkesinin başkenti."
+    },
+    {
+      "id": "country-AF",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Afganistan",
+      "question": "Başkenti Kabil olan ülke."
+    },
+    {
+      "id": "capital-AF",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kabil",
+      "question": "Afganistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-AG",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Antigua ve Barbuda",
+      "question": "Başkenti Saint John's olan ülke."
+    },
+    {
+      "id": "capital-AG",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Saint John's",
+      "question": "Antigua ve Barbuda ülkesinin başkenti."
+    },
+    {
+      "id": "country-AL",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Arnavutluk",
+      "question": "Başkenti Tiran olan ülke."
+    },
+    {
+      "id": "capital-AL",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tiran",
+      "question": "Arnavutluk ülkesinin başkenti."
+    },
+    {
+      "id": "country-AM",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "Ermenistan",
+      "question": "Başkenti Erivan olan ülke."
+    },
+    {
+      "id": "capital-AM",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "Erivan",
+      "question": "Ermenistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-AO",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Angola",
+      "question": "Başkenti Luanda olan ülke."
+    },
+    {
+      "id": "capital-AO",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Luanda",
+      "question": "Angola ülkesinin başkenti."
+    },
+    {
+      "id": "country-AR",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Arjantin",
+      "question": "Başkenti Buenos Aires olan ülke."
+    },
+    {
+      "id": "capital-AR",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Buenos Aires",
+      "question": "Arjantin ülkesinin başkenti."
+    },
+    {
+      "id": "country-AT",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Avusturya",
+      "question": "Başkenti Viyana olan ülke."
+    },
+    {
+      "id": "capital-AT",
+      "letter": "V",
+      "category": "cografya",
+      "answer": "Viyana",
+      "question": "Avusturya ülkesinin başkenti."
+    },
+    {
+      "id": "country-AU",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Avustralya",
+      "question": "Başkenti Kanberra olan ülke."
+    },
+    {
+      "id": "capital-AU",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kanberra",
+      "question": "Avustralya ülkesinin başkenti."
+    },
+    {
+      "id": "country-AZ",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Azerbaycan",
+      "question": "Başkenti Bakü olan ülke."
+    },
+    {
+      "id": "capital-AZ",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bakü",
+      "question": "Azerbaycan ülkesinin başkenti."
+    },
+    {
+      "id": "country-BA",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bosna-Hersek",
+      "question": "Başkenti Saraybosna olan ülke."
+    },
+    {
+      "id": "capital-BA",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Saraybosna",
+      "question": "Bosna-Hersek ülkesinin başkenti."
+    },
+    {
+      "id": "country-BB",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Barbados",
+      "question": "Başkenti Bridgetown olan ülke."
+    },
+    {
+      "id": "capital-BB",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bridgetown",
+      "question": "Barbados ülkesinin başkenti."
+    },
+    {
+      "id": "country-BD",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bangladeş",
+      "question": "Başkenti Dakka olan ülke."
+    },
+    {
+      "id": "capital-BD",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Dakka",
+      "question": "Bangladeş ülkesinin başkenti."
+    },
+    {
+      "id": "country-BE",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Belçika",
+      "question": "Başkenti Brüksel olan ülke."
+    },
+    {
+      "id": "capital-BE",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Brüksel",
+      "question": "Belçika ülkesinin başkenti."
+    },
+    {
+      "id": "country-BF",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Burkina Faso",
+      "question": "Başkenti Vagadugu olan ülke."
+    },
+    {
+      "id": "capital-BF",
+      "letter": "V",
+      "category": "cografya",
+      "answer": "Vagadugu",
+      "question": "Burkina Faso ülkesinin başkenti."
+    },
+    {
+      "id": "country-BG",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bulgaristan",
+      "question": "Başkenti Sofya olan ülke."
+    },
+    {
+      "id": "capital-BG",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Sofya",
+      "question": "Bulgaristan ülkesinin başkenti."
+    },
+    {
+      "id": "country-BH",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bahreyn",
+      "question": "Başkenti Manama olan ülke."
+    },
+    {
+      "id": "capital-BH",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Manama",
+      "question": "Bahreyn ülkesinin başkenti."
+    },
+    {
+      "id": "country-BI",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Burundi",
+      "question": "Başkenti Gitega olan ülke."
+    },
+    {
+      "id": "capital-BI",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Gitega",
+      "question": "Burundi ülkesinin başkenti."
+    },
+    {
+      "id": "country-BJ",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Benin",
+      "question": "Başkenti Porto Novo olan ülke."
+    },
+    {
+      "id": "capital-BJ",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Porto Novo",
+      "question": "Benin ülkesinin başkenti."
+    },
+    {
+      "id": "country-BN",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Brunei",
+      "question": "Başkenti Bandar Seri Begawan olan ülke."
+    },
+    {
+      "id": "capital-BN",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bandar Seri Begawan",
+      "question": "Brunei ülkesinin başkenti."
+    },
+    {
+      "id": "country-BO",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bolivya",
+      "question": "Başkenti Sucre olan ülke."
+    },
+    {
+      "id": "capital-BO",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Sucre",
+      "question": "Bolivya ülkesinin başkenti."
+    },
+    {
+      "id": "country-BR",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Brezilya",
+      "question": "Başkenti Brasília olan ülke."
+    },
+    {
+      "id": "capital-BR",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Brasília",
+      "question": "Brezilya ülkesinin başkenti."
+    },
+    {
+      "id": "country-BS",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bahamalar",
+      "question": "Başkenti Nassau olan ülke."
+    },
+    {
+      "id": "capital-BS",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Nassau",
+      "question": "Bahamalar ülkesinin başkenti."
+    },
+    {
+      "id": "country-BT",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Butan",
+      "question": "Başkenti Thimphu olan ülke."
+    },
+    {
+      "id": "capital-BT",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Thimphu",
+      "question": "Butan ülkesinin başkenti."
+    },
+    {
+      "id": "country-BW",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Botsvana",
+      "question": "Başkenti Gaborone olan ülke."
+    },
+    {
+      "id": "capital-BW",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Gaborone",
+      "question": "Botsvana ülkesinin başkenti."
+    },
+    {
+      "id": "country-BY",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Belarus",
+      "question": "Başkenti Minsk olan ülke."
+    },
+    {
+      "id": "capital-BY",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Minsk",
+      "question": "Belarus ülkesinin başkenti."
+    },
+    {
+      "id": "country-BZ",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Belize",
+      "question": "Başkenti Belmopan olan ülke."
+    },
+    {
+      "id": "capital-BZ",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Belmopan",
+      "question": "Belize ülkesinin başkenti."
+    },
+    {
+      "id": "country-CA",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kanada",
+      "question": "Başkenti Ottawa olan ülke."
+    },
+    {
+      "id": "capital-CA",
+      "letter": "O",
+      "category": "cografya",
+      "answer": "Ottawa",
+      "question": "Kanada ülkesinin başkenti."
+    },
+    {
+      "id": "country-CD",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kongo Demokratik Cumhuriyeti",
+      "question": "Başkenti Kinşasa olan ülke."
+    },
+    {
+      "id": "capital-CD",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kinşasa",
+      "question": "Kongo Demokratik Cumhuriyeti ülkesinin başkenti."
+    },
+    {
+      "id": "country-CF",
+      "letter": "O",
+      "category": "cografya",
+      "answer": "Orta Afrika Cumhuriyeti",
+      "question": "Başkenti Bangui olan ülke."
+    },
+    {
+      "id": "capital-CF",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bangui",
+      "question": "Orta Afrika Cumhuriyeti ülkesinin başkenti."
+    },
+    {
+      "id": "country-CG",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kongo Cumhuriyeti",
+      "question": "Başkenti Brazzaville olan ülke."
+    },
+    {
+      "id": "capital-CG",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Brazzaville",
+      "question": "Kongo Cumhuriyeti ülkesinin başkenti."
+    },
+    {
+      "id": "country-CH",
+      "letter": "İ",
+      "category": "cografya",
+      "answer": "İsviçre",
+      "question": "Başkenti Bern olan ülke."
+    },
+    {
+      "id": "capital-CH",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bern",
+      "question": "İsviçre ülkesinin başkenti."
+    },
+    {
+      "id": "country-CI",
+      "letter": "F",
+      "category": "cografya",
+      "answer": "Fildişi Sahili",
+      "question": "Başkenti Yamussukro olan ülke."
+    },
+    {
+      "id": "capital-CI",
+      "letter": "Y",
+      "category": "cografya",
+      "answer": "Yamussukro",
+      "question": "Fildişi Sahili ülkesinin başkenti."
+    },
+    {
+      "id": "country-CL",
+      "letter": "Ş",
+      "category": "cografya",
+      "answer": "Şili",
+      "question": "Başkenti Santiago olan ülke."
+    },
+    {
+      "id": "capital-CL",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Santiago",
+      "question": "Şili ülkesinin başkenti."
+    },
+    {
+      "id": "country-CM",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kamerun",
+      "question": "Başkenti Yaoundé olan ülke."
+    },
+    {
+      "id": "capital-CM",
+      "letter": "Y",
+      "category": "cografya",
+      "answer": "Yaoundé",
+      "question": "Kamerun ülkesinin başkenti."
+    },
+    {
+      "id": "capital-CN",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Pekin",
+      "question": "Çin ülkesinin başkenti."
+    },
+    {
+      "id": "country-CO",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kolombiya",
+      "question": "Başkenti Bogotá olan ülke."
+    },
+    {
+      "id": "capital-CO",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bogotá",
+      "question": "Kolombiya ülkesinin başkenti."
+    },
+    {
+      "id": "country-CR",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kosta Rika",
+      "question": "Başkenti San José olan ülke."
+    },
+    {
+      "id": "capital-CR",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "San José",
+      "question": "Kosta Rika ülkesinin başkenti."
+    },
+    {
+      "id": "country-CU",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Küba",
+      "question": "Başkenti Havana olan ülke."
+    },
+    {
+      "id": "capital-CU",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Havana",
+      "question": "Küba ülkesinin başkenti."
+    },
+    {
+      "id": "country-CV",
+      "letter": "Y",
+      "category": "cografya",
+      "answer": "Yeşil Burun",
+      "question": "Başkenti Praia olan ülke."
+    },
+    {
+      "id": "capital-CV",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Praia",
+      "question": "Yeşil Burun ülkesinin başkenti."
+    },
+    {
+      "id": "country-CY",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kıbrıs",
+      "question": "Başkenti Lefkoşa olan ülke."
+    },
+    {
+      "id": "capital-CY",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Lefkoşa",
+      "question": "Kıbrıs ülkesinin başkenti."
+    },
+    {
+      "id": "capital-CZ",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Prag",
+      "question": "Çekya ülkesinin başkenti."
+    },
+    {
+      "id": "country-DE",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Almanya",
+      "question": "Başkenti Berlin olan ülke."
+    },
+    {
+      "id": "capital-DE",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Berlin",
+      "question": "Almanya ülkesinin başkenti."
+    },
+    {
+      "id": "country-DJ",
+      "letter": "C",
+      "category": "cografya",
+      "answer": "Cibuti",
+      "question": "Başkenti Cibuti olan ülke."
+    },
+    {
+      "id": "capital-DJ",
+      "letter": "C",
+      "category": "cografya",
+      "answer": "Cibuti",
+      "question": "Cibuti ülkesinin başkenti."
+    },
+    {
+      "id": "country-DK",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Danimarka",
+      "question": "Başkenti Kopenhag olan ülke."
+    },
+    {
+      "id": "capital-DK",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kopenhag",
+      "question": "Danimarka ülkesinin başkenti."
+    },
+    {
+      "id": "country-DM",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Dominika",
+      "question": "Başkenti Roseau olan ülke."
+    },
+    {
+      "id": "capital-DM",
+      "letter": "R",
+      "category": "cografya",
+      "answer": "Roseau",
+      "question": "Dominika ülkesinin başkenti."
+    },
+    {
+      "id": "country-DO",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Dominik Cumhuriyeti",
+      "question": "Başkenti Santo Domingo olan ülke."
+    },
+    {
+      "id": "capital-DO",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Santo Domingo",
+      "question": "Dominik Cumhuriyeti ülkesinin başkenti."
+    },
+    {
+      "id": "country-DZ",
+      "letter": "C",
+      "category": "cografya",
+      "answer": "Cezayir",
+      "question": "Başkenti Cezayir olan ülke."
+    },
+    {
+      "id": "capital-DZ",
+      "letter": "C",
+      "category": "cografya",
+      "answer": "Cezayir",
+      "question": "Cezayir ülkesinin başkenti."
+    },
+    {
+      "id": "country-EC",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "Ekvador",
+      "question": "Başkenti Kito olan ülke."
+    },
+    {
+      "id": "capital-EC",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kito",
+      "question": "Ekvador ülkesinin başkenti."
+    },
+    {
+      "id": "country-EE",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "Estonya",
+      "question": "Başkenti Tallinn olan ülke."
+    },
+    {
+      "id": "capital-EE",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tallinn",
+      "question": "Estonya ülkesinin başkenti."
+    },
+    {
+      "id": "country-EG",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Mısır",
+      "question": "Başkenti Kahire olan ülke."
+    },
+    {
+      "id": "capital-EG",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kahire",
+      "question": "Mısır ülkesinin başkenti."
+    },
+    {
+      "id": "country-ER",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "Eritre",
+      "question": "Başkenti Asmara olan ülke."
+    },
+    {
+      "id": "capital-ER",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Asmara",
+      "question": "Eritre ülkesinin başkenti."
+    },
+    {
+      "id": "country-ES",
+      "letter": "İ",
+      "category": "cografya",
+      "answer": "İspanya",
+      "question": "Başkenti Madrid olan ülke."
+    },
+    {
+      "id": "capital-ES",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Madrid",
+      "question": "İspanya ülkesinin başkenti."
+    },
+    {
+      "id": "country-ET",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "Etiyopya",
+      "question": "Başkenti Addis Ababa olan ülke."
+    },
+    {
+      "id": "capital-ET",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Addis Ababa",
+      "question": "Etiyopya ülkesinin başkenti."
+    },
+    {
+      "id": "country-FI",
+      "letter": "F",
+      "category": "cografya",
+      "answer": "Finlandiya",
+      "question": "Başkenti Helsinki olan ülke."
+    },
+    {
+      "id": "capital-FI",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Helsinki",
+      "question": "Finlandiya ülkesinin başkenti."
+    },
+    {
+      "id": "country-FJ",
+      "letter": "F",
+      "category": "cografya",
+      "answer": "Fiji",
+      "question": "Başkenti Suva olan ülke."
+    },
+    {
+      "id": "capital-FJ",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Suva",
+      "question": "Fiji ülkesinin başkenti."
+    },
+    {
+      "id": "country-FM",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Mikronezya",
+      "question": "Başkenti Palikir olan ülke."
+    },
+    {
+      "id": "capital-FM",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Palikir",
+      "question": "Mikronezya ülkesinin başkenti."
+    },
+    {
+      "id": "country-FR",
+      "letter": "F",
+      "category": "cografya",
+      "answer": "Fransa",
+      "question": "Başkenti Paris olan ülke."
+    },
+    {
+      "id": "capital-FR",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Paris",
+      "question": "Fransa ülkesinin başkenti."
+    },
+    {
+      "id": "country-GA",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Gabon",
+      "question": "Başkenti Libreville olan ülke."
+    },
+    {
+      "id": "capital-GA",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Libreville",
+      "question": "Gabon ülkesinin başkenti."
+    },
+    {
+      "id": "country-GB",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Birleşik Krallık",
+      "question": "Başkenti Londra olan ülke."
+    },
+    {
+      "id": "capital-GB",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Londra",
+      "question": "Birleşik Krallık ülkesinin başkenti."
+    },
+    {
+      "id": "country-GD",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Grenada",
+      "question": "Başkenti Saint George's olan ülke."
+    },
+    {
+      "id": "capital-GD",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Saint George's",
+      "question": "Grenada ülkesinin başkenti."
+    },
+    {
+      "id": "country-GE",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Gürcistan",
+      "question": "Başkenti Tiflis olan ülke."
+    },
+    {
+      "id": "capital-GE",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tiflis",
+      "question": "Gürcistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-GH",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Gana",
+      "question": "Başkenti Akra olan ülke."
+    },
+    {
+      "id": "capital-GH",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Akra",
+      "question": "Gana ülkesinin başkenti."
+    },
+    {
+      "id": "country-GM",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Gambiya",
+      "question": "Başkenti Banjul olan ülke."
+    },
+    {
+      "id": "capital-GM",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Banjul",
+      "question": "Gambiya ülkesinin başkenti."
+    },
+    {
+      "id": "country-GN",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Gine",
+      "question": "Başkenti Konakri olan ülke."
+    },
+    {
+      "id": "capital-GN",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Konakri",
+      "question": "Gine ülkesinin başkenti."
+    },
+    {
+      "id": "country-GR",
+      "letter": "Y",
+      "category": "cografya",
+      "answer": "Yunanistan",
+      "question": "Başkenti Atina olan ülke."
+    },
+    {
+      "id": "capital-GR",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Atina",
+      "question": "Yunanistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-GT",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Guatemala",
+      "question": "Başkenti Guatemala olan ülke."
+    },
+    {
+      "id": "capital-GT",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Guatemala",
+      "question": "Guatemala ülkesinin başkenti."
+    },
+    {
+      "id": "country-GW",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Gine-Bissau",
+      "question": "Başkenti Bissau olan ülke."
+    },
+    {
+      "id": "capital-GW",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bissau",
+      "question": "Gine-Bissau ülkesinin başkenti."
+    },
+    {
+      "id": "country-GY",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Guyana",
+      "question": "Başkenti Georgetown olan ülke."
+    },
+    {
+      "id": "capital-GY",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Georgetown",
+      "question": "Guyana ülkesinin başkenti."
+    },
+    {
+      "id": "country-HN",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Honduras",
+      "question": "Başkenti Tegusigalpa olan ülke."
+    },
+    {
+      "id": "capital-HN",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tegusigalpa",
+      "question": "Honduras ülkesinin başkenti."
+    },
+    {
+      "id": "country-HR",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Hırvatistan",
+      "question": "Başkenti Zagreb olan ülke."
+    },
+    {
+      "id": "capital-HR",
+      "letter": "Z",
+      "category": "cografya",
+      "answer": "Zagreb",
+      "question": "Hırvatistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-HT",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Haiti",
+      "question": "Başkenti Port-au-Prince olan ülke."
+    },
+    {
+      "id": "capital-HT",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Port-au-Prince",
+      "question": "Haiti ülkesinin başkenti."
+    },
+    {
+      "id": "country-HU",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Macaristan",
+      "question": "Başkenti Budapeşte olan ülke."
+    },
+    {
+      "id": "capital-HU",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Budapeşte",
+      "question": "Macaristan ülkesinin başkenti."
+    },
+    {
+      "id": "country-IE",
+      "letter": "İ",
+      "category": "cografya",
+      "answer": "İrlanda",
+      "question": "Başkenti Dublin olan ülke."
+    },
+    {
+      "id": "capital-IE",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Dublin",
+      "question": "İrlanda ülkesinin başkenti."
+    },
+    {
+      "id": "country-IN",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Hindistan",
+      "question": "Başkenti Yeni Delhi olan ülke."
+    },
+    {
+      "id": "capital-IN",
+      "letter": "Y",
+      "category": "cografya",
+      "answer": "Yeni Delhi",
+      "question": "Hindistan ülkesinin başkenti."
+    },
+    {
+      "id": "capital-IQ",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bağdat",
+      "question": "Irak ülkesinin başkenti."
+    },
+    {
+      "id": "country-IR",
+      "letter": "İ",
+      "category": "cografya",
+      "answer": "İran",
+      "question": "Başkenti Tahran olan ülke."
+    },
+    {
+      "id": "capital-IR",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tahran",
+      "question": "İran ülkesinin başkenti."
+    },
+    {
+      "id": "country-IS",
+      "letter": "İ",
+      "category": "cografya",
+      "answer": "İzlanda",
+      "question": "Başkenti Reykjavik olan ülke."
+    },
+    {
+      "id": "capital-IS",
+      "letter": "R",
+      "category": "cografya",
+      "answer": "Reykjavik",
+      "question": "İzlanda ülkesinin başkenti."
+    },
+    {
+      "id": "country-IT",
+      "letter": "İ",
+      "category": "cografya",
+      "answer": "İtalya",
+      "question": "Başkenti Roma olan ülke."
+    },
+    {
+      "id": "capital-IT",
+      "letter": "R",
+      "category": "cografya",
+      "answer": "Roma",
+      "question": "İtalya ülkesinin başkenti."
+    },
+    {
+      "id": "capital-JM",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kingston",
+      "question": "Jamaika ülkesinin başkenti."
+    },
+    {
+      "id": "capital-JO",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Amman",
+      "question": "Ürdün ülkesinin başkenti."
+    },
+    {
+      "id": "capital-JP",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tokyo",
+      "question": "Japonya ülkesinin başkenti."
+    },
+    {
+      "id": "country-KE",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kenya",
+      "question": "Başkenti Nairobi olan ülke."
+    },
+    {
+      "id": "capital-KE",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Nairobi",
+      "question": "Kenya ülkesinin başkenti."
+    },
+    {
+      "id": "country-KG",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kırgızistan",
+      "question": "Başkenti Bişkek olan ülke."
+    },
+    {
+      "id": "capital-KG",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bişkek",
+      "question": "Kırgızistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-KH",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kamboçya",
+      "question": "Başkenti Pnom Pen olan ülke."
+    },
+    {
+      "id": "capital-KH",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Pnom Pen",
+      "question": "Kamboçya ülkesinin başkenti."
+    },
+    {
+      "id": "country-KM",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Komorlar",
+      "question": "Başkenti Moroni olan ülke."
+    },
+    {
+      "id": "capital-KM",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Moroni",
+      "question": "Komorlar ülkesinin başkenti."
+    },
+    {
+      "id": "country-KP",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kuzey Kore",
+      "question": "Başkenti Pyongyang olan ülke."
+    },
+    {
+      "id": "capital-KP",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Pyongyang",
+      "question": "Kuzey Kore ülkesinin başkenti."
+    },
+    {
+      "id": "country-KR",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Güney Kore",
+      "question": "Başkenti Seul olan ülke."
+    },
+    {
+      "id": "capital-KR",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Seul",
+      "question": "Güney Kore ülkesinin başkenti."
+    },
+    {
+      "id": "country-KW",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kuveyt",
+      "question": "Başkenti Kuveyt olan ülke."
+    },
+    {
+      "id": "capital-KW",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kuveyt",
+      "question": "Kuveyt ülkesinin başkenti."
+    },
+    {
+      "id": "country-KZ",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kazakistan",
+      "question": "Başkenti Astana olan ülke."
+    },
+    {
+      "id": "capital-KZ",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Astana",
+      "question": "Kazakistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-LA",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Laos",
+      "question": "Başkenti Vientiane olan ülke."
+    },
+    {
+      "id": "capital-LA",
+      "letter": "V",
+      "category": "cografya",
+      "answer": "Vientiane",
+      "question": "Laos ülkesinin başkenti."
+    },
+    {
+      "id": "capital-LB",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Beyrut",
+      "question": "Lübnan ülkesinin başkenti."
+    },
+    {
+      "id": "country-LC",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Saint Lucia",
+      "question": "Başkenti Castries olan ülke."
+    },
+    {
+      "id": "capital-LC",
+      "letter": "C",
+      "category": "cografya",
+      "answer": "Castries",
+      "question": "Saint Lucia ülkesinin başkenti."
+    },
+    {
+      "id": "country-LI",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Lihtenştayn",
+      "question": "Başkenti Vaduz olan ülke."
+    },
+    {
+      "id": "capital-LI",
+      "letter": "V",
+      "category": "cografya",
+      "answer": "Vaduz",
+      "question": "Lihtenştayn ülkesinin başkenti."
+    },
+    {
+      "id": "country-LR",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Liberya",
+      "question": "Başkenti Monrovia olan ülke."
+    },
+    {
+      "id": "capital-LR",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Monrovia",
+      "question": "Liberya ülkesinin başkenti."
+    },
+    {
+      "id": "country-LS",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Lesotho",
+      "question": "Başkenti Maseru olan ülke."
+    },
+    {
+      "id": "capital-LS",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Maseru",
+      "question": "Lesotho ülkesinin başkenti."
+    },
+    {
+      "id": "country-LT",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Litvanya",
+      "question": "Başkenti Vilnius olan ülke."
+    },
+    {
+      "id": "capital-LT",
+      "letter": "V",
+      "category": "cografya",
+      "answer": "Vilnius",
+      "question": "Litvanya ülkesinin başkenti."
+    },
+    {
+      "id": "country-LU",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Lüksemburg",
+      "question": "Başkenti Lüksemburg olan ülke."
+    },
+    {
+      "id": "capital-LU",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Lüksemburg",
+      "question": "Lüksemburg ülkesinin başkenti."
+    },
+    {
+      "id": "country-LV",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Letonya",
+      "question": "Başkenti Riga olan ülke."
+    },
+    {
+      "id": "capital-LV",
+      "letter": "R",
+      "category": "cografya",
+      "answer": "Riga",
+      "question": "Letonya ülkesinin başkenti."
+    },
+    {
+      "id": "country-LY",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Libya",
+      "question": "Başkenti Trablus olan ülke."
+    },
+    {
+      "id": "capital-LY",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Trablus",
+      "question": "Libya ülkesinin başkenti."
+    },
+    {
+      "id": "country-MA",
+      "letter": "F",
+      "category": "cografya",
+      "answer": "Fas",
+      "question": "Başkenti Rabat olan ülke."
+    },
+    {
+      "id": "capital-MA",
+      "letter": "R",
+      "category": "cografya",
+      "answer": "Rabat",
+      "question": "Fas ülkesinin başkenti."
+    },
+    {
+      "id": "country-MC",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Monako",
+      "question": "Başkenti Monako olan ülke."
+    },
+    {
+      "id": "capital-MC",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Monako",
+      "question": "Monako ülkesinin başkenti."
+    },
+    {
+      "id": "country-MD",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Moldova",
+      "question": "Başkenti Kişinev olan ülke."
+    },
+    {
+      "id": "capital-MD",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kişinev",
+      "question": "Moldova ülkesinin başkenti."
+    },
+    {
+      "id": "country-ME",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Karadağ",
+      "question": "Başkenti Podgoritsa olan ülke."
+    },
+    {
+      "id": "capital-ME",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Podgoritsa",
+      "question": "Karadağ ülkesinin başkenti."
+    },
+    {
+      "id": "country-MG",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Madagaskar",
+      "question": "Başkenti Antananarivo olan ülke."
+    },
+    {
+      "id": "capital-MG",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Antananarivo",
+      "question": "Madagaskar ülkesinin başkenti."
+    },
+    {
+      "id": "country-MH",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Marshall Adaları",
+      "question": "Başkenti Majuro olan ülke."
+    },
+    {
+      "id": "capital-MH",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Majuro",
+      "question": "Marshall Adaları ülkesinin başkenti."
+    },
+    {
+      "id": "country-MK",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kuzey Makedonya",
+      "question": "Başkenti Üsküp olan ülke."
+    },
+    {
+      "id": "country-ML",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Mali",
+      "question": "Başkenti Bamako olan ülke."
+    },
+    {
+      "id": "capital-ML",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bamako",
+      "question": "Mali ülkesinin başkenti."
+    },
+    {
+      "id": "country-MN",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Moğolistan",
+      "question": "Başkenti Ulan Batur olan ülke."
+    },
+    {
+      "id": "capital-MN",
+      "letter": "U",
+      "category": "cografya",
+      "answer": "Ulan Batur",
+      "question": "Moğolistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-MR",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Moritanya",
+      "question": "Başkenti Nuakşot olan ülke."
+    },
+    {
+      "id": "capital-MR",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Nuakşot",
+      "question": "Moritanya ülkesinin başkenti."
+    },
+    {
+      "id": "country-MT",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Malta",
+      "question": "Başkenti Valletta olan ülke."
+    },
+    {
+      "id": "capital-MT",
+      "letter": "V",
+      "category": "cografya",
+      "answer": "Valletta",
+      "question": "Malta ülkesinin başkenti."
+    },
+    {
+      "id": "country-MU",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Mauritius",
+      "question": "Başkenti Port Louis olan ülke."
+    },
+    {
+      "id": "capital-MU",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Port Louis",
+      "question": "Mauritius ülkesinin başkenti."
+    },
+    {
+      "id": "country-MV",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Maldivler",
+      "question": "Başkenti Male olan ülke."
+    },
+    {
+      "id": "capital-MV",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Male",
+      "question": "Maldivler ülkesinin başkenti."
+    },
+    {
+      "id": "country-MW",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Malavi",
+      "question": "Başkenti Lilongwe olan ülke."
+    },
+    {
+      "id": "capital-MW",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Lilongwe",
+      "question": "Malavi ülkesinin başkenti."
+    },
+    {
+      "id": "country-MX",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Meksika",
+      "question": "Başkenti Meksiko olan ülke."
+    },
+    {
+      "id": "capital-MX",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Meksiko",
+      "question": "Meksika ülkesinin başkenti."
+    },
+    {
+      "id": "country-MY",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Malezya",
+      "question": "Başkenti Kuala Lumpur olan ülke."
+    },
+    {
+      "id": "capital-MY",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kuala Lumpur",
+      "question": "Malezya ülkesinin başkenti."
+    },
+    {
+      "id": "country-MZ",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Mozambik",
+      "question": "Başkenti Maputo olan ülke."
+    },
+    {
+      "id": "capital-MZ",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Maputo",
+      "question": "Mozambik ülkesinin başkenti."
+    },
+    {
+      "id": "country-NA",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Namibya",
+      "question": "Başkenti Windhoek olan ülke."
+    },
+    {
+      "id": "country-NE",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Nijer",
+      "question": "Başkenti Niamey olan ülke."
+    },
+    {
+      "id": "capital-NE",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Niamey",
+      "question": "Nijer ülkesinin başkenti."
+    },
+    {
+      "id": "country-NG",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Nijerya",
+      "question": "Başkenti Abuja olan ülke."
+    },
+    {
+      "id": "capital-NG",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Abuja",
+      "question": "Nijerya ülkesinin başkenti."
+    },
+    {
+      "id": "country-NI",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Nikaragua",
+      "question": "Başkenti Managua olan ülke."
+    },
+    {
+      "id": "capital-NI",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Managua",
+      "question": "Nikaragua ülkesinin başkenti."
+    },
+    {
+      "id": "country-NL",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Hollanda",
+      "question": "Başkenti Amsterdam olan ülke."
+    },
+    {
+      "id": "capital-NL",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Amsterdam",
+      "question": "Hollanda ülkesinin başkenti."
+    },
+    {
+      "id": "country-NO",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Norveç",
+      "question": "Başkenti Oslo olan ülke."
+    },
+    {
+      "id": "capital-NO",
+      "letter": "O",
+      "category": "cografya",
+      "answer": "Oslo",
+      "question": "Norveç ülkesinin başkenti."
+    },
+    {
+      "id": "country-NP",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Nepal",
+      "question": "Başkenti Katmandu olan ülke."
+    },
+    {
+      "id": "capital-NP",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Katmandu",
+      "question": "Nepal ülkesinin başkenti."
+    },
+    {
+      "id": "country-NZ",
+      "letter": "Y",
+      "category": "cografya",
+      "answer": "Yeni Zelanda",
+      "question": "Başkenti Wellington olan ülke."
+    },
+    {
+      "id": "country-OM",
+      "letter": "U",
+      "category": "cografya",
+      "answer": "Umman",
+      "question": "Başkenti Maskat olan ülke."
+    },
+    {
+      "id": "capital-OM",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Maskat",
+      "question": "Umman ülkesinin başkenti."
+    },
+    {
+      "id": "country-PA",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Panama",
+      "question": "Başkenti Panama olan ülke."
+    },
+    {
+      "id": "capital-PA",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Panama",
+      "question": "Panama ülkesinin başkenti."
+    },
+    {
+      "id": "country-PE",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Peru",
+      "question": "Başkenti Lima olan ülke."
+    },
+    {
+      "id": "capital-PE",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Lima",
+      "question": "Peru ülkesinin başkenti."
+    },
+    {
+      "id": "country-PG",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Papua Yeni Gine",
+      "question": "Başkenti Port Moresby olan ülke."
+    },
+    {
+      "id": "capital-PG",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Port Moresby",
+      "question": "Papua Yeni Gine ülkesinin başkenti."
+    },
+    {
+      "id": "country-PH",
+      "letter": "F",
+      "category": "cografya",
+      "answer": "Filipinler",
+      "question": "Başkenti Manila olan ülke."
+    },
+    {
+      "id": "capital-PH",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Manila",
+      "question": "Filipinler ülkesinin başkenti."
+    },
+    {
+      "id": "country-PK",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Pakistan",
+      "question": "Başkenti İslamabad olan ülke."
+    },
+    {
+      "id": "capital-PK",
+      "letter": "İ",
+      "category": "cografya",
+      "answer": "İslamabad",
+      "question": "Pakistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-PL",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Polonya",
+      "question": "Başkenti Varşova olan ülke."
+    },
+    {
+      "id": "capital-PL",
+      "letter": "V",
+      "category": "cografya",
+      "answer": "Varşova",
+      "question": "Polonya ülkesinin başkenti."
+    },
+    {
+      "id": "country-PT",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Portekiz",
+      "question": "Başkenti Lizbon olan ülke."
+    },
+    {
+      "id": "capital-PT",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Lizbon",
+      "question": "Portekiz ülkesinin başkenti."
+    },
+    {
+      "id": "country-PY",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Paraguay",
+      "question": "Başkenti Asunción olan ülke."
+    },
+    {
+      "id": "capital-PY",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Asunción",
+      "question": "Paraguay ülkesinin başkenti."
+    },
+    {
+      "id": "country-QA",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Katar",
+      "question": "Başkenti Doha olan ülke."
+    },
+    {
+      "id": "capital-QA",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Doha",
+      "question": "Katar ülkesinin başkenti."
+    },
+    {
+      "id": "country-RO",
+      "letter": "R",
+      "category": "cografya",
+      "answer": "Romanya",
+      "question": "Başkenti Bükreş olan ülke."
+    },
+    {
+      "id": "capital-RO",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bükreş",
+      "question": "Romanya ülkesinin başkenti."
+    },
+    {
+      "id": "country-RS",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Sırbistan",
+      "question": "Başkenti Belgrad olan ülke."
+    },
+    {
+      "id": "capital-RS",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Belgrad",
+      "question": "Sırbistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-RU",
+      "letter": "R",
+      "category": "cografya",
+      "answer": "Rusya",
+      "question": "Başkenti Moskova olan ülke."
+    },
+    {
+      "id": "capital-RU",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Moskova",
+      "question": "Rusya ülkesinin başkenti."
+    },
+    {
+      "id": "country-RW",
+      "letter": "R",
+      "category": "cografya",
+      "answer": "Ruanda",
+      "question": "Başkenti Kigali olan ülke."
+    },
+    {
+      "id": "capital-RW",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kigali",
+      "question": "Ruanda ülkesinin başkenti."
+    },
+    {
+      "id": "country-SA",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Suudi Arabistan",
+      "question": "Başkenti Riyad olan ülke."
+    },
+    {
+      "id": "capital-SA",
+      "letter": "R",
+      "category": "cografya",
+      "answer": "Riyad",
+      "question": "Suudi Arabistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-SB",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Solomon Adaları",
+      "question": "Başkenti Honiara olan ülke."
+    },
+    {
+      "id": "capital-SB",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Honiara",
+      "question": "Solomon Adaları ülkesinin başkenti."
+    },
+    {
+      "id": "country-SC",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Seyşeller",
+      "question": "Başkenti Victoria olan ülke."
+    },
+    {
+      "id": "capital-SC",
+      "letter": "V",
+      "category": "cografya",
+      "answer": "Victoria",
+      "question": "Seyşeller ülkesinin başkenti."
+    },
+    {
+      "id": "country-SD",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Sudan",
+      "question": "Başkenti Hartum olan ülke."
+    },
+    {
+      "id": "capital-SD",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Hartum",
+      "question": "Sudan ülkesinin başkenti."
+    },
+    {
+      "id": "country-SE",
+      "letter": "İ",
+      "category": "cografya",
+      "answer": "İsveç",
+      "question": "Başkenti Stockholm olan ülke."
+    },
+    {
+      "id": "capital-SE",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Stockholm",
+      "question": "İsveç ülkesinin başkenti."
+    },
+    {
+      "id": "country-SG",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Singapur",
+      "question": "Başkenti Singapur olan ülke."
+    },
+    {
+      "id": "capital-SG",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Singapur",
+      "question": "Singapur ülkesinin başkenti."
+    },
+    {
+      "id": "country-SI",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Slovenya",
+      "question": "Başkenti Ljubljana olan ülke."
+    },
+    {
+      "id": "capital-SI",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Ljubljana",
+      "question": "Slovenya ülkesinin başkenti."
+    },
+    {
+      "id": "country-SK",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Slovakya",
+      "question": "Başkenti Bratislava olan ülke."
+    },
+    {
+      "id": "capital-SK",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bratislava",
+      "question": "Slovakya ülkesinin başkenti."
+    },
+    {
+      "id": "country-SL",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Sierra Leone",
+      "question": "Başkenti Freetown olan ülke."
+    },
+    {
+      "id": "capital-SL",
+      "letter": "F",
+      "category": "cografya",
+      "answer": "Freetown",
+      "question": "Sierra Leone ülkesinin başkenti."
+    },
+    {
+      "id": "country-SM",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "San Marino",
+      "question": "Başkenti San Marino olan ülke."
+    },
+    {
+      "id": "capital-SM",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "San Marino",
+      "question": "San Marino ülkesinin başkenti."
+    },
+    {
+      "id": "country-SN",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Senegal",
+      "question": "Başkenti Dakar olan ülke."
+    },
+    {
+      "id": "capital-SN",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Dakar",
+      "question": "Senegal ülkesinin başkenti."
+    },
+    {
+      "id": "country-SO",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Somali",
+      "question": "Başkenti Mogadişu olan ülke."
+    },
+    {
+      "id": "capital-SO",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Mogadişu",
+      "question": "Somali ülkesinin başkenti."
+    },
+    {
+      "id": "country-SR",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Surinam",
+      "question": "Başkenti Paramaribo olan ülke."
+    },
+    {
+      "id": "capital-SR",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Paramaribo",
+      "question": "Surinam ülkesinin başkenti."
+    },
+    {
+      "id": "country-SS",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Güney Sudan",
+      "question": "Başkenti Juba olan ülke."
+    },
+    {
+      "id": "country-ST",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "São Tomé ve Príncipe",
+      "question": "Başkenti São Tomé olan ülke."
+    },
+    {
+      "id": "capital-ST",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "São Tomé",
+      "question": "São Tomé ve Príncipe ülkesinin başkenti."
+    },
+    {
+      "id": "country-SV",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "El Salvador",
+      "question": "Başkenti San Salvador olan ülke."
+    },
+    {
+      "id": "capital-SV",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "San Salvador",
+      "question": "El Salvador ülkesinin başkenti."
+    },
+    {
+      "id": "country-SY",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Suriye",
+      "question": "Başkenti Şam olan ülke."
+    },
+    {
+      "id": "capital-SY",
+      "letter": "Ş",
+      "category": "cografya",
+      "answer": "Şam",
+      "question": "Suriye ülkesinin başkenti."
+    },
+    {
+      "id": "capital-TD",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "Encemine",
+      "question": "Çad ülkesinin başkenti."
+    },
+    {
+      "id": "country-TG",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Togo",
+      "question": "Başkenti Lome olan ülke."
+    },
+    {
+      "id": "capital-TG",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Lome",
+      "question": "Togo ülkesinin başkenti."
+    },
+    {
+      "id": "country-TH",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tayland",
+      "question": "Başkenti Bangkok olan ülke."
+    },
+    {
+      "id": "capital-TH",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bangkok",
+      "question": "Tayland ülkesinin başkenti."
+    },
+    {
+      "id": "country-TJ",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tacikistan",
+      "question": "Başkenti Duşanbe olan ülke."
+    },
+    {
+      "id": "capital-TJ",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Duşanbe",
+      "question": "Tacikistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-TL",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Doğu Timor",
+      "question": "Başkenti Dili olan ülke."
+    },
+    {
+      "id": "capital-TL",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Dili",
+      "question": "Doğu Timor ülkesinin başkenti."
+    },
+    {
+      "id": "country-TM",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Türkmenistan",
+      "question": "Başkenti Aşkabat olan ülke."
+    },
+    {
+      "id": "capital-TM",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Aşkabat",
+      "question": "Türkmenistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-TN",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tunus",
+      "question": "Başkenti Tunus olan ülke."
+    },
+    {
+      "id": "capital-TN",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tunus",
+      "question": "Tunus ülkesinin başkenti."
+    },
+    {
+      "id": "country-TO",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tonga",
+      "question": "Başkenti Nuku'alofa olan ülke."
+    },
+    {
+      "id": "capital-TO",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Nuku'alofa",
+      "question": "Tonga ülkesinin başkenti."
+    },
+    {
+      "id": "country-TR",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Türkiye",
+      "question": "Başkenti Ankara olan ülke."
+    },
+    {
+      "id": "capital-TR",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Ankara",
+      "question": "Türkiye ülkesinin başkenti."
+    },
+    {
+      "id": "country-TT",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Trinidad ve Tobago",
+      "question": "Başkenti Port of Spain olan ülke."
+    },
+    {
+      "id": "capital-TT",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Port of Spain",
+      "question": "Trinidad ve Tobago ülkesinin başkenti."
+    },
+    {
+      "id": "country-TV",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tuvalu",
+      "question": "Başkenti Funafuti olan ülke."
+    },
+    {
+      "id": "capital-TV",
+      "letter": "F",
+      "category": "cografya",
+      "answer": "Funafuti",
+      "question": "Tuvalu ülkesinin başkenti."
+    },
+    {
+      "id": "country-TZ",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tanzanya",
+      "question": "Başkenti Dodoma olan ülke."
+    },
+    {
+      "id": "capital-TZ",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Dodoma",
+      "question": "Tanzanya ülkesinin başkenti."
+    },
+    {
+      "id": "country-UA",
+      "letter": "U",
+      "category": "cografya",
+      "answer": "Ukrayna",
+      "question": "Başkenti Kıyiv olan ülke."
+    },
+    {
+      "id": "capital-UA",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kıyiv",
+      "question": "Ukrayna ülkesinin başkenti."
+    },
+    {
+      "id": "country-UG",
+      "letter": "U",
+      "category": "cografya",
+      "answer": "Uganda",
+      "question": "Başkenti Kampala olan ülke."
+    },
+    {
+      "id": "capital-UG",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kampala",
+      "question": "Uganda ülkesinin başkenti."
+    },
+    {
+      "id": "country-US",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Amerika Birleşik Devletleri",
+      "question": "Başkenti Washington olan ülke."
+    },
+    {
+      "id": "country-UY",
+      "letter": "U",
+      "category": "cografya",
+      "answer": "Uruguay",
+      "question": "Başkenti Montevideo olan ülke."
+    },
+    {
+      "id": "capital-UY",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Montevideo",
+      "question": "Uruguay ülkesinin başkenti."
+    },
+    {
+      "id": "capital-UZ",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Taşkent",
+      "question": "Özbekistan ülkesinin başkenti."
+    },
+    {
+      "id": "country-VE",
+      "letter": "V",
+      "category": "cografya",
+      "answer": "Venezuela",
+      "question": "Başkenti Karakas olan ülke."
+    },
+    {
+      "id": "capital-VE",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Karakas",
+      "question": "Venezuela ülkesinin başkenti."
+    },
+    {
+      "id": "country-VN",
+      "letter": "V",
+      "category": "cografya",
+      "answer": "Vietnam",
+      "question": "Başkenti Hanoi olan ülke."
+    },
+    {
+      "id": "capital-VN",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Hanoi",
+      "question": "Vietnam ülkesinin başkenti."
+    },
+    {
+      "id": "country-VU",
+      "letter": "V",
+      "category": "cografya",
+      "answer": "Vanuatu",
+      "question": "Başkenti Port Vila olan ülke."
+    },
+    {
+      "id": "capital-VU",
+      "letter": "P",
+      "category": "cografya",
+      "answer": "Port Vila",
+      "question": "Vanuatu ülkesinin başkenti."
+    },
+    {
+      "id": "country-WS",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bağımsız Samoa Devleti",
+      "question": "Başkenti Apia olan ülke."
+    },
+    {
+      "id": "capital-WS",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Apia",
+      "question": "Bağımsız Samoa Devleti ülkesinin başkenti."
+    },
+    {
+      "id": "country-YE",
+      "letter": "Y",
+      "category": "cografya",
+      "answer": "Yemen",
+      "question": "Başkenti Sana olan ülke."
+    },
+    {
+      "id": "capital-YE",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Sana",
+      "question": "Yemen ülkesinin başkenti."
+    },
+    {
+      "id": "country-ZM",
+      "letter": "Z",
+      "category": "cografya",
+      "answer": "Zambiya",
+      "question": "Başkenti Lusaka olan ülke."
+    },
+    {
+      "id": "capital-ZM",
+      "letter": "L",
+      "category": "cografya",
+      "answer": "Lusaka",
+      "question": "Zambiya ülkesinin başkenti."
+    },
+    {
+      "id": "country-ZW",
+      "letter": "Z",
+      "category": "cografya",
+      "answer": "Zimbabve",
+      "question": "Başkenti Harare olan ülke."
+    },
+    {
+      "id": "capital-ZW",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Harare",
+      "question": "Zimbabve ülkesinin başkenti."
+    },
+    {
+      "id": "element-number-1",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Hidrojen",
+      "question": "Atom numarası 1 olan element."
+    },
+    {
+      "id": "element-symbol-1",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Hidrojen",
+      "question": "Kimyasal simgesi H olan element."
+    },
+    {
+      "id": "element-number-2",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Helyum",
+      "question": "Atom numarası 2 olan element."
+    },
+    {
+      "id": "element-symbol-2",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Helyum",
+      "question": "Kimyasal simgesi He olan element."
+    },
+    {
+      "id": "element-number-3",
+      "letter": "L",
+      "category": "bilim",
+      "answer": "Lityum",
+      "question": "Atom numarası 3 olan element."
+    },
+    {
+      "id": "element-symbol-3",
+      "letter": "L",
+      "category": "bilim",
+      "answer": "Lityum",
+      "question": "Kimyasal simgesi Li olan element."
+    },
+    {
+      "id": "element-number-4",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Berilyum",
+      "question": "Atom numarası 4 olan element."
+    },
+    {
+      "id": "element-symbol-4",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Berilyum",
+      "question": "Kimyasal simgesi Be olan element."
+    },
+    {
+      "id": "element-number-5",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Bor",
+      "question": "Atom numarası 5 olan element."
+    },
+    {
+      "id": "element-symbol-5",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Bor",
+      "question": "Kimyasal simgesi B olan element."
+    },
+    {
+      "id": "element-number-6",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Karbon",
+      "question": "Atom numarası 6 olan element."
+    },
+    {
+      "id": "element-symbol-6",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Karbon",
+      "question": "Kimyasal simgesi C olan element."
+    },
+    {
+      "id": "element-number-7",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Azot",
+      "question": "Atom numarası 7 olan element."
+    },
+    {
+      "id": "element-symbol-7",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Azot",
+      "question": "Kimyasal simgesi N olan element."
+    },
+    {
+      "id": "element-number-8",
+      "letter": "O",
+      "category": "bilim",
+      "answer": "Oksijen",
+      "question": "Atom numarası 8 olan element."
+    },
+    {
+      "id": "element-symbol-8",
+      "letter": "O",
+      "category": "bilim",
+      "answer": "Oksijen",
+      "question": "Kimyasal simgesi O olan element."
+    },
+    {
+      "id": "element-number-9",
+      "letter": "F",
+      "category": "bilim",
+      "answer": "Flor",
+      "question": "Atom numarası 9 olan element."
+    },
+    {
+      "id": "element-symbol-9",
+      "letter": "F",
+      "category": "bilim",
+      "answer": "Flor",
+      "question": "Kimyasal simgesi F olan element."
+    },
+    {
+      "id": "element-number-10",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Neon",
+      "question": "Atom numarası 10 olan element."
+    },
+    {
+      "id": "element-symbol-10",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Neon",
+      "question": "Kimyasal simgesi Ne olan element."
+    },
+    {
+      "id": "element-number-11",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Sodyum",
+      "question": "Atom numarası 11 olan element."
+    },
+    {
+      "id": "element-symbol-11",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Sodyum",
+      "question": "Kimyasal simgesi Na olan element."
+    },
+    {
+      "id": "element-number-12",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Magnezyum",
+      "question": "Atom numarası 12 olan element."
+    },
+    {
+      "id": "element-symbol-12",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Magnezyum",
+      "question": "Kimyasal simgesi Mg olan element."
+    },
+    {
+      "id": "element-number-13",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Alüminyum",
+      "question": "Atom numarası 13 olan element."
+    },
+    {
+      "id": "element-symbol-13",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Alüminyum",
+      "question": "Kimyasal simgesi Al olan element."
+    },
+    {
+      "id": "element-number-14",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Silisyum",
+      "question": "Atom numarası 14 olan element."
+    },
+    {
+      "id": "element-symbol-14",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Silisyum",
+      "question": "Kimyasal simgesi Si olan element."
+    },
+    {
+      "id": "element-number-15",
+      "letter": "F",
+      "category": "bilim",
+      "answer": "Fosfor",
+      "question": "Atom numarası 15 olan element."
+    },
+    {
+      "id": "element-symbol-15",
+      "letter": "F",
+      "category": "bilim",
+      "answer": "Fosfor",
+      "question": "Kimyasal simgesi P olan element."
+    },
+    {
+      "id": "element-number-16",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kükürt",
+      "question": "Atom numarası 16 olan element."
+    },
+    {
+      "id": "element-symbol-16",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kükürt",
+      "question": "Kimyasal simgesi S olan element."
+    },
+    {
+      "id": "element-number-17",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Klor",
+      "question": "Atom numarası 17 olan element."
+    },
+    {
+      "id": "element-symbol-17",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Klor",
+      "question": "Kimyasal simgesi Cl olan element."
+    },
+    {
+      "id": "element-number-18",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Argon",
+      "question": "Atom numarası 18 olan element."
+    },
+    {
+      "id": "element-symbol-18",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Argon",
+      "question": "Kimyasal simgesi Ar olan element."
+    },
+    {
+      "id": "element-number-19",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Potasyum",
+      "question": "Atom numarası 19 olan element."
+    },
+    {
+      "id": "element-symbol-19",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Potasyum",
+      "question": "Kimyasal simgesi K olan element."
+    },
+    {
+      "id": "element-number-20",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kalsiyum",
+      "question": "Atom numarası 20 olan element."
+    },
+    {
+      "id": "element-symbol-20",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kalsiyum",
+      "question": "Kimyasal simgesi Ca olan element."
+    },
+    {
+      "id": "element-number-21",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Skandiyum",
+      "question": "Atom numarası 21 olan element."
+    },
+    {
+      "id": "element-symbol-21",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Skandiyum",
+      "question": "Kimyasal simgesi Sc olan element."
+    },
+    {
+      "id": "element-number-22",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Titanyum",
+      "question": "Atom numarası 22 olan element."
+    },
+    {
+      "id": "element-symbol-22",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Titanyum",
+      "question": "Kimyasal simgesi Ti olan element."
+    },
+    {
+      "id": "element-number-23",
+      "letter": "V",
+      "category": "bilim",
+      "answer": "Vanadyum",
+      "question": "Atom numarası 23 olan element."
+    },
+    {
+      "id": "element-symbol-23",
+      "letter": "V",
+      "category": "bilim",
+      "answer": "Vanadyum",
+      "question": "Kimyasal simgesi V olan element."
+    },
+    {
+      "id": "element-number-24",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Krom",
+      "question": "Atom numarası 24 olan element."
+    },
+    {
+      "id": "element-symbol-24",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Krom",
+      "question": "Kimyasal simgesi Cr olan element."
+    },
+    {
+      "id": "element-number-25",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Manganez",
+      "question": "Atom numarası 25 olan element."
+    },
+    {
+      "id": "element-symbol-25",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Manganez",
+      "question": "Kimyasal simgesi Mn olan element."
+    },
+    {
+      "id": "element-number-26",
+      "letter": "D",
+      "category": "bilim",
+      "answer": "Demir",
+      "question": "Atom numarası 26 olan element."
+    },
+    {
+      "id": "element-symbol-26",
+      "letter": "D",
+      "category": "bilim",
+      "answer": "Demir",
+      "question": "Kimyasal simgesi Fe olan element."
+    },
+    {
+      "id": "element-number-27",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kobalt",
+      "question": "Atom numarası 27 olan element."
+    },
+    {
+      "id": "element-symbol-27",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kobalt",
+      "question": "Kimyasal simgesi Co olan element."
+    },
+    {
+      "id": "element-number-28",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Nikel",
+      "question": "Atom numarası 28 olan element."
+    },
+    {
+      "id": "element-symbol-28",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Nikel",
+      "question": "Kimyasal simgesi Ni olan element."
+    },
+    {
+      "id": "element-number-29",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Bakır",
+      "question": "Atom numarası 29 olan element."
+    },
+    {
+      "id": "element-symbol-29",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Bakır",
+      "question": "Kimyasal simgesi Cu olan element."
+    },
+    {
+      "id": "element-number-31",
+      "letter": "G",
+      "category": "bilim",
+      "answer": "Galyum",
+      "question": "Atom numarası 31 olan element."
+    },
+    {
+      "id": "element-symbol-31",
+      "letter": "G",
+      "category": "bilim",
+      "answer": "Galyum",
+      "question": "Kimyasal simgesi Ga olan element."
+    },
+    {
+      "id": "element-number-32",
+      "letter": "G",
+      "category": "bilim",
+      "answer": "Germanyum",
+      "question": "Atom numarası 32 olan element."
+    },
+    {
+      "id": "element-symbol-32",
+      "letter": "G",
+      "category": "bilim",
+      "answer": "Germanyum",
+      "question": "Kimyasal simgesi Ge olan element."
+    },
+    {
+      "id": "element-number-33",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Arsenik",
+      "question": "Atom numarası 33 olan element."
+    },
+    {
+      "id": "element-symbol-33",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Arsenik",
+      "question": "Kimyasal simgesi As olan element."
+    },
+    {
+      "id": "element-number-34",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Selenyum",
+      "question": "Atom numarası 34 olan element."
+    },
+    {
+      "id": "element-symbol-34",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Selenyum",
+      "question": "Kimyasal simgesi Se olan element."
+    },
+    {
+      "id": "element-number-35",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Brom",
+      "question": "Atom numarası 35 olan element."
+    },
+    {
+      "id": "element-symbol-35",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Brom",
+      "question": "Kimyasal simgesi Br olan element."
+    },
+    {
+      "id": "element-number-36",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kripton",
+      "question": "Atom numarası 36 olan element."
+    },
+    {
+      "id": "element-symbol-36",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kripton",
+      "question": "Kimyasal simgesi Kr olan element."
+    },
+    {
+      "id": "element-number-37",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Rubidyum",
+      "question": "Atom numarası 37 olan element."
+    },
+    {
+      "id": "element-symbol-37",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Rubidyum",
+      "question": "Kimyasal simgesi Rb olan element."
+    },
+    {
+      "id": "element-number-38",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Stronsiyum",
+      "question": "Atom numarası 38 olan element."
+    },
+    {
+      "id": "element-symbol-38",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Stronsiyum",
+      "question": "Kimyasal simgesi Sr olan element."
+    },
+    {
+      "id": "element-number-39",
+      "letter": "İ",
+      "category": "bilim",
+      "answer": "İtriyum",
+      "question": "Atom numarası 39 olan element."
+    },
+    {
+      "id": "element-symbol-39",
+      "letter": "İ",
+      "category": "bilim",
+      "answer": "İtriyum",
+      "question": "Kimyasal simgesi Y olan element."
+    },
+    {
+      "id": "element-number-40",
+      "letter": "Z",
+      "category": "bilim",
+      "answer": "Zirkonyum",
+      "question": "Atom numarası 40 olan element."
+    },
+    {
+      "id": "element-symbol-40",
+      "letter": "Z",
+      "category": "bilim",
+      "answer": "Zirkonyum",
+      "question": "Kimyasal simgesi Zr olan element."
+    },
+    {
+      "id": "element-number-41",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Niyobyum",
+      "question": "Atom numarası 41 olan element."
+    },
+    {
+      "id": "element-symbol-41",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Niyobyum",
+      "question": "Kimyasal simgesi Nb olan element."
+    },
+    {
+      "id": "element-number-42",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Molibden",
+      "question": "Atom numarası 42 olan element."
+    },
+    {
+      "id": "element-symbol-42",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Molibden",
+      "question": "Kimyasal simgesi Mo olan element."
+    },
+    {
+      "id": "element-number-43",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Teknesyum",
+      "question": "Atom numarası 43 olan element."
+    },
+    {
+      "id": "element-symbol-43",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Teknesyum",
+      "question": "Kimyasal simgesi Tc olan element."
+    },
+    {
+      "id": "element-number-44",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Rutenyum",
+      "question": "Atom numarası 44 olan element."
+    },
+    {
+      "id": "element-symbol-44",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Rutenyum",
+      "question": "Kimyasal simgesi Ru olan element."
+    },
+    {
+      "id": "element-number-45",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Rodyum",
+      "question": "Atom numarası 45 olan element."
+    },
+    {
+      "id": "element-symbol-45",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Rodyum",
+      "question": "Kimyasal simgesi Rh olan element."
+    },
+    {
+      "id": "element-number-46",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Paladyum",
+      "question": "Atom numarası 46 olan element."
+    },
+    {
+      "id": "element-symbol-46",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Paladyum",
+      "question": "Kimyasal simgesi Pd olan element."
+    },
+    {
+      "id": "element-number-47",
+      "letter": "G",
+      "category": "bilim",
+      "answer": "Gümüş",
+      "question": "Atom numarası 47 olan element."
+    },
+    {
+      "id": "element-symbol-47",
+      "letter": "G",
+      "category": "bilim",
+      "answer": "Gümüş",
+      "question": "Kimyasal simgesi Ag olan element."
+    },
+    {
+      "id": "element-number-48",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kadmiyum",
+      "question": "Atom numarası 48 olan element."
+    },
+    {
+      "id": "element-symbol-48",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kadmiyum",
+      "question": "Kimyasal simgesi Cd olan element."
+    },
+    {
+      "id": "element-number-49",
+      "letter": "İ",
+      "category": "bilim",
+      "answer": "İndiyum",
+      "question": "Atom numarası 49 olan element."
+    },
+    {
+      "id": "element-symbol-49",
+      "letter": "İ",
+      "category": "bilim",
+      "answer": "İndiyum",
+      "question": "Kimyasal simgesi In olan element."
+    },
+    {
+      "id": "element-number-50",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kalay",
+      "question": "Atom numarası 50 olan element."
+    },
+    {
+      "id": "element-symbol-50",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kalay",
+      "question": "Kimyasal simgesi Sn olan element."
+    },
+    {
+      "id": "element-number-51",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Antimon",
+      "question": "Atom numarası 51 olan element."
+    },
+    {
+      "id": "element-symbol-51",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Antimon",
+      "question": "Kimyasal simgesi Sb olan element."
+    },
+    {
+      "id": "element-number-52",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Tellür",
+      "question": "Atom numarası 52 olan element."
+    },
+    {
+      "id": "element-symbol-52",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Tellür",
+      "question": "Kimyasal simgesi Te olan element."
+    },
+    {
+      "id": "element-number-53",
+      "letter": "İ",
+      "category": "bilim",
+      "answer": "İyot",
+      "question": "Atom numarası 53 olan element."
+    },
+    {
+      "id": "element-symbol-53",
+      "letter": "İ",
+      "category": "bilim",
+      "answer": "İyot",
+      "question": "Kimyasal simgesi I olan element."
+    },
+    {
+      "id": "element-number-54",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Ksenon",
+      "question": "Atom numarası 54 olan element."
+    },
+    {
+      "id": "element-symbol-54",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Ksenon",
+      "question": "Kimyasal simgesi Xe olan element."
+    },
+    {
+      "id": "element-number-55",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Sezyum",
+      "question": "Atom numarası 55 olan element."
+    },
+    {
+      "id": "element-symbol-55",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Sezyum",
+      "question": "Kimyasal simgesi Cs olan element."
+    },
+    {
+      "id": "element-number-56",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Baryum",
+      "question": "Atom numarası 56 olan element."
+    },
+    {
+      "id": "element-symbol-56",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Baryum",
+      "question": "Kimyasal simgesi Ba olan element."
+    },
+    {
+      "id": "element-number-57",
+      "letter": "L",
+      "category": "bilim",
+      "answer": "Lantan",
+      "question": "Atom numarası 57 olan element."
+    },
+    {
+      "id": "element-symbol-57",
+      "letter": "L",
+      "category": "bilim",
+      "answer": "Lantan",
+      "question": "Kimyasal simgesi La olan element."
+    },
+    {
+      "id": "element-number-58",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Seryum",
+      "question": "Atom numarası 58 olan element."
+    },
+    {
+      "id": "element-symbol-58",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Seryum",
+      "question": "Kimyasal simgesi Ce olan element."
+    },
+    {
+      "id": "element-number-59",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Praseodim",
+      "question": "Atom numarası 59 olan element."
+    },
+    {
+      "id": "element-symbol-59",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Praseodim",
+      "question": "Kimyasal simgesi Pr olan element."
+    },
+    {
+      "id": "element-number-60",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Neodim",
+      "question": "Atom numarası 60 olan element."
+    },
+    {
+      "id": "element-symbol-60",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Neodim",
+      "question": "Kimyasal simgesi Nd olan element."
+    },
+    {
+      "id": "element-number-61",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Prometyum",
+      "question": "Atom numarası 61 olan element."
+    },
+    {
+      "id": "element-symbol-61",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Prometyum",
+      "question": "Kimyasal simgesi Pm olan element."
+    },
+    {
+      "id": "element-number-62",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Samaryum",
+      "question": "Atom numarası 62 olan element."
+    },
+    {
+      "id": "element-symbol-62",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Samaryum",
+      "question": "Kimyasal simgesi Sm olan element."
+    },
+    {
+      "id": "element-number-63",
+      "letter": "E",
+      "category": "bilim",
+      "answer": "Evropiyum",
+      "question": "Atom numarası 63 olan element."
+    },
+    {
+      "id": "element-symbol-63",
+      "letter": "E",
+      "category": "bilim",
+      "answer": "Evropiyum",
+      "question": "Kimyasal simgesi Eu olan element."
+    },
+    {
+      "id": "element-number-64",
+      "letter": "G",
+      "category": "bilim",
+      "answer": "Gadolinyum",
+      "question": "Atom numarası 64 olan element."
+    },
+    {
+      "id": "element-symbol-64",
+      "letter": "G",
+      "category": "bilim",
+      "answer": "Gadolinyum",
+      "question": "Kimyasal simgesi Gd olan element."
+    },
+    {
+      "id": "element-number-65",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Terbiyum",
+      "question": "Atom numarası 65 olan element."
+    },
+    {
+      "id": "element-symbol-65",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Terbiyum",
+      "question": "Kimyasal simgesi Tb olan element."
+    },
+    {
+      "id": "element-number-66",
+      "letter": "D",
+      "category": "bilim",
+      "answer": "Disprozyum",
+      "question": "Atom numarası 66 olan element."
+    },
+    {
+      "id": "element-symbol-66",
+      "letter": "D",
+      "category": "bilim",
+      "answer": "Disprozyum",
+      "question": "Kimyasal simgesi Dy olan element."
+    },
+    {
+      "id": "element-number-67",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Holmiyum",
+      "question": "Atom numarası 67 olan element."
+    },
+    {
+      "id": "element-symbol-67",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Holmiyum",
+      "question": "Kimyasal simgesi Ho olan element."
+    },
+    {
+      "id": "element-number-68",
+      "letter": "E",
+      "category": "bilim",
+      "answer": "Erbiyum",
+      "question": "Atom numarası 68 olan element."
+    },
+    {
+      "id": "element-symbol-68",
+      "letter": "E",
+      "category": "bilim",
+      "answer": "Erbiyum",
+      "question": "Kimyasal simgesi Er olan element."
+    },
+    {
+      "id": "element-number-69",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Tulyum",
+      "question": "Atom numarası 69 olan element."
+    },
+    {
+      "id": "element-symbol-69",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Tulyum",
+      "question": "Kimyasal simgesi Tm olan element."
+    },
+    {
+      "id": "element-number-70",
+      "letter": "İ",
+      "category": "bilim",
+      "answer": "İterbiyum",
+      "question": "Atom numarası 70 olan element."
+    },
+    {
+      "id": "element-symbol-70",
+      "letter": "İ",
+      "category": "bilim",
+      "answer": "İterbiyum",
+      "question": "Kimyasal simgesi Yb olan element."
+    },
+    {
+      "id": "element-number-71",
+      "letter": "L",
+      "category": "bilim",
+      "answer": "Lutesyum",
+      "question": "Atom numarası 71 olan element."
+    },
+    {
+      "id": "element-symbol-71",
+      "letter": "L",
+      "category": "bilim",
+      "answer": "Lutesyum",
+      "question": "Kimyasal simgesi Lu olan element."
+    },
+    {
+      "id": "element-number-72",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Hafniyum",
+      "question": "Atom numarası 72 olan element."
+    },
+    {
+      "id": "element-symbol-72",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Hafniyum",
+      "question": "Kimyasal simgesi Hf olan element."
+    },
+    {
+      "id": "element-number-73",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Tantal",
+      "question": "Atom numarası 73 olan element."
+    },
+    {
+      "id": "element-symbol-73",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Tantal",
+      "question": "Kimyasal simgesi Ta olan element."
+    },
+    {
+      "id": "element-number-74",
+      "letter": "V",
+      "category": "bilim",
+      "answer": "Volfram",
+      "question": "Atom numarası 74 olan element."
+    },
+    {
+      "id": "element-symbol-74",
+      "letter": "V",
+      "category": "bilim",
+      "answer": "Volfram",
+      "question": "Kimyasal simgesi W olan element."
+    },
+    {
+      "id": "element-number-75",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Renyum",
+      "question": "Atom numarası 75 olan element."
+    },
+    {
+      "id": "element-symbol-75",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Renyum",
+      "question": "Kimyasal simgesi Re olan element."
+    },
+    {
+      "id": "element-number-76",
+      "letter": "O",
+      "category": "bilim",
+      "answer": "Osmiyum",
+      "question": "Atom numarası 76 olan element."
+    },
+    {
+      "id": "element-symbol-76",
+      "letter": "O",
+      "category": "bilim",
+      "answer": "Osmiyum",
+      "question": "Kimyasal simgesi Os olan element."
+    },
+    {
+      "id": "element-number-77",
+      "letter": "İ",
+      "category": "bilim",
+      "answer": "İridyum",
+      "question": "Atom numarası 77 olan element."
+    },
+    {
+      "id": "element-symbol-77",
+      "letter": "İ",
+      "category": "bilim",
+      "answer": "İridyum",
+      "question": "Kimyasal simgesi Ir olan element."
+    },
+    {
+      "id": "element-number-78",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Platin",
+      "question": "Atom numarası 78 olan element."
+    },
+    {
+      "id": "element-symbol-78",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Platin",
+      "question": "Kimyasal simgesi Pt olan element."
+    },
+    {
+      "id": "element-number-79",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Altın",
+      "question": "Atom numarası 79 olan element."
+    },
+    {
+      "id": "element-symbol-79",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Altın",
+      "question": "Kimyasal simgesi Au olan element."
+    },
+    {
+      "id": "element-number-80",
+      "letter": "C",
+      "category": "bilim",
+      "answer": "Cıva",
+      "question": "Atom numarası 80 olan element."
+    },
+    {
+      "id": "element-symbol-80",
+      "letter": "C",
+      "category": "bilim",
+      "answer": "Cıva",
+      "question": "Kimyasal simgesi Hg olan element."
+    },
+    {
+      "id": "element-number-81",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Talyum",
+      "question": "Atom numarası 81 olan element."
+    },
+    {
+      "id": "element-symbol-81",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Talyum",
+      "question": "Kimyasal simgesi Tl olan element."
+    },
+    {
+      "id": "element-number-82",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kurşun",
+      "question": "Atom numarası 82 olan element."
+    },
+    {
+      "id": "element-symbol-82",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kurşun",
+      "question": "Kimyasal simgesi Pb olan element."
+    },
+    {
+      "id": "element-number-83",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Bizmut",
+      "question": "Atom numarası 83 olan element."
+    },
+    {
+      "id": "element-symbol-83",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Bizmut",
+      "question": "Kimyasal simgesi Bi olan element."
+    },
+    {
+      "id": "element-number-84",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Polonyum",
+      "question": "Atom numarası 84 olan element."
+    },
+    {
+      "id": "element-symbol-84",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Polonyum",
+      "question": "Kimyasal simgesi Po olan element."
+    },
+    {
+      "id": "element-number-85",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Astatin",
+      "question": "Atom numarası 85 olan element."
+    },
+    {
+      "id": "element-symbol-85",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Astatin",
+      "question": "Kimyasal simgesi At olan element."
+    },
+    {
+      "id": "element-number-86",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Radon",
+      "question": "Atom numarası 86 olan element."
+    },
+    {
+      "id": "element-symbol-86",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Radon",
+      "question": "Kimyasal simgesi Rn olan element."
+    },
+    {
+      "id": "element-number-87",
+      "letter": "F",
+      "category": "bilim",
+      "answer": "Fransiyum",
+      "question": "Atom numarası 87 olan element."
+    },
+    {
+      "id": "element-symbol-87",
+      "letter": "F",
+      "category": "bilim",
+      "answer": "Fransiyum",
+      "question": "Kimyasal simgesi Fr olan element."
+    },
+    {
+      "id": "element-number-88",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Radyum",
+      "question": "Atom numarası 88 olan element."
+    },
+    {
+      "id": "element-symbol-88",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Radyum",
+      "question": "Kimyasal simgesi Ra olan element."
+    },
+    {
+      "id": "element-number-89",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Aktinyum",
+      "question": "Atom numarası 89 olan element."
+    },
+    {
+      "id": "element-symbol-89",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Aktinyum",
+      "question": "Kimyasal simgesi Ac olan element."
+    },
+    {
+      "id": "element-number-90",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Toryum",
+      "question": "Atom numarası 90 olan element."
+    },
+    {
+      "id": "element-symbol-90",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Toryum",
+      "question": "Kimyasal simgesi Th olan element."
+    },
+    {
+      "id": "element-number-91",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Protaktinyum",
+      "question": "Atom numarası 91 olan element."
+    },
+    {
+      "id": "element-symbol-91",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Protaktinyum",
+      "question": "Kimyasal simgesi Pa olan element."
+    },
+    {
+      "id": "element-number-92",
+      "letter": "U",
+      "category": "bilim",
+      "answer": "Uranyum",
+      "question": "Atom numarası 92 olan element."
+    },
+    {
+      "id": "element-symbol-92",
+      "letter": "U",
+      "category": "bilim",
+      "answer": "Uranyum",
+      "question": "Kimyasal simgesi U olan element."
+    },
+    {
+      "id": "element-number-93",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Neptünyum",
+      "question": "Atom numarası 93 olan element."
+    },
+    {
+      "id": "element-symbol-93",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Neptünyum",
+      "question": "Kimyasal simgesi Np olan element."
+    },
+    {
+      "id": "element-number-94",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Plütonyum",
+      "question": "Atom numarası 94 olan element."
+    },
+    {
+      "id": "element-symbol-94",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Plütonyum",
+      "question": "Kimyasal simgesi Pu olan element."
+    },
+    {
+      "id": "element-number-95",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Amerikyum",
+      "question": "Atom numarası 95 olan element."
+    },
+    {
+      "id": "element-symbol-95",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Amerikyum",
+      "question": "Kimyasal simgesi Am olan element."
+    },
+    {
+      "id": "element-number-96",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Küriyum",
+      "question": "Atom numarası 96 olan element."
+    },
+    {
+      "id": "element-symbol-96",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Küriyum",
+      "question": "Kimyasal simgesi Cm olan element."
+    },
+    {
+      "id": "element-number-97",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Berkelyum",
+      "question": "Atom numarası 97 olan element."
+    },
+    {
+      "id": "element-symbol-97",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Berkelyum",
+      "question": "Kimyasal simgesi Bk olan element."
+    },
+    {
+      "id": "element-number-98",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kaliforniyum",
+      "question": "Atom numarası 98 olan element."
+    },
+    {
+      "id": "element-symbol-98",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kaliforniyum",
+      "question": "Kimyasal simgesi Cf olan element."
+    },
+    {
+      "id": "element-number-99",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Aynştaynyum",
+      "question": "Atom numarası 99 olan element."
+    },
+    {
+      "id": "element-symbol-99",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Aynştaynyum",
+      "question": "Kimyasal simgesi Es olan element."
+    },
+    {
+      "id": "element-number-100",
+      "letter": "F",
+      "category": "bilim",
+      "answer": "Fermiyum",
+      "question": "Atom numarası 100 olan element."
+    },
+    {
+      "id": "element-symbol-100",
+      "letter": "F",
+      "category": "bilim",
+      "answer": "Fermiyum",
+      "question": "Kimyasal simgesi Fm olan element."
+    },
+    {
+      "id": "element-number-101",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Mendelevyum",
+      "question": "Atom numarası 101 olan element."
+    },
+    {
+      "id": "element-symbol-101",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Mendelevyum",
+      "question": "Kimyasal simgesi Md olan element."
+    },
+    {
+      "id": "element-number-102",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Nobelyum",
+      "question": "Atom numarası 102 olan element."
+    },
+    {
+      "id": "element-symbol-102",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Nobelyum",
+      "question": "Kimyasal simgesi No olan element."
+    },
+    {
+      "id": "element-number-103",
+      "letter": "L",
+      "category": "bilim",
+      "answer": "Lavrensiyum",
+      "question": "Atom numarası 103 olan element."
+    },
+    {
+      "id": "element-symbol-103",
+      "letter": "L",
+      "category": "bilim",
+      "answer": "Lavrensiyum",
+      "question": "Kimyasal simgesi Lr olan element."
+    },
+    {
+      "id": "element-number-104",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Rutherfordiyum",
+      "question": "Atom numarası 104 olan element."
+    },
+    {
+      "id": "element-symbol-104",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Rutherfordiyum",
+      "question": "Kimyasal simgesi Rf olan element."
+    },
+    {
+      "id": "element-number-105",
+      "letter": "D",
+      "category": "bilim",
+      "answer": "Dubniyum",
+      "question": "Atom numarası 105 olan element."
+    },
+    {
+      "id": "element-symbol-105",
+      "letter": "D",
+      "category": "bilim",
+      "answer": "Dubniyum",
+      "question": "Kimyasal simgesi Db olan element."
+    },
+    {
+      "id": "element-number-106",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Seaborgiyum",
+      "question": "Atom numarası 106 olan element."
+    },
+    {
+      "id": "element-symbol-106",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Seaborgiyum",
+      "question": "Kimyasal simgesi Sg olan element."
+    },
+    {
+      "id": "element-number-107",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Bohriyum",
+      "question": "Atom numarası 107 olan element."
+    },
+    {
+      "id": "element-symbol-107",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Bohriyum",
+      "question": "Kimyasal simgesi Bh olan element."
+    },
+    {
+      "id": "element-number-108",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Hassiyum",
+      "question": "Atom numarası 108 olan element."
+    },
+    {
+      "id": "element-symbol-108",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Hassiyum",
+      "question": "Kimyasal simgesi Hs olan element."
+    },
+    {
+      "id": "element-number-109",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Meitneriyum",
+      "question": "Atom numarası 109 olan element."
+    },
+    {
+      "id": "element-symbol-109",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Meitneriyum",
+      "question": "Kimyasal simgesi Mt olan element."
+    },
+    {
+      "id": "element-number-110",
+      "letter": "D",
+      "category": "bilim",
+      "answer": "Darmstadtiyum",
+      "question": "Atom numarası 110 olan element."
+    },
+    {
+      "id": "element-symbol-110",
+      "letter": "D",
+      "category": "bilim",
+      "answer": "Darmstadtiyum",
+      "question": "Kimyasal simgesi Ds olan element."
+    },
+    {
+      "id": "element-number-111",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Röntgenyum",
+      "question": "Atom numarası 111 olan element."
+    },
+    {
+      "id": "element-symbol-111",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Röntgenyum",
+      "question": "Kimyasal simgesi Rg olan element."
+    },
+    {
+      "id": "element-number-112",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kopernikyum",
+      "question": "Atom numarası 112 olan element."
+    },
+    {
+      "id": "element-symbol-112",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kopernikyum",
+      "question": "Kimyasal simgesi Cn olan element."
+    },
+    {
+      "id": "element-number-113",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Nihonyum",
+      "question": "Atom numarası 113 olan element."
+    },
+    {
+      "id": "element-symbol-113",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Nihonyum",
+      "question": "Kimyasal simgesi Nh olan element."
+    },
+    {
+      "id": "element-number-114",
+      "letter": "F",
+      "category": "bilim",
+      "answer": "Flerovyum",
+      "question": "Atom numarası 114 olan element."
+    },
+    {
+      "id": "element-symbol-114",
+      "letter": "F",
+      "category": "bilim",
+      "answer": "Flerovyum",
+      "question": "Kimyasal simgesi Fl olan element."
+    },
+    {
+      "id": "element-number-115",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Moskovyum",
+      "question": "Atom numarası 115 olan element."
+    },
+    {
+      "id": "element-symbol-115",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Moskovyum",
+      "question": "Kimyasal simgesi Mc olan element."
+    },
+    {
+      "id": "element-number-116",
+      "letter": "L",
+      "category": "bilim",
+      "answer": "Livermoryum",
+      "question": "Atom numarası 116 olan element."
+    },
+    {
+      "id": "element-symbol-116",
+      "letter": "L",
+      "category": "bilim",
+      "answer": "Livermoryum",
+      "question": "Kimyasal simgesi Lv olan element."
+    },
+    {
+      "id": "element-number-117",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Tennesin",
+      "question": "Atom numarası 117 olan element."
+    },
+    {
+      "id": "element-symbol-117",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Tennesin",
+      "question": "Kimyasal simgesi Ts olan element."
+    },
+    {
+      "id": "element-number-118",
+      "letter": "O",
+      "category": "bilim",
+      "answer": "Oganesson",
+      "question": "Atom numarası 118 olan element."
+    },
+    {
+      "id": "element-symbol-118",
+      "letter": "O",
+      "category": "bilim",
+      "answer": "Oganesson",
+      "question": "Kimyasal simgesi Og olan element."
+    },
+    {
+      "id": "province-01",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Adana",
+      "question": "01 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-02",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Adıyaman",
+      "question": "02 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-03",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Afyonkarahisar",
+      "question": "03 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-04",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Ağrı",
+      "question": "04 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-05",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Amasya",
+      "question": "05 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-06",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Ankara",
+      "question": "06 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-07",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Antalya",
+      "question": "07 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-08",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Artvin",
+      "question": "08 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-09",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Aydın",
+      "question": "09 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-10",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Balıkesir",
+      "question": "10 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-11",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bilecik",
+      "question": "11 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-12",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bingöl",
+      "question": "12 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-13",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bitlis",
+      "question": "13 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-14",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bolu",
+      "question": "14 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-15",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Burdur",
+      "question": "15 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-16",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bursa",
+      "question": "16 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-20",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Denizli",
+      "question": "20 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-21",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Diyarbakır",
+      "question": "21 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-22",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "Edirne",
+      "question": "22 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-23",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "Elazığ",
+      "question": "23 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-24",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "Erzincan",
+      "question": "24 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-25",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "Erzurum",
+      "question": "25 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-26",
+      "letter": "E",
+      "category": "cografya",
+      "answer": "Eskişehir",
+      "question": "26 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-27",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Gaziantep",
+      "question": "27 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-28",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Giresun",
+      "question": "28 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-29",
+      "letter": "G",
+      "category": "cografya",
+      "answer": "Gümüşhane",
+      "question": "29 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-30",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Hakkâri",
+      "question": "30 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-31",
+      "letter": "H",
+      "category": "cografya",
+      "answer": "Hatay",
+      "question": "31 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-33",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Mersin",
+      "question": "33 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-34",
+      "letter": "İ",
+      "category": "cografya",
+      "answer": "İstanbul",
+      "question": "34 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-35",
+      "letter": "İ",
+      "category": "cografya",
+      "answer": "İzmir",
+      "question": "35 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-36",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kars",
+      "question": "36 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-37",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kastamonu",
+      "question": "37 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-38",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kayseri",
+      "question": "38 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-39",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kırklareli",
+      "question": "39 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-40",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kırşehir",
+      "question": "40 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-41",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kocaeli",
+      "question": "41 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-42",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Konya",
+      "question": "42 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-43",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kütahya",
+      "question": "43 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-44",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Malatya",
+      "question": "44 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-45",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Manisa",
+      "question": "45 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-46",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kahramanmaraş",
+      "question": "46 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-47",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Mardin",
+      "question": "47 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-48",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Muğla",
+      "question": "48 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-49",
+      "letter": "M",
+      "category": "cografya",
+      "answer": "Muş",
+      "question": "49 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-50",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Nevşehir",
+      "question": "50 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-51",
+      "letter": "N",
+      "category": "cografya",
+      "answer": "Niğde",
+      "question": "51 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-52",
+      "letter": "O",
+      "category": "cografya",
+      "answer": "Ordu",
+      "question": "52 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-53",
+      "letter": "R",
+      "category": "cografya",
+      "answer": "Rize",
+      "question": "53 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-54",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Sakarya",
+      "question": "54 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-55",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Samsun",
+      "question": "55 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-56",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Siirt",
+      "question": "56 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-57",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Sinop",
+      "question": "57 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-58",
+      "letter": "S",
+      "category": "cografya",
+      "answer": "Sivas",
+      "question": "58 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-59",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tekirdağ",
+      "question": "59 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-60",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tokat",
+      "question": "60 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-61",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Trabzon",
+      "question": "61 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-62",
+      "letter": "T",
+      "category": "cografya",
+      "answer": "Tunceli",
+      "question": "62 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-63",
+      "letter": "Ş",
+      "category": "cografya",
+      "answer": "Şanlıurfa",
+      "question": "63 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-64",
+      "letter": "U",
+      "category": "cografya",
+      "answer": "Uşak",
+      "question": "64 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-65",
+      "letter": "V",
+      "category": "cografya",
+      "answer": "Van",
+      "question": "65 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-66",
+      "letter": "Y",
+      "category": "cografya",
+      "answer": "Yozgat",
+      "question": "66 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-67",
+      "letter": "Z",
+      "category": "cografya",
+      "answer": "Zonguldak",
+      "question": "67 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-68",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Aksaray",
+      "question": "68 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-69",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bayburt",
+      "question": "69 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-70",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Karaman",
+      "question": "70 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-71",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kırıkkale",
+      "question": "71 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-72",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Batman",
+      "question": "72 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-73",
+      "letter": "Ş",
+      "category": "cografya",
+      "answer": "Şırnak",
+      "question": "73 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-74",
+      "letter": "B",
+      "category": "cografya",
+      "answer": "Bartın",
+      "question": "74 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-75",
+      "letter": "A",
+      "category": "cografya",
+      "answer": "Ardahan",
+      "question": "75 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-77",
+      "letter": "Y",
+      "category": "cografya",
+      "answer": "Yalova",
+      "question": "77 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-78",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Karabük",
+      "question": "78 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-79",
+      "letter": "K",
+      "category": "cografya",
+      "answer": "Kilis",
+      "question": "79 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-80",
+      "letter": "O",
+      "category": "cografya",
+      "answer": "Osmaniye",
+      "question": "80 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "province-81",
+      "letter": "D",
+      "category": "cografya",
+      "answer": "Düzce",
+      "question": "81 plaka koduna sahip ilimiz."
+    },
+    {
+      "id": "book-author-1",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Reşat Nuri Güntekin",
+      "question": "«Çalıkuşu» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-2",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Reşat Nuri Güntekin",
+      "question": "«Yaprak Dökümü» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-3",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Reşat Nuri Güntekin",
+      "question": "«Acımak» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-4",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Reşat Nuri Güntekin",
+      "question": "«Yeşil Gece» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-5",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Halit Ziya Uşaklıgil",
+      "question": "«Aşk-ı Memnu» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-6",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Halit Ziya Uşaklıgil",
+      "question": "«Mai ve Siyah» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-7",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Halit Ziya Uşaklıgil",
+      "question": "«Kırık Hayatlar» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-8",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Recaizade Mahmut Ekrem",
+      "question": "«Araba Sevdası» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-9",
+      "letter": "N",
+      "category": "genel",
+      "answer": "Namık Kemal",
+      "question": "«İntibah» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-10",
+      "letter": "N",
+      "category": "genel",
+      "answer": "Namık Kemal",
+      "question": "«Cezmi» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-11",
+      "letter": "S",
+      "category": "genel",
+      "answer": "Samipaşazade Sezai",
+      "question": "«Sergüzeşt» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-12",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Ahmet Mithat Efendi",
+      "question": "«Felâtun Bey ile Râkım Efendi» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-13",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Ahmet Mithat Efendi",
+      "question": "«Hasan Mellah» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-14",
+      "letter": "M",
+      "category": "genel",
+      "answer": "Mehmet Rauf",
+      "question": "«Eylül» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-15",
+      "letter": "Y",
+      "category": "genel",
+      "answer": "Yakup Kadri Karaosmanoğlu",
+      "question": "«Kiralık Konak» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-16",
+      "letter": "Y",
+      "category": "genel",
+      "answer": "Yakup Kadri Karaosmanoğlu",
+      "question": "«Yaban» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-17",
+      "letter": "Y",
+      "category": "genel",
+      "answer": "Yakup Kadri Karaosmanoğlu",
+      "question": "«Ankara» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-18",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Ahmet Hamdi Tanpınar",
+      "question": "«Huzur» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-19",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Ahmet Hamdi Tanpınar",
+      "question": "«Saatleri Ayarlama Enstitüsü» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-20",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Ahmet Hamdi Tanpınar",
+      "question": "«Beş Şehir» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-21",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Ahmet Hamdi Tanpınar",
+      "question": "«Mahur Beste» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-22",
+      "letter": "S",
+      "category": "genel",
+      "answer": "Sabahattin Ali",
+      "question": "«Kuyucaklı Yusuf» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-23",
+      "letter": "S",
+      "category": "genel",
+      "answer": "Sabahattin Ali",
+      "question": "«Kürk Mantolu Madonna» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-24",
+      "letter": "S",
+      "category": "genel",
+      "answer": "Sabahattin Ali",
+      "question": "«İçimizdeki Şeytan» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-25",
+      "letter": "Y",
+      "category": "genel",
+      "answer": "Yaşar Kemal",
+      "question": "«İnce Memed» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-26",
+      "letter": "Y",
+      "category": "genel",
+      "answer": "Yaşar Kemal",
+      "question": "«Yer Demir Gök Bakır» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-27",
+      "letter": "Y",
+      "category": "genel",
+      "answer": "Yaşar Kemal",
+      "question": "«Yılanı Öldürseler» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-28",
+      "letter": "Y",
+      "category": "genel",
+      "answer": "Yaşar Kemal",
+      "question": "«Ağrı Dağı Efsanesi» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-29",
+      "letter": "K",
+      "category": "genel",
+      "answer": "Kemal Tahir",
+      "question": "«Devlet Ana» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-30",
+      "letter": "K",
+      "category": "genel",
+      "answer": "Kemal Tahir",
+      "question": "«Yorgun Savaşçı» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-31",
+      "letter": "O",
+      "category": "genel",
+      "answer": "Orhan Kemal",
+      "question": "«Tersine Dünya» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-32",
+      "letter": "O",
+      "category": "genel",
+      "answer": "Orhan Kemal",
+      "question": "«Bereketli Topraklar Üzerinde» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-33",
+      "letter": "O",
+      "category": "genel",
+      "answer": "Orhan Kemal",
+      "question": "«Hanımın Çiftliği» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-34",
+      "letter": "O",
+      "category": "genel",
+      "answer": "Oğuz Atay",
+      "question": "«Tutunamayanlar» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-35",
+      "letter": "O",
+      "category": "genel",
+      "answer": "Oğuz Atay",
+      "question": "«Tehlikeli Oyunlar» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-36",
+      "letter": "O",
+      "category": "genel",
+      "answer": "Oğuz Atay",
+      "question": "«Bir Bilim Adamının Romanı» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-37",
+      "letter": "Y",
+      "category": "genel",
+      "answer": "Yusuf Atılgan",
+      "question": "«Anayurt Oteli» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-38",
+      "letter": "Y",
+      "category": "genel",
+      "answer": "Yusuf Atılgan",
+      "question": "«Aylak Adam» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-39",
+      "letter": "İ",
+      "category": "genel",
+      "answer": "İhsan Oktay Anar",
+      "question": "«Puslu Kıtalar Atlası» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-40",
+      "letter": "İ",
+      "category": "genel",
+      "answer": "İhsan Oktay Anar",
+      "question": "«Kitab-ül Hiyel» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-41",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Halide Edib Adıvar",
+      "question": "«Sinekli Bakkal» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-42",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Halide Edib Adıvar",
+      "question": "«Ateşten Gömlek» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-43",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Halide Edib Adıvar",
+      "question": "«Vurun Kahpeye» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-44",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Refik Halit Karay",
+      "question": "«Memleket Hikâyeleri» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-45",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Refik Halit Karay",
+      "question": "«İstanbul'un İç Yüzü» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-46",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Refik Halit Karay",
+      "question": "«Kiralık Ev» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-47",
+      "letter": "T",
+      "category": "genel",
+      "answer": "Tarık Buğra",
+      "question": "«Küçük Ağa» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-48",
+      "letter": "T",
+      "category": "genel",
+      "answer": "Tarık Buğra",
+      "question": "«Osmancık» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-49",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Rıfat Ilgaz",
+      "question": "«Hababam Sınıfı» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-50",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Rıfat Ilgaz",
+      "question": "«Karartma Geceleri» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-51",
+      "letter": "Ş",
+      "category": "genel",
+      "answer": "Şinasi",
+      "question": "«Şair Evlenmesi» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-52",
+      "letter": "N",
+      "category": "genel",
+      "answer": "Namık Kemal",
+      "question": "«Vatan Yahut Silistre» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-53",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Haldun Taner",
+      "question": "«Keşanlı Ali Destanı» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-54",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Haldun Taner",
+      "question": "«Gözlerimi Kaparım Vazifemi Yaparım» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-55",
+      "letter": "S",
+      "category": "genel",
+      "answer": "Sait Faik Abasıyanık",
+      "question": "«Lüzumsuz Adam» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-56",
+      "letter": "S",
+      "category": "genel",
+      "answer": "Sait Faik Abasıyanık",
+      "question": "«Semaver» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-57",
+      "letter": "S",
+      "category": "genel",
+      "answer": "Sait Faik Abasıyanık",
+      "question": "«Alemdağ'da Var Bir Yılan» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-58",
+      "letter": "Y",
+      "category": "genel",
+      "answer": "Yunus Emre",
+      "question": "«Yunus Emre Divanı» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-59",
+      "letter": "M",
+      "category": "genel",
+      "answer": "Mevlânâ",
+      "question": "«Mesnevi» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-60",
+      "letter": "E",
+      "category": "genel",
+      "answer": "Evliya Çelebi",
+      "question": "«Seyahatname» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-61",
+      "letter": "M",
+      "category": "genel",
+      "answer": "Mustafa Kemal Atatürk",
+      "question": "«Nutuk» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-62",
+      "letter": "M",
+      "category": "genel",
+      "answer": "Mehmet Âkif Ersoy",
+      "question": "«Safahat» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-63",
+      "letter": "Y",
+      "category": "genel",
+      "answer": "Yahya Kemal Beyatlı",
+      "question": "«Kendi Gök Kubbemiz» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-64",
+      "letter": "F",
+      "category": "genel",
+      "answer": "Faruk Nafiz Çamlıbel",
+      "question": "«Han Duvarları» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-65",
+      "letter": "C",
+      "category": "genel",
+      "answer": "Cahit Sıtkı Tarancı",
+      "question": "«Otuz Beş Yaş» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-66",
+      "letter": "M",
+      "category": "genel",
+      "answer": "Miguel de Cervantes",
+      "question": "«Don Kişot» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-67",
+      "letter": "D",
+      "category": "genel",
+      "answer": "Daniel Defoe",
+      "question": "«Robinson Crusoe» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-69",
+      "letter": "L",
+      "category": "genel",
+      "answer": "Lev Tolstoy",
+      "question": "«Savaş ve Barış» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-70",
+      "letter": "L",
+      "category": "genel",
+      "answer": "Lev Tolstoy",
+      "question": "«Anna Karenina» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-71",
+      "letter": "F",
+      "category": "genel",
+      "answer": "Fyodor Dostoyevski",
+      "question": "«Suç ve Ceza» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-72",
+      "letter": "F",
+      "category": "genel",
+      "answer": "Fyodor Dostoyevski",
+      "question": "«Karamazov Kardeşler» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-73",
+      "letter": "F",
+      "category": "genel",
+      "answer": "Fyodor Dostoyevski",
+      "question": "«Budala» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-74",
+      "letter": "N",
+      "category": "genel",
+      "answer": "Nikolay Gogol",
+      "question": "«Ölü Canlar» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-75",
+      "letter": "N",
+      "category": "genel",
+      "answer": "Nikolay Gogol",
+      "question": "«Palto» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-76",
+      "letter": "İ",
+      "category": "genel",
+      "answer": "İvan Turgenyev",
+      "question": "«Babalar ve Oğullar» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-77",
+      "letter": "İ",
+      "category": "genel",
+      "answer": "İvan Gonçarov",
+      "question": "«Oblomov» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-78",
+      "letter": "V",
+      "category": "genel",
+      "answer": "Victor Hugo",
+      "question": "«Sefiller» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-79",
+      "letter": "V",
+      "category": "genel",
+      "answer": "Victor Hugo",
+      "question": "«Notre Dame'ın Kamburu» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-80",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Alexandre Dumas",
+      "question": "«Monte Kristo Kontu» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-81",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Alexandre Dumas",
+      "question": "«Üç Silahşörler» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-82",
+      "letter": "G",
+      "category": "genel",
+      "answer": "Gustave Flaubert",
+      "question": "«Madam Bovary» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-83",
+      "letter": "S",
+      "category": "genel",
+      "answer": "Stendhal",
+      "question": "«Kırmızı ve Siyah» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-84",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Honoré de Balzac",
+      "question": "«Goriot Baba» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-88",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Antoine de Saint-Exupéry",
+      "question": "«Küçük Prens» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-89",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Hermann Hesse",
+      "question": "«Siddhartha» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-90",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Hermann Hesse",
+      "question": "«Bozkırkurdu» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-91",
+      "letter": "F",
+      "category": "genel",
+      "answer": "Franz Kafka",
+      "question": "«Dönüşüm» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-92",
+      "letter": "F",
+      "category": "genel",
+      "answer": "Franz Kafka",
+      "question": "«Dava» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-93",
+      "letter": "F",
+      "category": "genel",
+      "answer": "Franz Kafka",
+      "question": "«Şato» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-97",
+      "letter": "E",
+      "category": "genel",
+      "answer": "Emily Brontë",
+      "question": "«Uğultulu Tepeler» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-98",
+      "letter": "C",
+      "category": "genel",
+      "answer": "Charlotte Brontë",
+      "question": "«Jane Eyre» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-99",
+      "letter": "C",
+      "category": "genel",
+      "answer": "Charles Dickens",
+      "question": "«Oliver Twist» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-100",
+      "letter": "C",
+      "category": "genel",
+      "answer": "Charles Dickens",
+      "question": "«İki Şehrin Hikâyesi» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-101",
+      "letter": "C",
+      "category": "genel",
+      "answer": "Charles Dickens",
+      "question": "«Büyük Umutlar» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-102",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Herman Melville",
+      "question": "«Moby Dick» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-103",
+      "letter": "M",
+      "category": "genel",
+      "answer": "Mark Twain",
+      "question": "«Tom Sawyer'ın Maceraları» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-104",
+      "letter": "M",
+      "category": "genel",
+      "answer": "Mark Twain",
+      "question": "«Huckleberry Finn'in Maceraları» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-105",
+      "letter": "E",
+      "category": "genel",
+      "answer": "Ernest Hemingway",
+      "question": "«Yaşlı Adam ve Deniz» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-106",
+      "letter": "E",
+      "category": "genel",
+      "answer": "Ernest Hemingway",
+      "question": "«Silahlara Veda» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-107",
+      "letter": "F",
+      "category": "genel",
+      "answer": "F. Scott Fitzgerald",
+      "question": "«Muhteşem Gatsby» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-108",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Harper Lee",
+      "question": "«Bülbülü Öldürmek» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-109",
+      "letter": "G",
+      "category": "genel",
+      "answer": "George Orwell",
+      "question": "«Hayvan Çiftliği» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-110",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Aldous Huxley",
+      "question": "«Cesur Yeni Dünya» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-111",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Ray Bradbury",
+      "question": "«Fahrenheit 451» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-112",
+      "letter": "G",
+      "category": "genel",
+      "answer": "Gabriel García Márquez",
+      "question": "«Yüzyıllık Yalnızlık» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-113",
+      "letter": "G",
+      "category": "genel",
+      "answer": "Gabriel García Márquez",
+      "question": "«Kolera Günlerinde Aşk» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-114",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Honoré de Balzac",
+      "question": "«Vadideki Zambak» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-115",
+      "letter": "P",
+      "category": "genel",
+      "answer": "Paulo Coelho",
+      "question": "«Simyacı» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-117",
+      "letter": "L",
+      "category": "genel",
+      "answer": "Louisa May Alcott",
+      "question": "«Küçük Kadınlar» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-118",
+      "letter": "L",
+      "category": "genel",
+      "answer": "Lewis Carroll",
+      "question": "«Alice Harikalar Diyarında» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-122",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Anton Çehov",
+      "question": "«Martı» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-123",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Anton Çehov",
+      "question": "«Vişne Bahçesi» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-129",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Homeros",
+      "question": "«İlyada» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-130",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Homeros",
+      "question": "«Odysseia» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-131",
+      "letter": "D",
+      "category": "genel",
+      "answer": "Dante Alighieri",
+      "question": "«İlahi Komedya» adlı eserin yazarı."
+    },
+    {
+      "id": "book-author-132",
+      "letter": "G",
+      "category": "genel",
+      "answer": "Giovanni Boccaccio",
+      "question": "«Decameron» adlı eserin yazarı."
+    },
+    {
+      "id": "fact-002",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Merkür",
+      "question": "Güneş'e en yakın gezegen."
+    },
+    {
+      "id": "fact-003",
+      "letter": "V",
+      "category": "bilim",
+      "answer": "Venüs",
+      "question": "Güneş sisteminde Dünya'dan daha sıcak yüzeye sahip gezegen."
+    },
+    {
+      "id": "fact-004",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Mars",
+      "question": "Kızıl Gezegen olarak bilinen gezegen."
+    },
+    {
+      "id": "fact-006",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Satürn",
+      "question": "Belirgin halkalarıyla tanınan gaz devi gezegen."
+    },
+    {
+      "id": "fact-007",
+      "letter": "U",
+      "category": "bilim",
+      "answer": "Uranüs",
+      "question": "Dönme ekseni yörünge düzlemine göre çok yatık olan gezegen."
+    },
+    {
+      "id": "fact-008",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Neptün",
+      "question": "Güneş'e en uzak gezegen."
+    },
+    {
+      "id": "fact-009",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Ay",
+      "question": "Dünya'nın doğal uydusu."
+    },
+    {
+      "id": "fact-010",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Samanyolu",
+      "question": "Güneş sisteminin bulunduğu galaksi."
+    },
+    {
+      "id": "fact-011",
+      "letter": "G",
+      "category": "bilim",
+      "answer": "Güneş",
+      "question": "Dünya'ya en yakın yıldız."
+    },
+    {
+      "id": "fact-012",
+      "letter": "T",
+      "category": "bilim",
+      "answer": "Tutulma",
+      "question": "Bir gök cisminin diğerinin ışığını geçici olarak engellemesi olayı."
+    },
+    {
+      "id": "fact-013",
+      "letter": "Y",
+      "category": "bilim",
+      "answer": "Yerçekimi",
+      "question": "Cisimleri birbirine doğru çeken kütleçekiminin günlük adı."
+    },
+    {
+      "id": "fact-014",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Buharlaşma",
+      "question": "Sıvının yüzeyinden gaz hâline geçmesi."
+    },
+    {
+      "id": "fact-015",
+      "letter": "Y",
+      "category": "bilim",
+      "answer": "Yoğuşma",
+      "question": "Gazın sıvı hâle geçmesi."
+    },
+    {
+      "id": "fact-016",
+      "letter": "E",
+      "category": "bilim",
+      "answer": "Erime",
+      "question": "Katının sıvı hâle geçmesi."
+    },
+    {
+      "id": "fact-017",
+      "letter": "D",
+      "category": "bilim",
+      "answer": "Donma",
+      "question": "Sıvının katı hâle geçmesi."
+    },
+    {
+      "id": "fact-018",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Süblimleşme",
+      "question": "Katının sıvı olmadan doğrudan gaz hâline geçmesi."
+    },
+    {
+      "id": "fact-019",
+      "letter": "İ",
+      "category": "bilim",
+      "answer": "İvme",
+      "question": "Hızın zamana göre değişim oranı."
+    },
+    {
+      "id": "fact-020",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kütle",
+      "question": "Bir cismin eylemsizliğinin ölçüsü."
+    },
+    {
+      "id": "fact-021",
+      "letter": "F",
+      "category": "bilim",
+      "answer": "Frekans",
+      "question": "Birim zamandaki titreşim sayısı."
+    },
+    {
+      "id": "fact-022",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Hertz",
+      "question": "Frekansın SI birimi."
+    },
+    {
+      "id": "fact-023",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Newton",
+      "question": "Kuvvetin SI birimi."
+    },
+    {
+      "id": "fact-024",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Pascal",
+      "question": "Basıncın SI birimi."
+    },
+    {
+      "id": "fact-027",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Amper",
+      "question": "Elektrik akımının SI birimi."
+    },
+    {
+      "id": "fact-028",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kelvin",
+      "question": "Termodinamik sıcaklığın SI birimi."
+    },
+    {
+      "id": "fact-029",
+      "letter": "V",
+      "category": "bilim",
+      "answer": "Volt",
+      "question": "Elektriksel potansiyel farkının SI birimi."
+    },
+    {
+      "id": "fact-030",
+      "letter": "O",
+      "category": "bilim",
+      "answer": "Ohm",
+      "question": "Elektrik direncinin SI birimi."
+    },
+    {
+      "id": "fact-031",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Mitokondri",
+      "question": "Ökaryot hücrelerde oksijenli solunumun büyük bölümünün gerçekleştiği organel."
+    },
+    {
+      "id": "fact-032",
+      "letter": "R",
+      "category": "bilim",
+      "answer": "Ribozom",
+      "question": "Hücrede protein sentezinin gerçekleştiği yapı."
+    },
+    {
+      "id": "fact-033",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kloroplast",
+      "question": "Bitki hücrelerinde fotosentez yapılan organel."
+    },
+    {
+      "id": "fact-035",
+      "letter": "L",
+      "category": "bilim",
+      "answer": "Lizozom",
+      "question": "Hücre içi sindirimde görev alan organel."
+    },
+    {
+      "id": "fact-036",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Hücre",
+      "question": "Canlıların temel yapı ve işlev birimi."
+    },
+    {
+      "id": "fact-037",
+      "letter": "D",
+      "category": "bilim",
+      "answer": "Deri",
+      "question": "İnsan vücudunun en büyük organı."
+    },
+    {
+      "id": "fact-038",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Kalp",
+      "question": "Kanı dolaşıma pompalayan organ."
+    },
+    {
+      "id": "fact-039",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Pankreas",
+      "question": "İnsülin salgılayan organ."
+    },
+    {
+      "id": "fact-040",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Böbrek",
+      "question": "Kanı süzerek idrar oluşumunda görev alan organ."
+    },
+    {
+      "id": "fact-041",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Alyuvar",
+      "question": "Kanda oksijen taşımada görevli kırmızı hücre."
+    },
+    {
+      "id": "fact-042",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Akyuvar",
+      "question": "Bağışıklık savunmasında görevli kan hücresi."
+    },
+    {
+      "id": "fact-043",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Hemoglobin",
+      "question": "Kırmızı kan hücrelerinde oksijen taşıyan protein."
+    },
+    {
+      "id": "fact-044",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Arkeoloji",
+      "question": "Geçmiş uygarlıkları maddi kalıntıları üzerinden inceleyen bilim."
+    },
+    {
+      "id": "fact-045",
+      "letter": "E",
+      "category": "bilim",
+      "answer": "Entomoloji",
+      "question": "Böcekleri inceleyen bilim dalı."
+    },
+    {
+      "id": "fact-046",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Botanik",
+      "question": "Bitkileri inceleyen bilim dalı."
+    },
+    {
+      "id": "fact-048",
+      "letter": "M",
+      "category": "bilim",
+      "answer": "Meteoroloji",
+      "question": "Atmosfer olaylarını inceleyen bilim dalı."
+    },
+    {
+      "id": "fact-049",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Astronomi",
+      "question": "Gök cisimlerini ve evreni inceleyen bilim dalı."
+    },
+    {
+      "id": "fact-050",
+      "letter": "E",
+      "category": "bilim",
+      "answer": "Ekoloji",
+      "question": "Canlıların çevreleriyle ilişkilerini inceleyen bilim dalı."
+    },
+    {
+      "id": "fact-051",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Astronot",
+      "question": "Uzay görevlerinde görev alan kişi."
+    },
+    {
+      "id": "fact-053",
+      "letter": "C",
+      "category": "tarih",
+      "answer": "Cumhuriyet",
+      "question": "Türkiye'de 29 Ekim 1923'te ilan edilen yönetim biçimi."
+    },
+    {
+      "id": "fact-054",
+      "letter": "A",
+      "category": "tarih",
+      "answer": "Amasya Genelgesi",
+      "question": "Milletin bağımsızlığını yine milletin azim ve kararının kurtaracağını bildiren 1919 belgesi."
+    },
+    {
+      "id": "fact-055",
+      "letter": "S",
+      "category": "tarih",
+      "answer": "Sivas Kongresi",
+      "question": "1919 Eylül ayında millî cemiyetlerin birleştirildiği kongre."
+    },
+    {
+      "id": "fact-056",
+      "letter": "E",
+      "category": "tarih",
+      "answer": "Erzurum Kongresi",
+      "question": "1919 Temmuz ve Ağustos aylarında toplanan bölgesel kongre."
+    },
+    {
+      "id": "fact-057",
+      "letter": "M",
+      "category": "tarih",
+      "answer": "Misakımillî",
+      "question": "Son Osmanlı Mebusan Meclisinin kabul ettiği millî sınırlar ve bağımsızlıkla ilgili kararlar bütünü."
+    },
+    {
+      "id": "fact-058",
+      "letter": "L",
+      "category": "tarih",
+      "answer": "Lozan Antlaşması",
+      "question": "Türkiye ile İtilaf Devletleri arasında 24 Temmuz 1923'te imzalanan barış antlaşması."
+    },
+    {
+      "id": "fact-059",
+      "letter": "A",
+      "category": "tarih",
+      "answer": "Ankara Antlaşması",
+      "question": "Türkiye ile Fransa arasında 20 Ekim 1921'de imzalanan anlaşma."
+    },
+    {
+      "id": "fact-060",
+      "letter": "H",
+      "category": "tarih",
+      "answer": "Harf Devrimi",
+      "question": "1928'de yeni Türk harflerinin kabul edilmesiyle gerçekleşen değişim."
+    },
+    {
+      "id": "fact-061",
+      "letter": "S",
+      "category": "tarih",
+      "answer": "Soyadı Kanunu",
+      "question": "1934'te kabul edilen, herkesin soyadı almasını öngören kanun."
+    },
+    {
+      "id": "fact-062",
+      "letter": "T",
+      "category": "tarih",
+      "answer": "Tanzimat Fermanı",
+      "question": "1839'da Gülhane'de okunan yenileşme belgesi."
+    },
+    {
+      "id": "fact-064",
+      "letter": "K",
+      "category": "tarih",
+      "answer": "Kanunuesasi",
+      "question": "1876'da ilan edilen Osmanlı anayasası."
+    },
+    {
+      "id": "fact-065",
+      "letter": "D",
+      "category": "tarih",
+      "answer": "Divanü Lügati't-Türk",
+      "question": "Kaşgarlı Mahmud'un Türkçe sözlüğü."
+    },
+    {
+      "id": "fact-066",
+      "letter": "K",
+      "category": "tarih",
+      "answer": "Kutadgu Bilig",
+      "question": "Yusuf Has Hacib'in 11. yüzyılda yazdığı eser."
+    },
+    {
+      "id": "fact-067",
+      "letter": "O",
+      "category": "tarih",
+      "answer": "Orhun Yazıtları",
+      "question": "Göktürk döneminden kalan ve Moğolistan'da bulunan önemli yazıtlar."
+    },
+    {
+      "id": "fact-068",
+      "letter": "İ",
+      "category": "tarih",
+      "answer": "İpek Yolu",
+      "question": "Asya ile Avrupa arasında uzanan tarihî ticaret yolları ağı."
+    },
+    {
+      "id": "fact-069",
+      "letter": "R",
+      "category": "tarih",
+      "answer": "Rönesans",
+      "question": "Avrupa'da sanat ve düşüncede yeniden doğuş olarak anılan dönem."
+    },
+    {
+      "id": "fact-070",
+      "letter": "R",
+      "category": "tarih",
+      "answer": "Reform",
+      "question": "16. yüzyılda Avrupa'da kiliseye yönelik dinî yenilenme hareketi."
+    },
+    {
+      "id": "fact-071",
+      "letter": "M",
+      "category": "tarih",
+      "answer": "Matbaa",
+      "question": "Hareketli metal harflerle Avrupa'da yaygınlaşan basım tekniğinin kullanıldığı düzenek."
+    },
+    {
+      "id": "fact-072",
+      "letter": "K",
+      "category": "tarih",
+      "answer": "Kadeş Antlaşması",
+      "question": "Hititler ile Mısırlılar arasında yapılan ünlü barış antlaşması."
+    },
+    {
+      "id": "fact-073",
+      "letter": "M",
+      "category": "tarih",
+      "answer": "Mezopotamya",
+      "question": "Dicle ve Fırat arasında kalan tarihî bölge."
+    },
+    {
+      "id": "fact-074",
+      "letter": "P",
+      "category": "tarih",
+      "answer": "Paleolitik",
+      "question": "Taş Çağı'nın en eski dönemi."
+    },
+    {
+      "id": "fact-075",
+      "letter": "N",
+      "category": "tarih",
+      "answer": "Neolitik",
+      "question": "Tarımın ve yerleşik yaşamın yaygınlaştığı Cilalı Taş Çağı."
+    },
+    {
+      "id": "fact-076",
+      "letter": "M",
+      "category": "tarih",
+      "answer": "Mısır",
+      "question": "Piramitleri ve firavunlarıyla tanınan eski uygarlığın ülkesi."
+    },
+    {
+      "id": "fact-077",
+      "letter": "E",
+      "category": "tarih",
+      "answer": "Efes",
+      "question": "Antik Artemis Tapınağı'nın bulunduğu kent."
+    },
+    {
+      "id": "fact-078",
+      "letter": "B",
+      "category": "tarih",
+      "answer": "Bergama",
+      "question": "Antik Pergamon kentinin bugünkü adı."
+    },
+    {
+      "id": "fact-079",
+      "letter": "S",
+      "category": "tarih",
+      "answer": "Safranbolu",
+      "question": "Tarihî Osmanlı evleriyle tanınan Karabük ilçesi."
+    },
+    {
+      "id": "fact-080",
+      "letter": "S",
+      "category": "tarih",
+      "answer": "Selimiye Camii",
+      "question": "Mimar Sinan'ın Edirne'deki ünlü eseri."
+    },
+    {
+      "id": "fact-081",
+      "letter": "S",
+      "category": "tarih",
+      "answer": "Süleymaniye Camii",
+      "question": "Mimar Sinan'ın İstanbul'da Kanuni adına yaptığı büyük cami."
+    },
+    {
+      "id": "fact-082",
+      "letter": "M",
+      "category": "tarih",
+      "answer": "Malazgirt",
+      "question": "1071 savaşının yapıldığı Muş ilçesi."
+    },
+    {
+      "id": "fact-083",
+      "letter": "B",
+      "category": "tarih",
+      "answer": "Bursa",
+      "question": "Osmanlı'nın ilk büyük başkenti olarak bilinen şehir."
+    },
+    {
+      "id": "fact-084",
+      "letter": "E",
+      "category": "tarih",
+      "answer": "Edirne",
+      "question": "Osmanlı'nın İstanbul'dan önce başkentlik yapan şehri."
+    },
+    {
+      "id": "fact-086",
+      "letter": "B",
+      "category": "spor",
+      "answer": "Basketbol",
+      "question": "Beşer kişilik iki takımın potaya top atarak oynadığı spor."
+    },
+    {
+      "id": "fact-087",
+      "letter": "H",
+      "category": "spor",
+      "answer": "Hentbol",
+      "question": "Yedişer kişilik takımların topu elle kaleye attığı spor."
+    },
+    {
+      "id": "fact-088",
+      "letter": "V",
+      "category": "spor",
+      "answer": "Voleybol",
+      "question": "Altışar kişilik takımların topu file üzerinden geçirdiği spor."
+    },
+    {
+      "id": "fact-089",
+      "letter": "T",
+      "category": "spor",
+      "answer": "Tenis",
+      "question": "Kortta raketle oynanan ve Wimbledon ile tanınan spor."
+    },
+    {
+      "id": "fact-090",
+      "letter": "R",
+      "category": "spor",
+      "answer": "Ragbi",
+      "question": "Oval topla oynanan ve topun elle taşınabildiği spor."
+    },
+    {
+      "id": "fact-091",
+      "letter": "G",
+      "category": "spor",
+      "answer": "Golf",
+      "question": "Topun sopalarla çukurlara gönderildiği spor."
+    },
+    {
+      "id": "fact-092",
+      "letter": "B",
+      "category": "spor",
+      "answer": "Boks",
+      "question": "Eldivenli iki sporcunun ringde karşılaştığı dövüş sporu."
+    },
+    {
+      "id": "fact-093",
+      "letter": "G",
+      "category": "spor",
+      "answer": "Güreş",
+      "question": "Rakibi tuş etmeyi amaçlayan minder sporu."
+    },
+    {
+      "id": "fact-094",
+      "letter": "E",
+      "category": "spor",
+      "answer": "Eskrim",
+      "question": "Epe, flöre ve kılıç dallarını içeren spor."
+    },
+    {
+      "id": "fact-096",
+      "letter": "K",
+      "category": "spor",
+      "answer": "Karate",
+      "question": "Japonya kökenli, vuruş ve savunma tekniklerine dayalı dövüş sanatı."
+    },
+    {
+      "id": "fact-097",
+      "letter": "T",
+      "category": "spor",
+      "answer": "Tekvando",
+      "question": "Kore kökenli, tekmelerin önemli yer tuttuğu dövüş sporu."
+    },
+    {
+      "id": "fact-098",
+      "letter": "H",
+      "category": "spor",
+      "answer": "Halter",
+      "question": "Ağırlık kaldırmaya dayalı olimpik spor."
+    },
+    {
+      "id": "fact-099",
+      "letter": "K",
+      "category": "spor",
+      "answer": "Kürek",
+      "question": "Teknenin küreklerle ilerletildiği yarış sporu."
+    },
+    {
+      "id": "fact-100",
+      "letter": "Y",
+      "category": "spor",
+      "answer": "Yelken",
+      "question": "Rüzgâr gücüyle ilerleyen teknelerle yapılan spor."
+    },
+    {
+      "id": "fact-101",
+      "letter": "B",
+      "category": "spor",
+      "answer": "Bisiklet",
+      "question": "Pedallı iki tekerlekli araçlarla yapılan yarış sporu."
+    },
+    {
+      "id": "fact-103",
+      "letter": "M",
+      "category": "spor",
+      "answer": "Maraton",
+      "question": "Resmî mesafesi 42 kilometre 195 metre olan koşu yarışı."
+    },
+    {
+      "id": "fact-104",
+      "letter": "S",
+      "category": "spor",
+      "answer": "Satranç",
+      "question": "Altmış dört kareli tahtada oynanan strateji oyunu."
+    },
+    {
+      "id": "fact-105",
+      "letter": "D",
+      "category": "spor",
+      "answer": "Dama",
+      "question": "Taşların çapraz hareket ettiği bir tahta oyunu."
+    },
+    {
+      "id": "fact-106",
+      "letter": "R",
+      "category": "spor",
+      "answer": "Rok",
+      "question": "Satrançta şah ile kalenin birlikte hareket ettiği özel hamle."
+    },
+    {
+      "id": "fact-107",
+      "letter": "M",
+      "category": "spor",
+      "answer": "Mat",
+      "question": "Satrançta şahın tehditten kurtulamadığı durum."
+    },
+    {
+      "id": "fact-108",
+      "letter": "B",
+      "category": "spor",
+      "answer": "Berabere",
+      "question": "Bir karşılaşmada tarafların eşit sonuçla ayrılması."
+    },
+    {
+      "id": "fact-109",
+      "letter": "P",
+      "category": "spor",
+      "answer": "Penaltı",
+      "question": "Futbolda belirli savunma ihlallerinden sonra verilen doğrudan vuruş."
+    },
+    {
+      "id": "fact-110",
+      "letter": "O",
+      "category": "spor",
+      "answer": "Ofsayt",
+      "question": "Futbolda hücum oyuncusunun konumuyla ilgili kural ihlali."
+    },
+    {
+      "id": "fact-111",
+      "letter": "S",
+      "category": "spor",
+      "answer": "Set",
+      "question": "Voleybol ve tenis gibi sporlarda maçın bölümlerinden biri."
+    },
+    {
+      "id": "fact-112",
+      "letter": "K",
+      "category": "spor",
+      "answer": "Kale",
+      "question": "Futbolda topun gönderilmesiyle gol kazanılan hedef."
+    },
+    {
+      "id": "fact-113",
+      "letter": "H",
+      "category": "spor",
+      "answer": "Hakem",
+      "question": "Bir spor karşılaşmasının kurallara uygun ilerlemesini sağlayan görevli."
+    },
+    {
+      "id": "fact-114",
+      "letter": "O",
+      "category": "spor",
+      "answer": "Olimpiyat",
+      "question": "Yaz ve kış branşlarıyla düzenlenen uluslararası spor organizasyonu."
+    },
+    {
+      "id": "fact-116",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Akrostiş",
+      "question": "Dizelerin ilk harfleri yukarıdan aşağıya okunduğunda bir söz oluşturan şiir düzeni."
+    },
+    {
+      "id": "fact-117",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Alegori",
+      "question": "Soyut bir düşüncenin simgelerle anlatılması."
+    },
+    {
+      "id": "fact-118",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Anlatıcı",
+      "question": "Bir hikâyeyi okuyucuya aktaran ses veya kişi."
+    },
+    {
+      "id": "fact-119",
+      "letter": "B",
+      "category": "genel",
+      "answer": "Benzetme",
+      "question": "Bir varlığı ortak özelliği nedeniyle başka bir varlığa benzetme sanatı."
+    },
+    {
+      "id": "fact-120",
+      "letter": "D",
+      "category": "genel",
+      "answer": "Deyim",
+      "question": "Çoğu zaman mecaz anlam taşıyan kalıplaşmış söz öbeği."
+    },
+    {
+      "id": "fact-121",
+      "letter": "E",
+      "category": "genel",
+      "answer": "Eş anlamlı",
+      "question": "Anlamları aynı veya çok yakın olan sözcükler için kullanılan niteleme."
+    },
+    {
+      "id": "fact-122",
+      "letter": "F",
+      "category": "genel",
+      "answer": "Fabl",
+      "question": "Hayvanların veya nesnelerin insan gibi konuşturulabildiği ders verici kısa anlatı."
+    },
+    {
+      "id": "fact-123",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Hikâye",
+      "question": "Yaşanmış ya da yaşanabilecek olayları anlatan kısa edebî tür."
+    },
+    {
+      "id": "fact-124",
+      "letter": "İ",
+      "category": "genel",
+      "answer": "İmge",
+      "question": "Zihinde canlanan, sözcüklerle kurulmuş tasarım."
+    },
+    {
+      "id": "fact-125",
+      "letter": "K",
+      "category": "genel",
+      "answer": "Kafiye",
+      "question": "Dize sonlarındaki ses benzerliği için kullanılan terim."
+    },
+    {
+      "id": "fact-126",
+      "letter": "M",
+      "category": "genel",
+      "answer": "Mecaz",
+      "question": "Bir sözcüğün gerçek anlamı dışında kullanılması."
+    },
+    {
+      "id": "fact-127",
+      "letter": "N",
+      "category": "genel",
+      "answer": "Nakarat",
+      "question": "Şarkıda belirli aralıklarla tekrarlanan bölüm."
+    },
+    {
+      "id": "fact-129",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Redif",
+      "question": "Dize sonlarında aynı görev ve anlamdaki eklerin veya sözlerin tekrarı."
+    },
+    {
+      "id": "fact-130",
+      "letter": "S",
+      "category": "genel",
+      "answer": "Sone",
+      "question": "On dört dizeden oluşan bir nazım biçimi."
+    },
+    {
+      "id": "fact-131",
+      "letter": "T",
+      "category": "genel",
+      "answer": "Tezat",
+      "question": "Karşıt düşünceleri bir arada kullanma sanatı."
+    },
+    {
+      "id": "fact-132",
+      "letter": "U",
+      "category": "genel",
+      "answer": "Uyak",
+      "question": "Şiirde dize sonları arasındaki ses benzerliği."
+    },
+    {
+      "id": "fact-133",
+      "letter": "Y",
+      "category": "genel",
+      "answer": "Yergi",
+      "question": "Bir kişi veya durumu eleştiren alaylı anlatım."
+    },
+    {
+      "id": "fact-134",
+      "letter": "Z",
+      "category": "genel",
+      "answer": "Zamir",
+      "question": "İsimlerin yerini tutan sözcük türü."
+    },
+    {
+      "id": "fact-135",
+      "letter": "F",
+      "category": "genel",
+      "answer": "Fırça",
+      "question": "Boyayı yüzeye sürmek için kullanılan araç."
+    },
+    {
+      "id": "fact-136",
+      "letter": "T",
+      "category": "genel",
+      "answer": "Tuval",
+      "question": "Üzerine resim yapılan gerilmiş bez."
+    },
+    {
+      "id": "fact-137",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Heykeltıraş",
+      "question": "Heykel yapan sanatçı."
+    },
+    {
+      "id": "fact-138",
+      "letter": "P",
+      "category": "genel",
+      "answer": "Piyano",
+      "question": "Tuşlarına basıldığında çekiçlerin tellere vurmasıyla ses çıkaran çalgı."
+    },
+    {
+      "id": "fact-139",
+      "letter": "K",
+      "category": "genel",
+      "answer": "Keman",
+      "question": "Yayla çalınan dört telli, tiz sesli yaylı çalgı."
+    },
+    {
+      "id": "fact-140",
+      "letter": "N",
+      "category": "genel",
+      "answer": "Neyzen",
+      "question": "Ney çalan sanatçı."
+    },
+    {
+      "id": "fact-141",
+      "letter": "B",
+      "category": "genel",
+      "answer": "Bağlama",
+      "question": "Anadolu halk müziğinde yaygın, uzun saplı telli çalgı."
+    },
+    {
+      "id": "fact-142",
+      "letter": "D",
+      "category": "genel",
+      "answer": "Davul",
+      "question": "İki yüzüne vurularak çalınabilen vurmalı çalgı."
+    },
+    {
+      "id": "fact-143",
+      "letter": "O",
+      "category": "genel",
+      "answer": "Opera",
+      "question": "Müzik, sahne ve oyunculuğu birleştiren sanat türü."
+    },
+    {
+      "id": "fact-144",
+      "letter": "B",
+      "category": "genel",
+      "answer": "Bale",
+      "question": "Müzik eşliğinde dans hareketleriyle sahnelenen sanat."
+    },
+    {
+      "id": "fact-145",
+      "letter": "T",
+      "category": "genel",
+      "answer": "Tiyatro",
+      "question": "Bir olayın oyuncular tarafından sahnede canlandırıldığı sanat."
+    },
+    {
+      "id": "fact-147",
+      "letter": "D",
+      "category": "tarih",
+      "answer": "Dumlupınar",
+      "question": "30 Ağustos 1922'de Başkomutanlık Meydan Muharebesi'nin yapıldığı bölge."
+    },
+    {
+      "id": "fact-148",
+      "letter": "M",
+      "category": "tarih",
+      "answer": "Mudanya Ateşkes Antlaşması",
+      "question": "11 Ekim 1922'de imzalanan ateşkes."
+    },
+    {
+      "id": "fact-149",
+      "letter": "A",
+      "category": "tarih",
+      "answer": "Amasya Görüşmeleri",
+      "question": "1919'da İstanbul Hükûmeti temsilcisi Salih Paşa ile Heyet-i Temsiliye arasında yapılan görüşmeler."
+    },
+    {
+      "id": "fact-150",
+      "letter": "A",
+      "category": "tarih",
+      "answer": "Ankara",
+      "question": "23 Nisan 1920'de TBMM'nin açıldığı şehir."
+    },
+    {
+      "id": "fact-151",
+      "letter": "T",
+      "category": "tarih",
+      "answer": "TBMM",
+      "question": "23 Nisan 1920'de Ankara'da açılan meclisin kısaltması."
+    },
+    {
+      "id": "fact-152",
+      "letter": "S",
+      "category": "tarih",
+      "answer": "Saltanat",
+      "question": "1 Kasım 1922'de kaldırılan yönetim kurumu."
+    },
+    {
+      "id": "fact-153",
+      "letter": "H",
+      "category": "tarih",
+      "answer": "Halifelik",
+      "question": "3 Mart 1924'te kaldırılan dinî ve siyasi makam."
+    },
+    {
+      "id": "fact-154",
+      "letter": "İ",
+      "category": "tarih",
+      "answer": "İzmir İktisat Kongresi",
+      "question": "1923'te yeni Türkiye'nin ekonomi politikalarını görüşmek için toplanan kongre."
+    },
+    {
+      "id": "fact-155",
+      "letter": "T",
+      "category": "tarih",
+      "answer": "Takvim",
+      "question": "1926'da Türkiye'de miladi sistemin benimsendiği zaman düzeni."
+    },
+    {
+      "id": "fact-156",
+      "letter": "L",
+      "category": "tarih",
+      "answer": "Lidyalılar",
+      "question": "İlk madeni parayı kullanan uygarlık olarak anılan Batı Anadolu halkı."
+    },
+    {
+      "id": "fact-157",
+      "letter": "S",
+      "category": "tarih",
+      "answer": "Sümerler",
+      "question": "Çivi yazısını geliştiren Mezopotamya uygarlığı."
+    },
+    {
+      "id": "fact-158",
+      "letter": "G",
+      "category": "tarih",
+      "answer": "Göktürkler",
+      "question": "Türk adını devlet adı olarak kullanan ilk Türk devleti."
+    },
+    {
+      "id": "fact-159",
+      "letter": "U",
+      "category": "tarih",
+      "answer": "Uygur Kağanlığı",
+      "question": "744'te Orta Asya'da kurulan Türk devleti."
+    },
+    {
+      "id": "fact-160",
+      "letter": "A",
+      "category": "tarih",
+      "answer": "Anadolu Selçukluları",
+      "question": "Konya'yı başkent yapan Selçuklu devleti."
+    },
+    {
+      "id": "fact-161",
+      "letter": "İ",
+      "category": "tarih",
+      "answer": "İstanbul",
+      "question": "1453'te Fatih Sultan Mehmet'in fethettiği şehir."
+    },
+    {
+      "id": "fact-163",
+      "letter": "G",
+      "category": "tarih",
+      "answer": "Gelibolu",
+      "question": "Çanakkale Savaşları'ndaki kara çıkarmalarının yapıldığı yarımada."
+    },
+    {
+      "id": "fact-164",
+      "letter": "K",
+      "category": "tarih",
+      "answer": "Kut'ül Amare",
+      "question": "1916'da Osmanlı ordusunun İngiliz kuvvetlerini kuşatarak teslim aldığı yer."
+    },
+    {
+      "id": "fact-165",
+      "letter": "H",
+      "category": "tarih",
+      "answer": "Hattuşa",
+      "question": "Hitit İmparatorluğu'nun başkenti."
+    },
+    {
+      "id": "fact-166",
+      "letter": "E",
+      "category": "tarih",
+      "answer": "Efes",
+      "question": "Antik Celsus Kütüphanesi'nin bulunduğu kent."
+    },
+    {
+      "id": "fact-167",
+      "letter": "T",
+      "category": "tarih",
+      "answer": "Troya",
+      "question": "Homeros'un İlyada destanıyla ilişkilendirilen antik kent."
+    },
+    {
+      "id": "fact-168",
+      "letter": "P",
+      "category": "tarih",
+      "answer": "Pompeii",
+      "question": "MS 79'da Vezüv'ün patlamasıyla gömülen Roma kenti."
+    },
+    {
+      "id": "fact-169",
+      "letter": "M",
+      "category": "tarih",
+      "answer": "Mısır",
+      "question": "Giza piramitlerinin bulunduğu ülke."
+    },
+    {
+      "id": "fact-170",
+      "letter": "R",
+      "category": "tarih",
+      "answer": "Roma",
+      "question": "Kolezyum'un bulunduğu şehir."
+    },
+    {
+      "id": "fact-171",
+      "letter": "A",
+      "category": "tarih",
+      "answer": "Atina",
+      "question": "Akropolis'in bulunduğu Yunanistan başkenti."
+    },
+    {
+      "id": "fact-172",
+      "letter": "F",
+      "category": "spor",
+      "answer": "Futbol",
+      "question": "Kaleciler dışında oyuncuların ellerini kullanamadığı, on birer kişilik takımlarla oynanan spor."
+    },
+    {
+      "id": "fact-173",
+      "letter": "M",
+      "category": "spor",
+      "answer": "Maraton",
+      "question": "İlk modern olimpiyatlarda da yer alan uzun mesafe koşusu."
+    },
+    {
+      "id": "fact-174",
+      "letter": "B",
+      "category": "spor",
+      "answer": "Bayrak yarışı",
+      "question": "Koşucuların bir çubuğu takım arkadaşlarına aktardığı yarış."
+    },
+    {
+      "id": "fact-175",
+      "letter": "G",
+      "category": "spor",
+      "answer": "Gülle atma",
+      "question": "Ağır metal bir kürenin tek elle itildiği atletizm dalı."
+    },
+    {
+      "id": "fact-176",
+      "letter": "D",
+      "category": "spor",
+      "answer": "Disk atma",
+      "question": "Yassı bir diskin uzağa fırlatıldığı atletizm dalı."
+    },
+    {
+      "id": "fact-178",
+      "letter": "S",
+      "category": "spor",
+      "answer": "Sırıkla atlama",
+      "question": "Sporcunun esnek bir sırık yardımıyla çıtayı geçtiği dal."
+    },
+    {
+      "id": "fact-179",
+      "letter": "S",
+      "category": "spor",
+      "answer": "Serbest stil",
+      "question": "Yüzme yarışlarında en hızlı yüzüşün genellikle kullanıldığı kategori."
+    },
+    {
+      "id": "fact-180",
+      "letter": "K",
+      "category": "spor",
+      "answer": "Kelebek",
+      "question": "İki kolun eş zamanlı öne taşındığı yüzme stili."
+    },
+    {
+      "id": "fact-181",
+      "letter": "K",
+      "category": "spor",
+      "answer": "Kurbağalama",
+      "question": "Kolların ve bacakların simetrik hareket ettiği yüzme stili."
+    },
+    {
+      "id": "fact-182",
+      "letter": "M",
+      "category": "spor",
+      "answer": "Minder",
+      "question": "Güreş müsabakalarının yapıldığı yumuşak zemin."
+    },
+    {
+      "id": "fact-183",
+      "letter": "P",
+      "category": "spor",
+      "answer": "Pota",
+      "question": "Basketbolda topun içinden geçirilerek sayı kazanıldığı çember."
+    },
+    {
+      "id": "fact-184",
+      "letter": "S",
+      "category": "spor",
+      "answer": "Serbest atış",
+      "question": "Basketbolda belirli faullerden sonra çizgiden yapılan atış."
+    },
+    {
+      "id": "fact-185",
+      "letter": "S",
+      "category": "spor",
+      "answer": "Smaç",
+      "question": "Basketbol ve voleybolda topa sertçe vurulan hücum hareketi."
+    },
+    {
+      "id": "fact-186",
+      "letter": "S",
+      "category": "spor",
+      "answer": "Servis",
+      "question": "Voleybolda oyunu başlatmak için topun karşı alana gönderilmesi."
+    },
+    {
+      "id": "fact-187",
+      "letter": "L",
+      "category": "spor",
+      "answer": "Libero",
+      "question": "Voleybolda savunma ağırlıklı oynayan, farklı renk forma giyen oyuncu."
+    },
+    {
+      "id": "fact-188",
+      "letter": "T",
+      "category": "spor",
+      "answer": "Tie break",
+      "question": "Teniste eşitliği bozmak için oynanan özel bölüm."
+    },
+    {
+      "id": "fact-189",
+      "letter": "O",
+      "category": "spor",
+      "answer": "Ofsayt",
+      "question": "Futbolda bir oyuncunun konumuna ve oyuna müdahalesine bağlı ihlal."
+    },
+    {
+      "id": "fact-190",
+      "letter": "K",
+      "category": "spor",
+      "answer": "Korner",
+      "question": "Futbolda savunma oyuncusundan dışarı çıkan top için verilebilen köşe vuruşu."
+    },
+    {
+      "id": "fact-191",
+      "letter": "T",
+      "category": "spor",
+      "answer": "Taç",
+      "question": "Futbolda top yan çizgiden çıktığında oyunu yeniden başlatan atış."
+    },
+    {
+      "id": "fact-192",
+      "letter": "S",
+      "category": "spor",
+      "answer": "Sörf",
+      "question": "Dalgalar üzerinde bir tahta ile yapılan su sporu."
+    },
+    {
+      "id": "fact-193",
+      "letter": "O",
+      "category": "genel",
+      "answer": "Orkestra",
+      "question": "Çeşitli çalgılardan oluşan büyük müzik topluluğu."
+    },
+    {
+      "id": "fact-194",
+      "letter": "K",
+      "category": "genel",
+      "answer": "Konçerto",
+      "question": "Bir veya birkaç solo çalgının orkestra ile yer aldığı müzik eseri."
+    },
+    {
+      "id": "fact-195",
+      "letter": "S",
+      "category": "genel",
+      "answer": "Senfoni",
+      "question": "Genellikle orkestra için yazılan çok bölümlü büyük müzik eseri."
+    },
+    {
+      "id": "fact-196",
+      "letter": "N",
+      "category": "genel",
+      "answer": "Nota",
+      "question": "Müzik seslerini göstermeye yarayan işaret."
+    },
+    {
+      "id": "fact-197",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Ritim",
+      "question": "Seslerin süre ve vurgu bakımından düzenli örgütlenişi."
+    },
+    {
+      "id": "fact-198",
+      "letter": "M",
+      "category": "genel",
+      "answer": "Melodi",
+      "question": "Birbirini izleyen seslerin oluşturduğu ezgi."
+    },
+    {
+      "id": "fact-199",
+      "letter": "M",
+      "category": "genel",
+      "answer": "Minyatür",
+      "question": "El yazması kitaplarda görülen küçük boyutlu resim sanatı."
+    },
+    {
+      "id": "fact-200",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Hat",
+      "question": "Güzel yazı yazma sanatı."
+    },
+    {
+      "id": "fact-201",
+      "letter": "M",
+      "category": "genel",
+      "answer": "Mozaik",
+      "question": "Küçük renkli parçaların bir araya getirilmesiyle yapılan yüzey süslemesi."
+    },
+    {
+      "id": "fact-202",
+      "letter": "G",
+      "category": "genel",
+      "answer": "Gravür",
+      "question": "Bir yüzeye kazınan desenin baskı yoluyla çoğaltıldığı sanat tekniği."
+    },
+    {
+      "id": "fact-203",
+      "letter": "P",
+      "category": "genel",
+      "answer": "Portre",
+      "question": "Bir kişinin yüzünü ve görünüşünü konu alan resim veya fotoğraf."
+    },
+    {
+      "id": "fact-204",
+      "letter": "P",
+      "category": "genel",
+      "answer": "Peyzaj",
+      "question": "Doğal veya kentsel çevreyi konu alan resim türü."
+    },
+    {
+      "id": "fact-205",
+      "letter": "N",
+      "category": "genel",
+      "answer": "Natürmort",
+      "question": "Cansız nesneleri konu alan resim türü."
+    },
+    {
+      "id": "fact-206",
+      "letter": "H",
+      "category": "genel",
+      "answer": "Heykel",
+      "question": "Üç boyutlu biçimlendirme sanatı."
+    },
+    {
+      "id": "fact-207",
+      "letter": "E",
+      "category": "genel",
+      "answer": "Epik",
+      "question": "Kahramanlık olaylarını anlatan eserler için kullanılan niteleme."
+    },
+    {
+      "id": "fact-208",
+      "letter": "R",
+      "category": "genel",
+      "answer": "Roman",
+      "question": "Uzun kurmaca anlatı türü."
+    },
+    {
+      "id": "fact-209",
+      "letter": "M",
+      "category": "genel",
+      "answer": "Masal",
+      "question": "Olağanüstü olayların anlatıldığı geleneksel anlatı türü."
+    },
+    {
+      "id": "fact-210",
+      "letter": "D",
+      "category": "genel",
+      "answer": "Destan",
+      "question": "Bir toplumun önemli olaylarını ve kahramanlarını anlatan uzun eser."
+    },
+    {
+      "id": "extra-001",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Akvaryum",
+      "question": "Su canlılarının yaşatıldığı cam veya saydam malzemeden yapılmış kap."
+    }
+  ]
+}
