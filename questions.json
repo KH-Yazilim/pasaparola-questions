@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "version": 3,
+  "version": 4,
   "questions": [
     {
       "id": "q001",
@@ -7428,6 +7428,1707 @@
       "category": "genel",
       "answer": "Akvaryum",
       "question": "Su canlılarının yaşatıldığı cam veya saydam malzemeden yapılmış kap."
+    },
+    {
+      "id": "expanded-v4-0001",
+      "letter": "C",
+      "category": "bilim",
+      "answer": "Cisim",
+      "question": "Uzayda yer kaplayan ve kütlesi olan varlık."
+    },
+    {
+      "id": "expanded-v4-0002",
+      "letter": "C",
+      "category": "bilim",
+      "answer": "Canlı hücre",
+      "question": "Metabolik faaliyetlerini sürdüren ve canlılık özelliği gösteren hücre."
+    },
+    {
+      "id": "expanded-v4-0003",
+      "letter": "C",
+      "category": "bilim",
+      "answer": "Cevher",
+      "question": "İçinden ekonomik değer taşıyan bir mineralin çıkarılabildiği doğal oluşum."
+    },
+    {
+      "id": "expanded-v4-0004",
+      "letter": "C",
+      "category": "bilim",
+      "answer": "Cinsiyet kromozomu",
+      "question": "Eşeyin belirlenmesinde rol oynayan kromozom türü."
+    },
+    {
+      "id": "expanded-v4-0005",
+      "letter": "Ş",
+      "category": "bilim",
+      "answer": "Şap",
+      "question": "Potasyum alüminyum sülfatla ilişkilendirilen, boyamada kullanılan tuzun yaygın adı."
+    },
+    {
+      "id": "expanded-v4-0006",
+      "letter": "Ş",
+      "category": "bilim",
+      "answer": "Şapka mantarı",
+      "question": "Meyve gövdesinin üst kısmı şapka biçiminde olan mantarların genel adı."
+    },
+    {
+      "id": "expanded-v4-0007",
+      "letter": "Ş",
+      "category": "bilim",
+      "answer": "Şeffaf cisim",
+      "question": "Işığın büyük bölümünü geçiren ve arkasındaki nesnelerin görülebildiği cisim."
+    },
+    {
+      "id": "expanded-v4-0008",
+      "letter": "Ş",
+      "category": "bilim",
+      "answer": "Şist",
+      "question": "Belirgin yapraklanma gösteren bir metamorfik kayaç."
+    },
+    {
+      "id": "expanded-v4-0009",
+      "letter": "U",
+      "category": "bilim",
+      "answer": "Ultrason",
+      "question": "İnsan kulağının duyma sınırının üzerindeki frekanslarda ses."
+    },
+    {
+      "id": "expanded-v4-0010",
+      "letter": "U",
+      "category": "bilim",
+      "answer": "Uçucu yağ",
+      "question": "Bitkilerden elde edilen, kolay buharlaşabilen kokulu yağ."
+    },
+    {
+      "id": "expanded-v4-0011",
+      "letter": "U",
+      "category": "bilim",
+      "answer": "Uyartı",
+      "question": "Bir hücre veya dokuda tepki oluşturan etki."
+    },
+    {
+      "id": "expanded-v4-0012",
+      "letter": "Y",
+      "category": "bilim",
+      "answer": "Yalıtkan",
+      "question": "Elektrik akımını çok az ileten madde."
+    },
+    {
+      "id": "expanded-v4-0013",
+      "letter": "Y",
+      "category": "bilim",
+      "answer": "Yankı",
+      "question": "Sesin bir yüzeyden yansıyarak yeniden duyulması."
+    },
+    {
+      "id": "expanded-v4-0014",
+      "letter": "Y",
+      "category": "bilim",
+      "answer": "Yıldız",
+      "question": "Çekirdeğinde nükleer füzyon gerçekleşebilen, ışık yayan gök cismi."
+    },
+    {
+      "id": "expanded-v4-0015",
+      "letter": "Z",
+      "category": "bilim",
+      "answer": "Zar",
+      "question": "Hücrenin iç ortamını dış ortamdan ayıran ince yapı için kullanılan ad."
+    },
+    {
+      "id": "expanded-v4-0016",
+      "letter": "Z",
+      "category": "bilim",
+      "answer": "Zigot",
+      "question": "Döllenme sonucunda oluşan ilk hücre."
+    },
+    {
+      "id": "expanded-v4-0017",
+      "letter": "Z",
+      "category": "bilim",
+      "answer": "Zehirlenme",
+      "question": "Bir maddenin organizmada zararlı etki oluşturması durumu."
+    },
+    {
+      "id": "expanded-v4-0018",
+      "letter": "B",
+      "category": "tarih",
+      "answer": "Babür İmparatorluğu",
+      "question": "Hindistan'da 1526'da Babür Şah tarafından kurulan devlet."
+    },
+    {
+      "id": "expanded-v4-0019",
+      "letter": "B",
+      "category": "tarih",
+      "answer": "Babil",
+      "question": "Hammurabi ile anılan Mezopotamya kenti."
+    },
+    {
+      "id": "expanded-v4-0020",
+      "letter": "B",
+      "category": "tarih",
+      "answer": "Berlin Kongresi",
+      "question": "1878'de Osmanlı topraklarıyla ilgili kararların alındığı kongre."
+    },
+    {
+      "id": "expanded-v4-0021",
+      "letter": "C",
+      "category": "tarih",
+      "answer": "Cem Sultan",
+      "question": "Fatih Sultan Mehmet'in II. Bayezid ile taht mücadelesi veren oğlu."
+    },
+    {
+      "id": "expanded-v4-0022",
+      "letter": "C",
+      "category": "tarih",
+      "answer": "Cengiz Han",
+      "question": "Moğol boylarını birleştirerek büyük bir imparatorluk kuran hükümdar."
+    },
+    {
+      "id": "expanded-v4-0023",
+      "letter": "C",
+      "category": "tarih",
+      "answer": "Celali İsyanları",
+      "question": "16. ve 17. yüzyıllarda Anadolu'da görülen Osmanlı karşıtı ayaklanmaların genel adı."
+    },
+    {
+      "id": "expanded-v4-0024",
+      "letter": "C",
+      "category": "tarih",
+      "answer": "Cenevizliler",
+      "question": "Orta Çağ'da Galata'da ticaret kolonisi kuran İtalyan denizci topluluk."
+    },
+    {
+      "id": "expanded-v4-0025",
+      "letter": "D",
+      "category": "tarih",
+      "answer": "Dandanakan Savaşı",
+      "question": "1040'ta Büyük Selçukluların Gaznelileri yendiği savaş."
+    },
+    {
+      "id": "expanded-v4-0026",
+      "letter": "D",
+      "category": "tarih",
+      "answer": "Devşirme",
+      "question": "Osmanlı'da bazı Hristiyan ailelerin çocuklarının devlet hizmeti için toplandığı sistem."
+    },
+    {
+      "id": "expanded-v4-0027",
+      "letter": "D",
+      "category": "tarih",
+      "answer": "Dirlik",
+      "question": "Osmanlı'da hizmet karşılığı tahsis edilen gelir kaynağı."
+    },
+    {
+      "id": "expanded-v4-0028",
+      "letter": "D",
+      "category": "tarih",
+      "answer": "Düyun-u Umumiye",
+      "question": "1881'de Osmanlı borçlarının tahsili için kurulan idare."
+    },
+    {
+      "id": "expanded-v4-0029",
+      "letter": "F",
+      "category": "tarih",
+      "answer": "Fransız Devrimi",
+      "question": "1789'da başlayan, mutlak monarşiyi sarsan devrim."
+    },
+    {
+      "id": "expanded-v4-0030",
+      "letter": "F",
+      "category": "tarih",
+      "answer": "Ferman",
+      "question": "Osmanlı padişahının yazılı buyruğu."
+    },
+    {
+      "id": "expanded-v4-0031",
+      "letter": "F",
+      "category": "tarih",
+      "answer": "Fetret Devri",
+      "question": "Ankara Savaşı sonrasında Osmanlı şehzadelerinin taht mücadelesi dönemi."
+    },
+    {
+      "id": "expanded-v4-0032",
+      "letter": "F",
+      "category": "tarih",
+      "answer": "Floransa Cumhuriyeti",
+      "question": "Rönesans döneminde Medici ailesinin etkili olduğu İtalyan şehir devleti."
+    },
+    {
+      "id": "expanded-v4-0033",
+      "letter": "G",
+      "category": "tarih",
+      "answer": "Gracchus Kardeşler",
+      "question": "Antik Roma'da toprak reformlarıyla tanınan iki halk temsilcisi."
+    },
+    {
+      "id": "expanded-v4-0034",
+      "letter": "G",
+      "category": "tarih",
+      "answer": "Gupta İmparatorluğu",
+      "question": "Hindistan'da yaklaşık 4. yüzyılda güçlenen hanedan devleti."
+    },
+    {
+      "id": "expanded-v4-0035",
+      "letter": "H",
+      "category": "tarih",
+      "answer": "Harzemşahlar",
+      "question": "13. yüzyılda Moğol istilasıyla yıkılan Orta Asya merkezli devlet."
+    },
+    {
+      "id": "expanded-v4-0036",
+      "letter": "İ",
+      "category": "tarih",
+      "answer": "İlhanlılar",
+      "question": "Hülagû'nun İran merkezli kurduğu Moğol devleti."
+    },
+    {
+      "id": "expanded-v4-0037",
+      "letter": "L",
+      "category": "tarih",
+      "answer": "Lale Devri",
+      "question": "III. Ahmed döneminde 1718-1730 arasına verilen ad."
+    },
+    {
+      "id": "expanded-v4-0038",
+      "letter": "L",
+      "category": "tarih",
+      "answer": "Lepanto Deniz Savaşı",
+      "question": "1571'de Osmanlı donanması ile Kutsal İttifak arasında yapılan deniz savaşı."
+    },
+    {
+      "id": "expanded-v4-0039",
+      "letter": "L",
+      "category": "tarih",
+      "answer": "Lidya Krallığı",
+      "question": "Anadolu'da erken sikke kullanımıyla tanınan antik krallık."
+    },
+    {
+      "id": "expanded-v4-0040",
+      "letter": "N",
+      "category": "tarih",
+      "answer": "Nizam-ı Cedid",
+      "question": "III. Selim döneminde yapılan askerî ve idari yeniliklere verilen ad."
+    },
+    {
+      "id": "expanded-v4-0041",
+      "letter": "N",
+      "category": "tarih",
+      "answer": "Ninova",
+      "question": "Asur başkentlerinden biri olan antik kent."
+    },
+    {
+      "id": "expanded-v4-0042",
+      "letter": "N",
+      "category": "tarih",
+      "answer": "Napolyon Bonapart",
+      "question": "Fransa'da imparatorluk ilan eden Korsika doğumlu komutan."
+    },
+    {
+      "id": "expanded-v4-0043",
+      "letter": "O",
+      "category": "tarih",
+      "answer": "Orta Çağ",
+      "question": "Avrupa tarihinde antik çağ ile yeni çağ arasındaki dönem."
+    },
+    {
+      "id": "expanded-v4-0044",
+      "letter": "O",
+      "category": "tarih",
+      "answer": "Otlukbeli Savaşı",
+      "question": "1473'te Fatih Sultan Mehmet ile Uzun Hasan arasında yapılan savaş."
+    },
+    {
+      "id": "expanded-v4-0045",
+      "letter": "P",
+      "category": "tarih",
+      "answer": "Patrona Halil",
+      "question": "1730'da Lale Devri'ni sona erdiren ayaklanmaya adını veren kişi."
+    },
+    {
+      "id": "expanded-v4-0046",
+      "letter": "P",
+      "category": "tarih",
+      "answer": "Pasarofça Antlaşması",
+      "question": "1718'de Osmanlı ile Avusturya ve Venedik arasında imzalanan antlaşma."
+    },
+    {
+      "id": "expanded-v4-0047",
+      "letter": "P",
+      "category": "tarih",
+      "answer": "Pön Savaşları",
+      "question": "Roma ile Kartaca arasında yapılan üç savaşın ortak adı."
+    },
+    {
+      "id": "expanded-v4-0048",
+      "letter": "R",
+      "category": "tarih",
+      "answer": "Romalılar",
+      "question": "Roma merkezli antik uygarlığın halkı için kullanılan ad."
+    },
+    {
+      "id": "expanded-v4-0049",
+      "letter": "Ş",
+      "category": "tarih",
+      "answer": "Şehzade Mustafa",
+      "question": "Kanuni Sultan Süleyman'ın 1553'te öldürtülen oğlu."
+    },
+    {
+      "id": "expanded-v4-0050",
+      "letter": "Ş",
+      "category": "tarih",
+      "answer": "Şah İsmail",
+      "question": "1501'de Safevi Devleti'ni kuran hükümdar."
+    },
+    {
+      "id": "expanded-v4-0051",
+      "letter": "Ş",
+      "category": "tarih",
+      "answer": "Şarlken",
+      "question": "Kutsal Roma İmparatoru V. Karl'ın Türkçede bilinen adı."
+    },
+    {
+      "id": "expanded-v4-0052",
+      "letter": "Ş",
+      "category": "tarih",
+      "answer": "Şeyh Said İsyanı",
+      "question": "1925'te Doğu Anadolu'da çıkan ayaklanma."
+    },
+    {
+      "id": "expanded-v4-0053",
+      "letter": "Ş",
+      "category": "tarih",
+      "answer": "Şark Meselesi",
+      "question": "Osmanlı topraklarının geleceği çevresinde gelişen uluslararası sorunlar için kullanılan tarihî terim."
+    },
+    {
+      "id": "expanded-v4-0054",
+      "letter": "U",
+      "category": "tarih",
+      "answer": "Ulahlar",
+      "question": "Balkanlar'da Doğu Romen dilleri konuşan topluluklar için kullanılan tarihî ad."
+    },
+    {
+      "id": "expanded-v4-0055",
+      "letter": "U",
+      "category": "tarih",
+      "answer": "Uşi Antlaşması",
+      "question": "1912'de Osmanlı ile İtalya arasında imzalanan ve Trablusgarp Savaşı'nı bitiren antlaşma."
+    },
+    {
+      "id": "expanded-v4-0056",
+      "letter": "U",
+      "category": "tarih",
+      "answer": "Uygur Yazısı",
+      "question": "Eski Uygurların kullandığı, Soğd yazısından türeyen yazı sistemi."
+    },
+    {
+      "id": "expanded-v4-0057",
+      "letter": "V",
+      "category": "tarih",
+      "answer": "Vaka-i Hayriye",
+      "question": "1826'da Yeniçeri Ocağı'nın kaldırılması olayı."
+    },
+    {
+      "id": "expanded-v4-0058",
+      "letter": "V",
+      "category": "tarih",
+      "answer": "Varna Savaşı",
+      "question": "1444'te II. Murad'ın Haçlı ordusunu yendiği savaş."
+    },
+    {
+      "id": "expanded-v4-0059",
+      "letter": "V",
+      "category": "tarih",
+      "answer": "Versay Antlaşması",
+      "question": "1919'da Almanya ile İtilaf Devletleri arasında imzalanan antlaşma."
+    },
+    {
+      "id": "expanded-v4-0060",
+      "letter": "V",
+      "category": "tarih",
+      "answer": "Vandallar",
+      "question": "Kuzey Afrika'da krallık kurmuş ve 455'te Roma'yı yağmalamış Germen topluluğu."
+    },
+    {
+      "id": "expanded-v4-0061",
+      "letter": "Y",
+      "category": "tarih",
+      "answer": "Yavuz Sultan Selim",
+      "question": "1517'de Mısır seferini tamamlayan Osmanlı padişahı."
+    },
+    {
+      "id": "expanded-v4-0062",
+      "letter": "Y",
+      "category": "tarih",
+      "answer": "Yalta Konferansı",
+      "question": "1945'te Roosevelt, Churchill ve Stalin'in Kırım'da buluştuğu toplantı."
+    },
+    {
+      "id": "expanded-v4-0063",
+      "letter": "Y",
+      "category": "tarih",
+      "answer": "Yontma Taş Devri",
+      "question": "Paleolitik Çağ'ın Türkçe karşılığı."
+    },
+    {
+      "id": "expanded-v4-0064",
+      "letter": "Z",
+      "category": "tarih",
+      "answer": "Zübeyde Hanım",
+      "question": "Mustafa Kemal Atatürk'ün annesi."
+    },
+    {
+      "id": "expanded-v4-0065",
+      "letter": "Z",
+      "category": "tarih",
+      "answer": "Zenta Muharebesi",
+      "question": "1697'de Osmanlı ordusunun Habsburg ordusuna yenildiği savaş."
+    },
+    {
+      "id": "expanded-v4-0066",
+      "letter": "Z",
+      "category": "tarih",
+      "answer": "Zorunlu Göç",
+      "question": "İnsanların yaşadıkları yerden iradeleri dışında ayrılmaları olayı."
+    },
+    {
+      "id": "expanded-v4-0067",
+      "letter": "Z",
+      "category": "tarih",
+      "answer": "Zülkarneyn",
+      "question": "Kur'an'da adı geçen ve tarihî kimliği tartışmalı olan hükümdar."
+    },
+    {
+      "id": "expanded-v4-0068",
+      "letter": "A",
+      "category": "spor",
+      "answer": "Antrenman",
+      "question": "Sporcunun performansını geliştirmek için yaptığı planlı çalışma."
+    },
+    {
+      "id": "expanded-v4-0069",
+      "letter": "A",
+      "category": "spor",
+      "answer": "Artistik Cimnastik",
+      "question": "Aletli ve yer hareketlerinin puanlandığı jimnastik dalı."
+    },
+    {
+      "id": "expanded-v4-0070",
+      "letter": "A",
+      "category": "spor",
+      "answer": "A Milli Takım",
+      "question": "Bir ülkenin en üst düzey millî sporcu kadrosuna verilen ad."
+    },
+    {
+      "id": "expanded-v4-0071",
+      "letter": "A",
+      "category": "spor",
+      "answer": "Asist",
+      "question": "Futbolda golü atan oyuncuya gol pasını verme eylemi için kullanılan terim."
+    },
+    {
+      "id": "expanded-v4-0072",
+      "letter": "C",
+      "category": "spor",
+      "answer": "Cenk Tosun",
+      "question": "Türkiye millî futbol takımında forma giyen, Everton'da da oynamış forvet."
+    },
+    {
+      "id": "expanded-v4-0073",
+      "letter": "C",
+      "category": "spor",
+      "answer": "Cüneyt Çakır",
+      "question": "2014 Dünya Kupası'nda yarı final yöneten Türk futbol hakemi."
+    },
+    {
+      "id": "expanded-v4-0074",
+      "letter": "C",
+      "category": "spor",
+      "answer": "Cem Bölükbaşı",
+      "question": "Formula 2'de yarışmış Türk otomobil sporcusu."
+    },
+    {
+      "id": "expanded-v4-0075",
+      "letter": "C",
+      "category": "spor",
+      "answer": "Cristiano Ronaldo",
+      "question": "Portekizli, beş Ballon d'Or ödülü kazanmış futbolcu."
+    },
+    {
+      "id": "expanded-v4-0076",
+      "letter": "D",
+      "category": "spor",
+      "answer": "Deplasman",
+      "question": "Bir takımın rakibinin sahasında oynadığı karşılaşma."
+    },
+    {
+      "id": "expanded-v4-0077",
+      "letter": "D",
+      "category": "spor",
+      "answer": "Devre",
+      "question": "Futbol maçının iki ana bölümünden her biri."
+    },
+    {
+      "id": "expanded-v4-0078",
+      "letter": "E",
+      "category": "spor",
+      "answer": "Eleme",
+      "question": "Bir turnuvada kaybedenin yarışmadan çıktığı aşama için kullanılan ad."
+    },
+    {
+      "id": "expanded-v4-0079",
+      "letter": "E",
+      "category": "spor",
+      "answer": "Efor",
+      "question": "Bir sporcunun fiziksel çalışma sırasında harcadığı güç için kullanılan terim."
+    },
+    {
+      "id": "expanded-v4-0080",
+      "letter": "E",
+      "category": "spor",
+      "answer": "Engelli Koşu",
+      "question": "Atletizm pistinde belirli aralıklarla yerleştirilen engellerin aşıldığı koşu dalı."
+    },
+    {
+      "id": "expanded-v4-0081",
+      "letter": "E",
+      "category": "spor",
+      "answer": "EuroLeague",
+      "question": "Avrupa'nın önde gelen erkek basketbol kulüpleri turnuvası."
+    },
+    {
+      "id": "expanded-v4-0082",
+      "letter": "F",
+      "category": "spor",
+      "answer": "Falso",
+      "question": "Topa dönme hareketi kazandıran vuruş için kullanılan futbol terimi."
+    },
+    {
+      "id": "expanded-v4-0083",
+      "letter": "F",
+      "category": "spor",
+      "answer": "Filenin Sultanları",
+      "question": "Türkiye kadın millî voleybol takımının yaygın lakabı."
+    },
+    {
+      "id": "expanded-v4-0084",
+      "letter": "F",
+      "category": "spor",
+      "answer": "Formula 1",
+      "question": "Tek koltuklu yarış otomobillerinin katıldığı dünya şampiyonası."
+    },
+    {
+      "id": "expanded-v4-0085",
+      "letter": "G",
+      "category": "spor",
+      "answer": "Geri Pas",
+      "question": "Futbolda topun bir takım arkadaşına geriye doğru gönderilmesi."
+    },
+    {
+      "id": "expanded-v4-0086",
+      "letter": "G",
+      "category": "spor",
+      "answer": "Golden Set",
+      "question": "Bazı voleybol eleme eşleşmelerinde tur atlayanı belirleyen ek set."
+    },
+    {
+      "id": "expanded-v4-0087",
+      "letter": "G",
+      "category": "spor",
+      "answer": "Grand Slam",
+      "question": "Teniste Avustralya Açık, Roland Garros, Wimbledon ve ABD Açık için kullanılan ad."
+    },
+    {
+      "id": "expanded-v4-0088",
+      "letter": "H",
+      "category": "spor",
+      "answer": "Hat Trick",
+      "question": "Futbolda bir oyuncunun aynı maçta üç gol atması için kullanılan terim."
+    },
+    {
+      "id": "expanded-v4-0089",
+      "letter": "H",
+      "category": "spor",
+      "answer": "Hız Pateni",
+      "question": "Buz üzerinde sürat yarışlarının yapıldığı spor dalı."
+    },
+    {
+      "id": "expanded-v4-0090",
+      "letter": "İ",
+      "category": "spor",
+      "answer": "İbrahim Çolak",
+      "question": "Halka aletinde dünya şampiyonluğu kazanmış Türk cimnastikçi."
+    },
+    {
+      "id": "expanded-v4-0091",
+      "letter": "İ",
+      "category": "spor",
+      "answer": "İdman",
+      "question": "Sporcuların yarışmaya hazırlanmak için yaptığı çalışma."
+    },
+    {
+      "id": "expanded-v4-0092",
+      "letter": "İ",
+      "category": "spor",
+      "answer": "İlhan Mansız",
+      "question": "2002 Dünya Kupası'nda Türkiye adına Senegal'e altın gol atan futbolcu."
+    },
+    {
+      "id": "expanded-v4-0093",
+      "letter": "İ",
+      "category": "spor",
+      "answer": "İpek Soylu",
+      "question": "2016'da İstanbul Cup çiftler şampiyonluğu kazanmış Türk tenisçi."
+    },
+    {
+      "id": "expanded-v4-0094",
+      "letter": "İ",
+      "category": "spor",
+      "answer": "İkili Averaj",
+      "question": "Puan eşitliğinde iki takımın kendi aralarındaki sonuçlarına dayanan değerlendirme."
+    },
+    {
+      "id": "expanded-v4-0095",
+      "letter": "L",
+      "category": "spor",
+      "answer": "Ligde Kalma",
+      "question": "Bir takımın alt lige düşmeden sezonu tamamlaması için kullanılan ifade."
+    },
+    {
+      "id": "expanded-v4-0096",
+      "letter": "L",
+      "category": "spor",
+      "answer": "Lider",
+      "question": "Bir puan tablosunda ilk sırada bulunan takım veya sporcu."
+    },
+    {
+      "id": "expanded-v4-0097",
+      "letter": "L",
+      "category": "spor",
+      "answer": "Lob",
+      "question": "Teniste topu rakibin üzerinden aşırmak için yapılan yüksek vuruş."
+    },
+    {
+      "id": "expanded-v4-0098",
+      "letter": "L",
+      "category": "spor",
+      "answer": "Luge",
+      "question": "Sporcuların kızak üzerinde sırtüstü kaydığı kış sporu."
+    },
+    {
+      "id": "expanded-v4-0099",
+      "letter": "N",
+      "category": "spor",
+      "answer": "Naim Süleymanoğlu",
+      "question": "Üç olimpiyat altını kazanmış Türk halterci."
+    },
+    {
+      "id": "expanded-v4-0100",
+      "letter": "N",
+      "category": "spor",
+      "answer": "Nadia Comăneci",
+      "question": "1976 Montreal Olimpiyatları'nda artistik cimnastikte 10 tam puan alan Rumen sporcu."
+    },
+    {
+      "id": "expanded-v4-0101",
+      "letter": "N",
+      "category": "spor",
+      "answer": "Novak Djokovic",
+      "question": "Sırbistanlı, erkekler tenisinde çok sayıda Grand Slam kazanan sporcu."
+    },
+    {
+      "id": "expanded-v4-0102",
+      "letter": "N",
+      "category": "spor",
+      "answer": "Nizami Süre",
+      "question": "Bir karşılaşmanın kurallarda belirlenen normal oyun süresi."
+    },
+    {
+      "id": "expanded-v4-0103",
+      "letter": "O",
+      "category": "spor",
+      "answer": "Oyun Kurucu",
+      "question": "Basketbol ve futbolda takımın hücum organizasyonunu yönlendiren oyuncu."
+    },
+    {
+      "id": "expanded-v4-0104",
+      "letter": "P",
+      "category": "spor",
+      "answer": "Pist",
+      "question": "Atletizm veya otomobil yarışlarında kullanılan özel yarış yolu."
+    },
+    {
+      "id": "expanded-v4-0105",
+      "letter": "P",
+      "category": "spor",
+      "answer": "Play-off",
+      "question": "Lig veya turnuvada sonraki aşamayı belirleyen eleme karşılaşmaları."
+    },
+    {
+      "id": "expanded-v4-0106",
+      "letter": "R",
+      "category": "spor",
+      "answer": "Raket",
+      "question": "Tenis ve badminton gibi sporlarda topa veya tüy topa vurmak için kullanılan araç."
+    },
+    {
+      "id": "expanded-v4-0107",
+      "letter": "R",
+      "category": "spor",
+      "answer": "Ralli",
+      "question": "Otomobillerin etaplarda zamana karşı yarıştığı motor sporu."
+    },
+    {
+      "id": "expanded-v4-0108",
+      "letter": "R",
+      "category": "spor",
+      "answer": "Ring",
+      "question": "Boks karşılaşmalarının yapıldığı çevrili alan."
+    },
+    {
+      "id": "expanded-v4-0109",
+      "letter": "Ş",
+      "category": "spor",
+      "answer": "Şampiyonlar Ligi",
+      "question": "UEFA'nın Avrupa'nın önde gelen erkek futbol kulüpleri için düzenlediği turnuva."
+    },
+    {
+      "id": "expanded-v4-0110",
+      "letter": "Ş",
+      "category": "spor",
+      "answer": "Şut",
+      "question": "Futbolda topu kaleye doğru gönderme vuruşu."
+    },
+    {
+      "id": "expanded-v4-0111",
+      "letter": "Ş",
+      "category": "spor",
+      "answer": "Şah mat",
+      "question": "Satrançta şahın tehdit altında olup kurtulamadığı durum."
+    },
+    {
+      "id": "expanded-v4-0112",
+      "letter": "Ş",
+      "category": "spor",
+      "answer": "Şenol Güneş",
+      "question": "2002 Dünya Kupası'nda Türkiye millî takımını çalıştıran teknik direktör."
+    },
+    {
+      "id": "expanded-v4-0113",
+      "letter": "Ş",
+      "category": "spor",
+      "answer": "Şaziye İvegin",
+      "question": "Türkiye kadın basketbol millî takımında oynamış sporcu."
+    },
+    {
+      "id": "expanded-v4-0114",
+      "letter": "U",
+      "category": "spor",
+      "answer": "Usain Bolt",
+      "question": "100 ve 200 metre sprintleriyle tanınan Jamaikalı atlet."
+    },
+    {
+      "id": "expanded-v4-0115",
+      "letter": "U",
+      "category": "spor",
+      "answer": "Uşu",
+      "question": "Çin dövüş sanatlarının yarışma biçimlerini de kapsayan spor."
+    },
+    {
+      "id": "expanded-v4-0116",
+      "letter": "U",
+      "category": "spor",
+      "answer": "Uğurcan Çakır",
+      "question": "Trabzonspor ve Türkiye millî takımında forma giymiş kaleci."
+    },
+    {
+      "id": "expanded-v4-0117",
+      "letter": "U",
+      "category": "spor",
+      "answer": "Uğur Erdener",
+      "question": "Türkiye'den yetişmiş, Dünya Okçuluk Federasyonu başkanlığı yapmış spor yöneticisi."
+    },
+    {
+      "id": "expanded-v4-0118",
+      "letter": "U",
+      "category": "spor",
+      "answer": "UEFA Avrupa Ligi",
+      "question": "Şampiyonlar Ligi dışında Avrupa futbol kulüplerinin mücadele ettiği UEFA turnuvası."
+    },
+    {
+      "id": "expanded-v4-0119",
+      "letter": "U",
+      "category": "spor",
+      "answer": "UEFA Uluslar Ligi",
+      "question": "Avrupa millî futbol takımlarının katıldığı lig biçimindeki UEFA turnuvası."
+    },
+    {
+      "id": "expanded-v4-0120",
+      "letter": "V",
+      "category": "spor",
+      "answer": "Viktor Axelsen",
+      "question": "Danimarkalı olimpiyat şampiyonu badmintoncu."
+    },
+    {
+      "id": "expanded-v4-0121",
+      "letter": "V",
+      "category": "spor",
+      "answer": "Valentino Rossi",
+      "question": "İtalyan MotoGP dünya şampiyonu motosiklet yarışçısı."
+    },
+    {
+      "id": "expanded-v4-0122",
+      "letter": "V",
+      "category": "spor",
+      "answer": "Vücut Geliştirme",
+      "question": "Kasların gelişimini ve simetrisini değerlendiren spor dalı."
+    },
+    {
+      "id": "expanded-v4-0123",
+      "letter": "Y",
+      "category": "spor",
+      "answer": "Yasemin Adar",
+      "question": "Olimpiyat madalyası kazanmış Türk kadın güreşçi."
+    },
+    {
+      "id": "expanded-v4-0124",
+      "letter": "Y",
+      "category": "spor",
+      "answer": "Yarı Final",
+      "question": "Finalden önceki eleme aşaması."
+    },
+    {
+      "id": "expanded-v4-0125",
+      "letter": "Y",
+      "category": "spor",
+      "answer": "Yüksek Atlama",
+      "question": "Atletizmde sporcunun yatay çıtayı düşürmeden aşmaya çalıştığı dal."
+    },
+    {
+      "id": "expanded-v4-0126",
+      "letter": "Z",
+      "category": "spor",
+      "answer": "Zinedine Zidane",
+      "question": "1998 Dünya Kupası'nı Fransa ile kazanan futbolcu."
+    },
+    {
+      "id": "expanded-v4-0127",
+      "letter": "Z",
+      "category": "spor",
+      "answer": "Zlatan Ibrahimović",
+      "question": "İsveç millî takımında oynamış forvet."
+    },
+    {
+      "id": "expanded-v4-0128",
+      "letter": "Z",
+      "category": "spor",
+      "answer": "Zico",
+      "question": "Brezilyalı eski futbolcu ve Fenerbahçe'de görev yapmış teknik direktör."
+    },
+    {
+      "id": "expanded-v4-0129",
+      "letter": "Z",
+      "category": "spor",
+      "answer": "Zeynep Sönmez",
+      "question": "WTA turnuvası kazanan Türk tenisçi."
+    },
+    {
+      "id": "expanded-v4-0130",
+      "letter": "Z",
+      "category": "spor",
+      "answer": "Ziraat Bankkart",
+      "question": "Erkek voleybolunda Ankara merkezli bir Türk kulübü."
+    },
+    {
+      "id": "expanded-v4-0131",
+      "letter": "B",
+      "category": "genel",
+      "answer": "Baston",
+      "question": "Yürürken destek almak için kullanılan çubuk."
+    },
+    {
+      "id": "expanded-v4-0132",
+      "letter": "C",
+      "category": "genel",
+      "answer": "Cilt",
+      "question": "Bir kitabın kapaklarıyla bir arada tutulan yapraklarının bütünü veya takımın her bir kitabı."
+    },
+    {
+      "id": "expanded-v4-0133",
+      "letter": "Ş",
+      "category": "genel",
+      "answer": "Şadırvan",
+      "question": "Camilerin avlusunda abdest almak için kullanılan, çoğu kez çok musluklu yapı."
+    },
+    {
+      "id": "expanded-v4-0134",
+      "letter": "Ş",
+      "category": "genel",
+      "answer": "Şemsiye",
+      "question": "Yağmurdan veya güneşten korunmak için açılan taşınabilir eşya."
+    },
+    {
+      "id": "expanded-v4-0135",
+      "letter": "Ş",
+      "category": "genel",
+      "answer": "Şarkı",
+      "question": "Sözlü ve ezgili müzik eseri."
+    },
+    {
+      "id": "expanded-v4-0136",
+      "letter": "U",
+      "category": "genel",
+      "answer": "Uçurtma",
+      "question": "İpe bağlı olarak rüzgârla havalandırılan oyuncak."
+    },
+    {
+      "id": "expanded-v4-0137",
+      "letter": "U",
+      "category": "genel",
+      "answer": "Usta",
+      "question": "Bir işi yüksek beceriyle yapan kimse."
+    },
+    {
+      "id": "expanded-v4-0138",
+      "letter": "V",
+      "category": "genel",
+      "answer": "Viyola",
+      "question": "Kemanla viyolonsel arasında ses aralığı bulunan yaylı çalgı."
+    },
+    {
+      "id": "expanded-v4-0139",
+      "letter": "V",
+      "category": "genel",
+      "answer": "Vapur",
+      "question": "Özellikle şehir içi deniz ulaşımında kullanılan yolcu gemisi."
+    },
+    {
+      "id": "expanded-v4-0140",
+      "letter": "V",
+      "category": "genel",
+      "answer": "Vezin",
+      "question": "Şiirde ölçü düzeni."
+    },
+    {
+      "id": "expanded-v4-0141",
+      "letter": "Z",
+      "category": "genel",
+      "answer": "Zurna",
+      "question": "Yüksek sesli, çift kamışlı bir üflemeli çalgı."
+    },
+    {
+      "id": "expanded-v4-0142",
+      "letter": "Z",
+      "category": "genel",
+      "answer": "Zemberek",
+      "question": "Kurmalı saatlerde enerji depolayan yay düzeni."
+    },
+    {
+      "id": "expanded-v4-0143",
+      "letter": "Z",
+      "category": "genel",
+      "answer": "Zarf",
+      "question": "Mektup veya belgeyi içine koymak için kullanılan kâğıt kılıf."
+    },
+    {
+      "id": "expanded-v4-0144",
+      "letter": "B",
+      "category": "genel",
+      "answer": "Bürümcük",
+      "question": "Bükümlü ipliklerle dokunan, hafif ve kıvrımlı bir kumaş."
+    },
+    {
+      "id": "expanded-v4-0145",
+      "letter": "P",
+      "category": "genel",
+      "answer": "Porselen",
+      "question": "Kaolin içeren hamurdan yüksek sıcaklıkta pişirilen seramik türü."
+    },
+    {
+      "id": "expanded-v4-0146",
+      "letter": "O",
+      "category": "bilim",
+      "answer": "Osmoz",
+      "question": "Yarı geçirgen zardan suyun, çözünmüş madde derişimi düşük ortamdan yüksek ortama geçişi."
+    },
+    {
+      "id": "expanded-v4-0147",
+      "letter": "E",
+      "category": "tarih",
+      "answer": "Emeviler",
+      "question": "661-750 yılları arasında Şam merkezli hüküm süren halifelik hanedanı."
+    },
+    {
+      "id": "expanded-v4-0148",
+      "letter": "E",
+      "category": "tarih",
+      "answer": "Ekim Devrimi",
+      "question": "1917'de Rusya'da Bolşeviklerin iktidarı ele geçirdiği devrim."
+    },
+    {
+      "id": "expanded-v4-0149",
+      "letter": "O",
+      "category": "tarih",
+      "answer": "Oğuzlar",
+      "question": "Selçuklu ve Osmanlı hanedanlarının kökeniyle ilişkilendirilen Türk topluluğu."
+    },
+    {
+      "id": "expanded-v4-0150",
+      "letter": "Y",
+      "category": "tarih",
+      "answer": "Yüz Yıl Savaşları",
+      "question": "İngiltere ile Fransa arasında 1337-1453 döneminde süren savaşlar dizisi."
+    },
+    {
+      "id": "expanded-v4-0151",
+      "letter": "Y",
+      "category": "tarih",
+      "answer": "Yeniçeri Ocağı",
+      "question": "1826'da kaldırılan Osmanlı kapıkulu askerî teşkilatının bir bölümü."
+    },
+    {
+      "id": "expanded-v4-0152",
+      "letter": "Y",
+      "category": "tarih",
+      "answer": "Yunan Bağımsızlık Savaşı",
+      "question": "19. yüzyılın ilk yarısında Osmanlı yönetimine karşı yürütülen bağımsızlık mücadelesi."
+    },
+    {
+      "id": "expanded-v4-0153",
+      "letter": "C",
+      "category": "cografya",
+      "answer": "Cakarta",
+      "question": "Endonezya'nın Cava Adası'ndaki büyük metropolü."
+    },
+    {
+      "id": "expanded-v4-0154",
+      "letter": "Z",
+      "category": "cografya",
+      "answer": "Zürih",
+      "question": "İsviçre'nin aynı adlı göl kıyısındaki büyük kenti."
+    },
+    {
+      "id": "expanded-v4-0155",
+      "letter": "F",
+      "category": "spor",
+      "answer": "Futsal",
+      "question": "Salon içinde beşer kişilik takımlarla oynanan futbol türü."
+    },
+    {
+      "id": "expanded-v4-0156",
+      "letter": "F",
+      "category": "spor",
+      "answer": "Finiş",
+      "question": "Bir yarışın bitiş çizgisine ulaşma aşaması."
+    },
+    {
+      "id": "expanded-v4-0157",
+      "letter": "F",
+      "category": "spor",
+      "answer": "Forvet",
+      "question": "Futbolda hücum hattında görev yapan oyuncu."
+    },
+    {
+      "id": "expanded-v4-0158",
+      "letter": "F",
+      "category": "spor",
+      "answer": "Fikstür",
+      "question": "Bir ligde karşılaşmaların tarih ve eşleşmelerini gösteren program."
+    },
+    {
+      "id": "expanded-v4-0159",
+      "letter": "M",
+      "category": "spor",
+      "answer": "Motosiklet Yarışı",
+      "question": "Motosikletlerle pistte veya belirlenmiş parkurda yapılan yarış."
+    },
+    {
+      "id": "expanded-v4-0160",
+      "letter": "M",
+      "category": "spor",
+      "answer": "Muaythai",
+      "question": "Tayland kökenli, yumruk, tekme, diz ve dirsek vuruşlarının kullanıldığı dövüş sporu."
+    },
+    {
+      "id": "expanded-v4-0161",
+      "letter": "N",
+      "category": "spor",
+      "answer": "Nakavt",
+      "question": "Boksta bir sporcunun sayım sonunda dövüşe devam edememesiyle sonuçlanan durum."
+    },
+    {
+      "id": "expanded-v4-0162",
+      "letter": "N",
+      "category": "spor",
+      "answer": "Netbol",
+      "question": "Yüksek direklerdeki halkalara top atılarak oynanan takım sporu."
+    },
+    {
+      "id": "expanded-v4-0163",
+      "letter": "N",
+      "category": "spor",
+      "answer": "Nordik Kombine",
+      "question": "Kayaklı koşu ile kayakla atlamayı birleştiren kış sporu."
+    },
+    {
+      "id": "expanded-v4-0164",
+      "letter": "N",
+      "category": "spor",
+      "answer": "Nihat Kahveci",
+      "question": "İspanya'da Real Sociedad'da oynamış eski Türk millî futbolcu."
+    },
+    {
+      "id": "expanded-v4-0165",
+      "letter": "O",
+      "category": "spor",
+      "answer": "Oryantiring",
+      "question": "Harita ve pusula yardımıyla kontrol noktalarının bulunmaya çalışıldığı spor."
+    },
+    {
+      "id": "expanded-v4-0166",
+      "letter": "O",
+      "category": "spor",
+      "answer": "Otomobil Sporları",
+      "question": "Otomobillerle pist ve ralli gibi yarışları kapsayan spor alanı."
+    },
+    {
+      "id": "expanded-v4-0167",
+      "letter": "T",
+      "category": "spor",
+      "answer": "Triatlon",
+      "question": "Yüzme, bisiklet ve koşunun art arda yapıldığı yarış."
+    },
+    {
+      "id": "expanded-v4-0168",
+      "letter": "T",
+      "category": "spor",
+      "answer": "Topspin",
+      "question": "Teniste topa ileri yönde dönme hareketi kazandıran vuruş."
+    },
+    {
+      "id": "expanded-v4-0169",
+      "letter": "T",
+      "category": "spor",
+      "answer": "Taktik",
+      "question": "Bir takımın veya sporcunun karşılaşmada uyguladığı stratejik plan."
+    },
+    {
+      "id": "expanded-v4-0170",
+      "letter": "V",
+      "category": "spor",
+      "answer": "Viraj",
+      "question": "Bir yarış pistinde yönün değiştiği eğri bölüm."
+    },
+    {
+      "id": "expanded-v4-0171",
+      "letter": "V",
+      "category": "spor",
+      "answer": "Voleybol Milletler Ligi",
+      "question": "Millî voleybol takımlarının katıldığı uluslararası yıllık turnuva."
+    },
+    {
+      "id": "expanded-v4-0172",
+      "letter": "K",
+      "category": "genel",
+      "answer": "Kütüphane",
+      "question": "Kitap ve diğer bilgi kaynaklarının düzenli biçimde toplandığı yer."
+    },
+    {
+      "id": "expanded-v4-0173",
+      "letter": "L",
+      "category": "genel",
+      "answer": "Lamba",
+      "question": "Çevreyi aydınlatmaya yarayan araç."
+    },
+    {
+      "id": "expanded-v4-0174",
+      "letter": "O",
+      "category": "genel",
+      "answer": "Obua",
+      "question": "Çift kamışlı, tahta üflemeli çalgı."
+    },
+    {
+      "id": "expanded-v4-0175",
+      "letter": "T",
+      "category": "genel",
+      "answer": "Tambur",
+      "question": "Uzun saplı, telli bir Türk müziği çalgısı."
+    },
+    {
+      "id": "expanded-v4-0176",
+      "letter": "U",
+      "category": "genel",
+      "answer": "Uvertür",
+      "question": "Bir opera veya başka büyük müzik eserinin başında çalınan giriş bölümü."
+    },
+    {
+      "id": "expanded-v4-0177",
+      "letter": "U",
+      "category": "genel",
+      "answer": "Unsur",
+      "question": "Bir bütünü oluşturan ögelerden her biri."
+    },
+    {
+      "id": "expanded-v4-0178",
+      "letter": "U",
+      "category": "genel",
+      "answer": "Umut",
+      "question": "İyi bir sonucun gerçekleşeceğine ilişkin beklenti."
+    },
+    {
+      "id": "expanded-v4-0179",
+      "letter": "V",
+      "category": "genel",
+      "answer": "Vazo",
+      "question": "Çiçek koymak için kullanılan süslü kap."
+    },
+    {
+      "id": "expanded-v4-0180",
+      "letter": "V",
+      "category": "genel",
+      "answer": "Viyolonsel",
+      "question": "Dizler arasında tutularak çalınan yaylı çalgı."
+    },
+    {
+      "id": "expanded-v4-0181",
+      "letter": "V",
+      "category": "genel",
+      "answer": "Vitray",
+      "question": "Renkli cam parçalarıyla oluşturulan pencere süslemesi."
+    },
+    {
+      "id": "expanded-v4-0182",
+      "letter": "Ş",
+      "category": "cografya",
+      "answer": "Şile",
+      "question": "İstanbul'un Karadeniz kıyısındaki ilçelerinden biri."
+    },
+    {
+      "id": "expanded-v4-0183",
+      "letter": "A",
+      "category": "bilim",
+      "answer": "Amip",
+      "question": "Geçici uzantılar oluşturarak hareket eden tek hücreli canlı."
+    },
+    {
+      "id": "expanded-v4-0184",
+      "letter": "B",
+      "category": "bilim",
+      "answer": "Basınç",
+      "question": "Birim yüzeye etki eden dik kuvvetin büyüklüğü."
+    },
+    {
+      "id": "expanded-v4-0185",
+      "letter": "G",
+      "category": "bilim",
+      "answer": "Gravitasyon",
+      "question": "Kütleli cisimler arasındaki çekim etkileşiminin adı."
+    },
+    {
+      "id": "expanded-v4-0186",
+      "letter": "H",
+      "category": "bilim",
+      "answer": "Hücre Zarı",
+      "question": "Hücreyi çevreleyip madde alışverişini düzenleyen seçici geçirgen yapı."
+    },
+    {
+      "id": "expanded-v4-0187",
+      "letter": "K",
+      "category": "bilim",
+      "answer": "Klorofil",
+      "question": "Bitkilere yeşil rengini veren ve ışığı soğuran pigment."
+    },
+    {
+      "id": "expanded-v4-0188",
+      "letter": "N",
+      "category": "bilim",
+      "answer": "Nöron",
+      "question": "Sinir sisteminde elektriksel ve kimyasal sinyalleri ileten hücre."
+    },
+    {
+      "id": "expanded-v4-0189",
+      "letter": "O",
+      "category": "bilim",
+      "answer": "Omurilik",
+      "question": "Beyin ile çevresel sinirler arasında iletişim sağlayan merkezî sinir sistemi bölümü."
+    },
+    {
+      "id": "expanded-v4-0190",
+      "letter": "P",
+      "category": "bilim",
+      "answer": "Plazma",
+      "question": "Kanın hücreleri taşıyan sıvı bölümü."
+    },
+    {
+      "id": "expanded-v4-0191",
+      "letter": "S",
+      "category": "bilim",
+      "answer": "Süpernova",
+      "question": "Bazı yıldızların yaşamlarının sonunda gerçekleşen çok parlak patlama."
+    },
+    {
+      "id": "expanded-v4-0192",
+      "letter": "V",
+      "category": "bilim",
+      "answer": "Viskozite",
+      "question": "Bir akışkanın akmaya karşı gösterdiği iç direnç."
+    },
+    {
+      "id": "expanded-v4-0193",
+      "letter": "Y",
+      "category": "bilim",
+      "answer": "Yosun",
+      "question": "Suda veya nemli ortamlarda yaşayabilen bazı fotosentetik canlılar için kullanılan genel ad."
+    },
+    {
+      "id": "expanded-v4-0194",
+      "letter": "B",
+      "category": "tarih",
+      "answer": "Berlin Duvarı",
+      "question": "1961'de Doğu ve Batı Berlin arasına inşa edilen sınır duvarı."
+    },
+    {
+      "id": "expanded-v4-0195",
+      "letter": "C",
+      "category": "tarih",
+      "answer": "Cemiyet-i Akvam",
+      "question": "Birinci Dünya Savaşı sonrasında kurulan Milletler Cemiyetinin Osmanlıca adı."
+    },
+    {
+      "id": "expanded-v4-0196",
+      "letter": "E",
+      "category": "tarih",
+      "answer": "Edirne Vakası",
+      "question": "1703'te II. Mustafa'nın tahttan indirilmesiyle sonuçlanan ayaklanma."
+    },
+    {
+      "id": "expanded-v4-0197",
+      "letter": "F",
+      "category": "tarih",
+      "answer": "Fas Krizi",
+      "question": "1905 ve 1911'de Avrupa devletleri arasında Fas üzerinde yaşanan diplomatik gerilimler için kullanılan ad."
+    },
+    {
+      "id": "expanded-v4-0198",
+      "letter": "G",
+      "category": "tarih",
+      "answer": "Grönland Seferleri",
+      "question": "Norsların Orta Çağ'da Grönland'a yerleşmesiyle ilişkilendirilen deniz yolculukları."
+    },
+    {
+      "id": "expanded-v4-0199",
+      "letter": "H",
+      "category": "tarih",
+      "answer": "Habeşistan",
+      "question": "Etiyopya için tarihî metinlerde kullanılan ad."
+    },
+    {
+      "id": "expanded-v4-0200",
+      "letter": "İ",
+      "category": "tarih",
+      "answer": "İnönü Savaşları",
+      "question": "1921'de Batı Cephesi'nde gerçekleşen ve adını bir istasyondan alan savaşlar."
+    },
+    {
+      "id": "expanded-v4-0201",
+      "letter": "M",
+      "category": "tarih",
+      "answer": "Magna Carta",
+      "question": "1215'te İngiltere Kralı Yurtsuz John'a kabul ettirilen belge."
+    },
+    {
+      "id": "expanded-v4-0202",
+      "letter": "N",
+      "category": "tarih",
+      "answer": "Nantes Fermanı",
+      "question": "1598'de Fransa'da Protestanlara belirli haklar tanıyan düzenleme."
+    },
+    {
+      "id": "expanded-v4-0203",
+      "letter": "O",
+      "category": "tarih",
+      "answer": "Otuz Yıl Savaşları",
+      "question": "1618-1648 arasında Avrupa'da yaşanan ve Vestfalya barışıyla sona eren çatışmalar."
+    },
+    {
+      "id": "expanded-v4-0204",
+      "letter": "P",
+      "category": "tarih",
+      "answer": "Potsdam Konferansı",
+      "question": "1945 yazında savaş sonrası Avrupa'yı görüşmek üzere Almanya'da yapılan toplantı."
+    },
+    {
+      "id": "expanded-v4-0205",
+      "letter": "R",
+      "category": "tarih",
+      "answer": "Restorasyon",
+      "question": "Fransa'da 1814'ten sonra Bourbon hanedanının yeniden iktidara geldiği dönem."
+    },
+    {
+      "id": "expanded-v4-0206",
+      "letter": "U",
+      "category": "tarih",
+      "answer": "Utrecht Antlaşması",
+      "question": "1713'te İspanya Veraset Savaşı'nı sona erdiren antlaşmalar arasında yer alan barış düzenlemesi."
+    },
+    {
+      "id": "expanded-v4-0207",
+      "letter": "V",
+      "category": "tarih",
+      "answer": "Vestfalya Barışı",
+      "question": "1648'de Otuz Yıl Savaşları'nı sona erdiren antlaşmalar bütünü."
+    },
+    {
+      "id": "expanded-v4-0208",
+      "letter": "Y",
+      "category": "tarih",
+      "answer": "Yıldırım Bayezid",
+      "question": "1402 Ankara Savaşı'nda Timur'a yenilen Osmanlı padişahı."
+    },
+    {
+      "id": "expanded-v4-0209",
+      "letter": "Z",
+      "category": "tarih",
+      "answer": "Zeugma",
+      "question": "Fırat kıyısında, mozaikleriyle tanınan antik kent."
+    },
+    {
+      "id": "expanded-v4-0210",
+      "letter": "A",
+      "category": "spor",
+      "answer": "Avantaj",
+      "question": "Teniste 40-40 sonrasında bir sonraki sayıyı alan oyuncunun durumu."
+    },
+    {
+      "id": "expanded-v4-0211",
+      "letter": "C",
+      "category": "spor",
+      "answer": "Curling",
+      "question": "Buz üzerinde taşların hedefe doğru gönderildiği takım sporu."
+    },
+    {
+      "id": "expanded-v4-0212",
+      "letter": "D",
+      "category": "spor",
+      "answer": "Dekatlon",
+      "question": "On atletizm yarışmasını bir araya getiren çoklu yarışma."
+    },
+    {
+      "id": "expanded-v4-0213",
+      "letter": "E",
+      "category": "spor",
+      "answer": "Ev Sahibi",
+      "question": "Bir karşılaşmanın kendi sahasında oynayan takımı için kullanılan ifade."
+    },
+    {
+      "id": "expanded-v4-0214",
+      "letter": "F",
+      "category": "spor",
+      "answer": "FIFA",
+      "question": "Uluslararası futbol yönetim kuruluşunun yaygın kısaltması."
+    },
+    {
+      "id": "expanded-v4-0215",
+      "letter": "G",
+      "category": "spor",
+      "answer": "Güreşçi",
+      "question": "Rakibiyle güreş kuralları çerçevesinde mücadele eden sporcu."
+    },
+    {
+      "id": "expanded-v4-0216",
+      "letter": "H",
+      "category": "spor",
+      "answer": "Hücum",
+      "question": "Bir takımın sayı veya gol bulmak için rakip alana yönelmesi."
+    },
+    {
+      "id": "expanded-v4-0217",
+      "letter": "İ",
+      "category": "spor",
+      "answer": "İki Elle Pas",
+      "question": "Basketbolda topun iki elle takım arkadaşına gönderilmesi."
+    },
+    {
+      "id": "expanded-v4-0218",
+      "letter": "L",
+      "category": "spor",
+      "answer": "Londra Maratonu",
+      "question": "İlk kez 1981'de düzenlenen, İngiltere başkentindeki büyük yol koşusu."
+    },
+    {
+      "id": "expanded-v4-0219",
+      "letter": "M",
+      "category": "spor",
+      "answer": "Madalya",
+      "question": "Yarışmalarda dereceye giren sporculara verilen ödül."
+    },
+    {
+      "id": "expanded-v4-0220",
+      "letter": "N",
+      "category": "spor",
+      "answer": "Nadal",
+      "question": "Roland Garros'taki başarılarıyla tanınan Rafael adlı İspanyol tenisçi için kullanılan soyadı."
+    },
+    {
+      "id": "expanded-v4-0221",
+      "letter": "O",
+      "category": "spor",
+      "answer": "Olimpiyat Meşalesi",
+      "question": "Olimpiyat ateşini taşımak için kullanılan simgesel nesne."
+    },
+    {
+      "id": "expanded-v4-0222",
+      "letter": "P",
+      "category": "spor",
+      "answer": "Pas",
+      "question": "Topun bir oyuncudan takım arkadaşına gönderilmesi."
+    },
+    {
+      "id": "expanded-v4-0223",
+      "letter": "T",
+      "category": "spor",
+      "answer": "Taç Atışı",
+      "question": "Futbolda top yan çizgiyi geçtiğinde oyunu elle yeniden başlatan atış."
+    },
+    {
+      "id": "expanded-v4-0224",
+      "letter": "U",
+      "category": "spor",
+      "answer": "Ultramaraton",
+      "question": "Maraton mesafesinden daha uzun koşu yarışları için kullanılan ad."
+    },
+    {
+      "id": "expanded-v4-0225",
+      "letter": "V",
+      "category": "spor",
+      "answer": "Vuruş",
+      "question": "Teniste rakete temas ettirilerek topun karşı alana gönderilmesi hareketi."
+    },
+    {
+      "id": "expanded-v4-0226",
+      "letter": "Y",
+      "category": "spor",
+      "answer": "Yelkenli Yarışı",
+      "question": "Yelkenli teknelerin belirlenmiş parkurda yarışması."
+    },
+    {
+      "id": "expanded-v4-0227",
+      "letter": "Z",
+      "category": "spor",
+      "answer": "Zigzag Koşusu",
+      "question": "Sporcuların işaretler arasından yön değiştirerek yaptığı koşu çalışması."
+    },
+    {
+      "id": "expanded-v4-0228",
+      "letter": "A",
+      "category": "genel",
+      "answer": "Abajur",
+      "question": "Lambanın ışığını yönlendiren veya yumuşatan başlık."
+    },
+    {
+      "id": "expanded-v4-0229",
+      "letter": "B",
+      "category": "genel",
+      "answer": "Bilinmece",
+      "question": "Bir varlığı ipuçlarıyla anlatarak bulunmasını isteyen söz oyunu."
+    },
+    {
+      "id": "expanded-v4-0230",
+      "letter": "C",
+      "category": "genel",
+      "answer": "Cevap",
+      "question": "Bir soruya verilen karşılık."
+    },
+    {
+      "id": "expanded-v4-0231",
+      "letter": "G",
+      "category": "genel",
+      "answer": "Güfte",
+      "question": "Bir müzik eserinin söylenen sözleri."
+    },
+    {
+      "id": "expanded-v4-0232",
+      "letter": "İ",
+      "category": "genel",
+      "answer": "İstiare",
+      "question": "Bir sözcüğün benzetme ilgisiyle başka bir anlamda kullanıldığı söz sanatı."
+    },
+    {
+      "id": "expanded-v4-0233",
+      "letter": "K",
+      "category": "genel",
+      "answer": "Kukla",
+      "question": "Elle veya iplerle hareket ettirilerek canlandırılan figür."
+    },
+    {
+      "id": "expanded-v4-0234",
+      "letter": "L",
+      "category": "genel",
+      "answer": "Lügat",
+      "question": "Sözcüklerin anlamlarını açıklayan eser için kullanılan eski ad."
+    },
+    {
+      "id": "expanded-v4-0235",
+      "letter": "M",
+      "category": "genel",
+      "answer": "Mısra",
+      "question": "Şiirdeki tek bir dize için kullanılan ad."
+    },
+    {
+      "id": "expanded-v4-0236",
+      "letter": "O",
+      "category": "genel",
+      "answer": "Ozan",
+      "question": "Şiir söyleyen veya saz eşliğinde şiir okuyan sanatçı için kullanılan ad."
+    },
+    {
+      "id": "expanded-v4-0237",
+      "letter": "P",
+      "category": "genel",
+      "answer": "Pandomim",
+      "question": "Duygu ve düşüncelerin söz kullanmadan hareketlerle anlatıldığı sahne sanatı."
+    },
+    {
+      "id": "expanded-v4-0238",
+      "letter": "S",
+      "category": "genel",
+      "answer": "Seramik",
+      "question": "Kil gibi malzemelerin şekillendirilip pişirilmesiyle elde edilen ürünlerin genel adı."
+    },
+    {
+      "id": "expanded-v4-0239",
+      "letter": "Ş",
+      "category": "genel",
+      "answer": "Şelale",
+      "question": "Suyun yüksekten döküldüğü doğal oluşum."
+    },
+    {
+      "id": "expanded-v4-0240",
+      "letter": "T",
+      "category": "genel",
+      "answer": "Tef",
+      "question": "Çerçevesine deri gerilerek yapılan ve elle çalınan vurmalı çalgı."
+    },
+    {
+      "id": "expanded-v4-0241",
+      "letter": "U",
+      "category": "genel",
+      "answer": "Ulama",
+      "question": "Konuşmada bir sözcüğün son ünsüzünün sonraki sözcüğün başındaki ünlüye bağlanması."
+    },
+    {
+      "id": "expanded-v4-0242",
+      "letter": "V",
+      "category": "genel",
+      "answer": "Varsağı",
+      "question": "Halk şiirinde özellikle Varsak boyuyla ilişkilendirilen nazım biçimi."
+    },
+    {
+      "id": "expanded-v4-0243",
+      "letter": "Z",
+      "category": "genel",
+      "answer": "Zamane",
+      "question": "İçinde yaşanılan çağ veya dönem için kullanılan sözcük."
     }
   ]
 }
